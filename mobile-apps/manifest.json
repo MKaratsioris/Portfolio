@@ -69,13 +69,13 @@
     "title": "Cinema",
     "folder": "mobile-apps/cinema",
     "apk": "/mobile-apps/cinema/cinema.apk",
-    "screenshots": 0
+    "screenshots": 3
   },
   {
     "title": "Music",
     "folder": "mobile-apps/music",
     "apk": "/mobile-apps/music/music.apk",
-    "screenshots": 0
+    "screenshots": 3
   },
   {
     "title": "Videos",
@@ -111,7 +111,7 @@
     "title": "Music Composition",
     "folder": "mobile-apps/music-composition",
     "apk": "/mobile-apps/music-composition/music-composition.apk",
-    "screenshots": 0
+    "screenshots": 3
   },
   {
     "title": "Chef Coach",
@@ -153,7 +153,7 @@
     "title": "Map",
     "folder": "mobile-apps/map",
     "apk": "/mobile-apps/map/map.apk",
-    "screenshots": 0
+    "screenshots": 3
   },
   {
     "title": "Flights",
@@ -189,13 +189,13 @@
     "title": "Dice Roller",
     "folder": "mobile-apps/dice-roller",
     "apk": "/mobile-apps/dice-roller/dice-roller.apk",
-    "screenshots": 0
+    "screenshots": 3
   },
   {
     "title": "Maze",
     "folder": "mobile-apps/maze",
     "apk": "/mobile-apps/maze/maze.apk",
-    "screenshots": 0
+    "screenshots": 3
   },
   {
     "title": "Snake",
@@ -207,13 +207,13 @@
     "title": "Chess",
     "folder": "mobile-apps/chess",
     "apk": "/mobile-apps/chess/chess.apk",
-    "screenshots": 0
+    "screenshots": 3
   },
   {
     "title": "Backgammon",
     "folder": "mobile-apps/backgammon",
     "apk": "/mobile-apps/backgammon/backgammon.apk",
-    "screenshots": 0
+    "screenshots": 3
   },
   {
     "title": "Casino",
@@ -225,12 +225,12 @@
     "title": "Trivia",
     "folder": "mobile-apps/trivia",
     "apk": "/mobile-apps/trivia/trivia.apk",
-    "screenshots": 0
+    "screenshots": 3
   },
   {
     "title": "Vault Quest",
     "folder": "mobile-apps/vault-quest",
     "apk": "/mobile-apps/vault-quest/vault-quest.apk",
-    "screenshots": 0
+    "screenshots": 3
   }
 ]

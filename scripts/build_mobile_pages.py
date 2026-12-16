@@ -156,6 +156,13 @@ for category, apps in CATEGORIES.items():
         download_disabled = '' if ready else ' disabled'
         action_icon = '<svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>' if ready else '<svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10M7 21h10M8 3v4l8 10v4M16 3v4L8 17v4"/></svg>'
         share_icon = '<svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-4m-6 8 6 4"/></svg>'
+        if ready:
+            apk = data.get('apk')
+            if not apk or not (ROOT / apk.lstrip('/')).is_file():
+                raise ValueError(f'{name}: missing APK for Download button')
+            download_control = f'<a class="btn download-button" href="{html.escape(apk)}" download>{action_icon}<span>Download</span></a>'
+        else:
+            download_control = f'<button class="btn download-button" type="button" disabled>{action_icon}<span>Under development</span></button>'
         about = html.escape(descriptions[name])
         detail = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -166,7 +173,7 @@ for category, apps in CATEGORIES.items():
 <a class="app-back" href="/mobile-app-categories/#{category.lower()}" aria-label="Back to {category} apps"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4-6 6 6 6M3 10h11a7 7 0 0 1 7 7v3"/></svg></a>
 <section class="detail-hero" aria-labelledby="app-title"><div class="detail-information"><h1 id="app-title">{name}</h1>
 <dl class="app-stats"><div><dt>Version</dt><dd>{version}</dd></div><div><dt>Downloads</dt><dd>{downloads}</dd></div></dl>
-<div class="detail-actions"><button class="btn download-button" type="button"{download_disabled}>{action_icon}<span>{download_label}</span></button><button class="btn share-button" type="button" data-share>{share_icon}<span>Share</span></button></div><p class="share-feedback" role="status" aria-live="polite"></p></div>{image(module,name)}</section>
+<div class="detail-actions">{download_control}<button class="btn share-button" type="button" data-share>{share_icon}<span>Share</span></button></div><p class="share-feedback" role="status" aria-live="polite"></p></div>{image(module,name)}</section>
 <section class="app-screenshots" aria-label="{name} screenshots">{''.join(shots)}</section>
 <section class="app-about" aria-labelledby="about-title"><h2 id="about-title">About</h2><p>{about}</p><div class="updated-on"><h3>Updated on</h3><p>{updated}</p></div></section>
 </main>{footer}<script src="/js/index.js"></script><script src="/js/app-details.js"></script><script src="https://kit.fontawesome.com/a595256187.js" crossorigin="anonymous"></script></body></html>'''

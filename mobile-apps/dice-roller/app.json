@@ -5,7 +5,11 @@
   "version": "1.0.0",
   "downloads": null,
   "updated": null,
-  "screenshots": [],
+  "screenshots": [
+    "/mobile-apps/dice-roller/screenshots/01.png",
+    "/mobile-apps/dice-roller/screenshots/02.png",
+    "/mobile-apps/dice-roller/screenshots/03.png"
+  ],
   "logo": "/mobile-apps/dice-roller/logo.png",
   "apk": "/mobile-apps/dice-roller/dice-roller.apk",
   "apkBuild": "debug",

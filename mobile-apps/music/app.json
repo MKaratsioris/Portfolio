@@ -5,7 +5,11 @@
   "version": "1.0.0",
   "downloads": null,
   "updated": null,
-  "screenshots": [],
+  "screenshots": [
+    "/mobile-apps/music/screenshots/01.png",
+    "/mobile-apps/music/screenshots/02.png",
+    "/mobile-apps/music/screenshots/03.png"
+  ],
   "logo": "/mobile-apps/music/logo.png",
   "apk": "/mobile-apps/music/music.apk",
   "apkBuild": "debug",

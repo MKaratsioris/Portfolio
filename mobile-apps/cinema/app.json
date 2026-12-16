@@ -5,7 +5,11 @@
   "version": "1.2.0",
   "downloads": null,
   "updated": null,
-  "screenshots": [],
+  "screenshots": [
+    "/mobile-apps/cinema/screenshots/01.png",
+    "/mobile-apps/cinema/screenshots/02.png",
+    "/mobile-apps/cinema/screenshots/03.png"
+  ],
   "logo": "/mobile-apps/cinema/logo.png",
   "apk": "/mobile-apps/cinema/cinema.apk",
   "apkBuild": "debug",

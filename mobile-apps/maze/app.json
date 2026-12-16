@@ -5,7 +5,11 @@
   "version": "1.0.0",
   "downloads": null,
   "updated": null,
-  "screenshots": [],
+  "screenshots": [
+    "/mobile-apps/maze/screenshots/01.png",
+    "/mobile-apps/maze/screenshots/02.png",
+    "/mobile-apps/maze/screenshots/03.png"
+  ],
   "logo": "/mobile-apps/maze/logo.png",
   "apk": "/mobile-apps/maze/maze.apk",
   "apkBuild": "debug",

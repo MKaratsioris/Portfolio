@@ -5,7 +5,11 @@
   "version": "1.0.0",
   "downloads": null,
   "updated": null,
-  "screenshots": [],
+  "screenshots": [
+    "/mobile-apps/music-composition/screenshots/01.png",
+    "/mobile-apps/music-composition/screenshots/02.png",
+    "/mobile-apps/music-composition/screenshots/03.png"
+  ],
   "logo": "/mobile-apps/music-composition/logo.png",
   "apk": "/mobile-apps/music-composition/music-composition.apk",
   "apkBuild": "debug",

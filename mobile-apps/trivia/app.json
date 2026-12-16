@@ -5,7 +5,11 @@
   "version": "1.0.0",
   "downloads": null,
   "updated": null,
-  "screenshots": [],
+  "screenshots": [
+    "/mobile-apps/trivia/screenshots/01.png",
+    "/mobile-apps/trivia/screenshots/02.png",
+    "/mobile-apps/trivia/screenshots/03.png"
+  ],
   "logo": "/mobile-apps/trivia/logo.png",
   "apk": "/mobile-apps/trivia/trivia.apk",
   "apkBuild": "debug",

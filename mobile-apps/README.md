@@ -38,3 +38,12 @@ All APKs are tracked with Git LFS through `.gitattributes`. Recipes and Translat
 include large bundled resources and exceed GitHub's regular Git file limit.
 Install Git LFS before cloning or pushing this repository so APKs are restored
 as binary files rather than pointer files. No APKs have been uploaded by this task.
+
+The Netlify build runs `node scripts/prepare_site.cjs`. It fetches any APKs that
+are still Git LFS pointers and rejects the deploy if a binary archive is missing.
+For Git LFS checkout at clone time, set `GIT_LFS_ENABLED=true` and
+`GIT_LFS_FETCH_INCLUDE=*.apk` in the Netlify environment settings (not only in
+`netlify.toml`, which is read after cloning).
+
+The 26 app pages originally marked Download link directly to their APK files.
+The remaining pages keep their disabled Under development buttons.

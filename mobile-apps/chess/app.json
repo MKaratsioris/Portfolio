@@ -5,7 +5,11 @@
   "version": "1.0.0",
   "downloads": null,
   "updated": null,
-  "screenshots": [],
+  "screenshots": [
+    "/mobile-apps/chess/screenshots/01.png",
+    "/mobile-apps/chess/screenshots/02.png",
+    "/mobile-apps/chess/screenshots/03.png"
+  ],
   "logo": "/mobile-apps/chess/logo.png",
   "apk": "/mobile-apps/chess/chess.apk",
   "apkBuild": "debug",

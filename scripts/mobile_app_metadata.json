@@ -3,7 +3,11 @@
     "version": "1.0.0",
     "downloads": null,
     "updated": null,
-    "screenshots": [],
+    "screenshots": [
+      "/mobile-apps/music-composition/screenshots/01.png",
+      "/mobile-apps/music-composition/screenshots/02.png",
+      "/mobile-apps/music-composition/screenshots/03.png"
+    ],
     "logo": "/mobile-apps/music-composition/logo.png",
     "apk": "/mobile-apps/music-composition/music-composition.apk",
     "apkBuild": "debug",
@@ -79,7 +83,11 @@
     "version": "1.0.0",
     "downloads": null,
     "updated": null,
-    "screenshots": [],
+    "screenshots": [
+      "/mobile-apps/music/screenshots/01.png",
+      "/mobile-apps/music/screenshots/02.png",
+      "/mobile-apps/music/screenshots/03.png"
+    ],
     "logo": "/mobile-apps/music/logo.png",
     "apk": "/mobile-apps/music/music.apk",
     "apkBuild": "debug",
@@ -252,7 +260,11 @@
     "version": "1.0.0",
     "downloads": null,
     "updated": null,
-    "screenshots": [],
+    "screenshots": [
+      "/mobile-apps/map/screenshots/01.png",
+      "/mobile-apps/map/screenshots/02.png",
+      "/mobile-apps/map/screenshots/03.png"
+    ],
     "logo": "/mobile-apps/map/logo.png",
     "apk": "/mobile-apps/map/map.apk",
     "apkBuild": "debug",
@@ -360,7 +372,11 @@
     "version": "1.0.0",
     "downloads": null,
     "updated": null,
-    "screenshots": [],
+    "screenshots": [
+      "/mobile-apps/maze/screenshots/01.png",
+      "/mobile-apps/maze/screenshots/02.png",
+      "/mobile-apps/maze/screenshots/03.png"
+    ],
     "logo": "/mobile-apps/maze/logo.png",
     "apk": "/mobile-apps/maze/maze.apk",
     "apkBuild": "debug",
@@ -388,7 +404,11 @@
     "version": "1.0.0",
     "downloads": null,
     "updated": null,
-    "screenshots": [],
+    "screenshots": [
+      "/mobile-apps/dice-roller/screenshots/01.png",
+      "/mobile-apps/dice-roller/screenshots/02.png",
+      "/mobile-apps/dice-roller/screenshots/03.png"
+    ],
     "logo": "/mobile-apps/dice-roller/logo.png",
     "apk": "/mobile-apps/dice-roller/dice-roller.apk",
     "apkBuild": "debug",
@@ -400,7 +420,11 @@
     "version": "1.0.0",
     "downloads": null,
     "updated": null,
-    "screenshots": [],
+    "screenshots": [
+      "/mobile-apps/chess/screenshots/01.png",
+      "/mobile-apps/chess/screenshots/02.png",
+      "/mobile-apps/chess/screenshots/03.png"
+    ],
     "logo": "/mobile-apps/chess/logo.png",
     "apk": "/mobile-apps/chess/chess.apk",
     "apkBuild": "debug",
@@ -412,7 +436,11 @@
     "version": "1.0.0",
     "downloads": null,
     "updated": null,
-    "screenshots": [],
+    "screenshots": [
+      "/mobile-apps/backgammon/screenshots/01.png",
+      "/mobile-apps/backgammon/screenshots/02.png",
+      "/mobile-apps/backgammon/screenshots/03.png"
+    ],
     "logo": "/mobile-apps/backgammon/logo.png",
     "apk": "/mobile-apps/backgammon/backgammon.apk",
     "apkBuild": "debug",
@@ -424,7 +452,11 @@
     "version": "1.0.0",
     "downloads": null,
     "updated": null,
-    "screenshots": [],
+    "screenshots": [
+      "/mobile-apps/trivia/screenshots/01.png",
+      "/mobile-apps/trivia/screenshots/02.png",
+      "/mobile-apps/trivia/screenshots/03.png"
+    ],
     "logo": "/mobile-apps/trivia/logo.png",
     "apk": "/mobile-apps/trivia/trivia.apk",
     "apkBuild": "debug",
@@ -436,7 +468,11 @@
     "version": "1.0.0",
     "downloads": null,
     "updated": null,
-    "screenshots": [],
+    "screenshots": [
+      "/mobile-apps/vault-quest/screenshots/01.png",
+      "/mobile-apps/vault-quest/screenshots/02.png",
+      "/mobile-apps/vault-quest/screenshots/03.png"
+    ],
     "logo": "/mobile-apps/vault-quest/logo.png",
     "apk": "/mobile-apps/vault-quest/vault-quest.apk",
     "apkBuild": "debug",
@@ -464,7 +500,11 @@
     "version": "1.2.0",
     "downloads": null,
     "updated": null,
-    "screenshots": [],
+    "screenshots": [
+      "/mobile-apps/cinema/screenshots/01.png",
+      "/mobile-apps/cinema/screenshots/02.png",
+      "/mobile-apps/cinema/screenshots/03.png"
+    ],
     "logo": "/mobile-apps/cinema/logo.png",
     "apk": "/mobile-apps/cinema/cinema.apk",
     "apkBuild": "debug",

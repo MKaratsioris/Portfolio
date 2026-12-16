@@ -10,7 +10,14 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
 // HAMBURGER
 var x = document.getElementById("mobile-hamburger");
-x.style.display = "none";
+if (x) {
+    x.style.display = "none";
+    x.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            x.style.display = 'none';
+        });
+    });
+}
 
 function show(){
     var x = document.getElementById("mobile-hamburger");

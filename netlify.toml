@@ -1,5 +1,5 @@
 [build]
-  command = ""
+  command = "node scripts/prepare_site.cjs"
   publish = "."
 
 
@@ -7,3 +7,10 @@
 from = "/*"
 to = "/index.html"
 status = 200
+
+[[headers]]
+  for = "/mobile-apps/*/*.apk"
+  [headers.values]
+    Content-Type = "application/vnd.android.package-archive"
+    Content-Disposition = "attachment"
+    X-Content-Type-Options = "nosniff"

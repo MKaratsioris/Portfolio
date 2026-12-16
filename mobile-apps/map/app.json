@@ -5,7 +5,11 @@
   "version": "1.0.0",
   "downloads": null,
   "updated": null,
-  "screenshots": [],
+  "screenshots": [
+    "/mobile-apps/map/screenshots/01.png",
+    "/mobile-apps/map/screenshots/02.png",
+    "/mobile-apps/map/screenshots/03.png"
+  ],
   "logo": "/mobile-apps/map/logo.png",
   "apk": "/mobile-apps/map/map.apk",
   "apkBuild": "debug",

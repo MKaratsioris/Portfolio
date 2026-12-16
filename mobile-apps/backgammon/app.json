@@ -5,7 +5,11 @@
   "version": "1.0.0",
   "downloads": null,
   "updated": null,
-  "screenshots": [],
+  "screenshots": [
+    "/mobile-apps/backgammon/screenshots/01.png",
+    "/mobile-apps/backgammon/screenshots/02.png",
+    "/mobile-apps/backgammon/screenshots/03.png"
+  ],
   "logo": "/mobile-apps/backgammon/logo.png",
   "apk": "/mobile-apps/backgammon/backgammon.apk",
   "apkBuild": "debug",

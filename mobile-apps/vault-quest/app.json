@@ -5,7 +5,11 @@
   "version": "1.0.0",
   "downloads": null,
   "updated": null,
-  "screenshots": [],
+  "screenshots": [
+    "/mobile-apps/vault-quest/screenshots/01.png",
+    "/mobile-apps/vault-quest/screenshots/02.png",
+    "/mobile-apps/vault-quest/screenshots/03.png"
+  ],
   "logo": "/mobile-apps/vault-quest/logo.png",
   "apk": "/mobile-apps/vault-quest/vault-quest.apk",
   "apkBuild": "debug",

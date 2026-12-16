@@ -1,0 +1,19 @@
+{
+  "title": "Recipes",
+  "category": "Hobbies",
+  "module": "recipemate",
+  "version": "1.1.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/recipes/screenshots/01.png",
+    "/mobile-apps/recipes/screenshots/02.png",
+    "/mobile-apps/recipes/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/recipes/logo.png",
+  "apk": "/mobile-apps/recipes/recipes.apk",
+  "apkBuild": "debug",
+  "apkSha256": "abe93fe8dbb115bd145a81b9d325355dd01c3246a2b62d41c24c40b1f82cfc4b",
+  "applicationId": "com.carpeincedo.mobile.recipesmate",
+  "apkSignatureVerified": true
+}

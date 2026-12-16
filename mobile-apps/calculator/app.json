@@ -1,0 +1,19 @@
+{
+  "title": "Calculator",
+  "category": "Tools",
+  "module": "calcmate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/calculator/screenshots/01.png",
+    "/mobile-apps/calculator/screenshots/02.png",
+    "/mobile-apps/calculator/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/calculator/logo.png",
+  "apk": "/mobile-apps/calculator/calculator.apk",
+  "apkBuild": "debug",
+  "apkSha256": "b8e6ac88cddd8dc26a202148236bf8a9672f56027da82e223814c0387dff5144",
+  "applicationId": "com.carpeincedo.mobile.calcmate",
+  "apkSignatureVerified": true
+}

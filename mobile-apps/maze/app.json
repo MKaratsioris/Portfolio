@@ -1,0 +1,15 @@
+{
+  "title": "Maze",
+  "category": "Games",
+  "module": "mazemate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [],
+  "logo": "/mobile-apps/maze/logo.png",
+  "apk": "/mobile-apps/maze/maze.apk",
+  "apkBuild": "debug",
+  "apkSha256": "d78c264e4abe5eeb38e0a1dcfa3868880d86afb754f5d14122f47bcd040ff865",
+  "applicationId": "com.carpeincedo.mobile.mazemate",
+  "apkSignatureVerified": true
+}

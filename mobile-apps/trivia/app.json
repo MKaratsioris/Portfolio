@@ -1,0 +1,15 @@
+{
+  "title": "Trivia",
+  "category": "Games",
+  "module": "triviamate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [],
+  "logo": "/mobile-apps/trivia/logo.png",
+  "apk": "/mobile-apps/trivia/trivia.apk",
+  "apkBuild": "debug",
+  "apkSha256": "92ddea11eb140032bebdac97fab1c833c4c25e5ae1ded1804e213757b9d0bc08",
+  "applicationId": "com.carpeincedo.mobile.triviamate",
+  "apkSignatureVerified": true
+}

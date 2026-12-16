@@ -1,0 +1,15 @@
+{
+  "title": "Chess",
+  "category": "Games",
+  "module": "chessmate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [],
+  "logo": "/mobile-apps/chess/logo.png",
+  "apk": "/mobile-apps/chess/chess.apk",
+  "apkBuild": "debug",
+  "apkSha256": "fb39ddee03f5406c6169a3e23c2c62f85fa52c7d2b117bf019a2cdcb82c21d97",
+  "applicationId": "com.carpeincedo.mobile.chessmate",
+  "apkSignatureVerified": true
+}

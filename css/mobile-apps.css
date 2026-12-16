@@ -1,0 +1,40 @@
+.mobile-app-pages main .projects-section { padding: 18rem 0 6rem; min-height: 75vh; justify-content: flex-start; }
+.mobile-app-pages main .projects-section .projects-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.mobile-app-pages main .projects-section .projects-card { align-self: stretch; min-width: 0; }
+.app-logo { width: 100px; height: 100px; object-fit: contain; border-radius: 20px; }
+.mobile-app-pages .description { line-height: 1.9; overflow-wrap: anywhere; }
+.mobile-app-pages button { border: 0; cursor: pointer; }
+.mobile-app-pages a:focus-visible, .mobile-app-pages button:focus-visible { outline: 3px solid var(--theme-color); outline-offset: 5px; }
+.dialog-open { overflow: hidden; }
+.apps-dialog { position: fixed; inset: 0; margin: auto; width: min(1120px, calc(100% - 4rem)); max-width: none; max-height: calc(100dvh - 4rem); padding: 0; border: 0; border-radius: 20px; background: #f6f7fc; box-shadow: 0 24px 80px #17243c40; }
+.apps-dialog::backdrop { background: rgb(20 30 48 / 55%); backdrop-filter: blur(4px); }
+.dialog-content { position: relative; padding: 6rem 3rem 3rem; }
+.dialog-close { position: absolute; top: 1rem; right: 1.3rem; width: 4.4rem; height: 4.4rem; background: white; border-radius: 50%; font-size: 3rem; line-height: 1; }
+.dialog-close:hover { background: #e6f3ff; }
+.modal-apps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; }
+.app-card { display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 2.4rem; padding: 2.4rem 1rem; min-width: 0; border-radius: 20px; background: white; box-shadow: 0 0 35px rgb(140 152 164 / 13%); }
+.app-card .btn { max-width: 100%; text-align: center; cursor: default; }
+.app-name { font-size: 1.8rem; font-weight: 500; text-align: center; overflow-wrap: anywhere; }
+.app-detail-link { display: flex; flex-direction: column; align-items: center; gap: 2rem; }
+.app-detail-link:hover .app-name { color: var(--theme-color); }
+.app-card a.btn { cursor: pointer; }
+.app-card .development { background: #e8edf3; color: #5c6069; }
+/* Preserve touch, wheel and keyboard scrolling without visible scrollbars. */
+.apps-dialog { scrollbar-width: none; -ms-overflow-style: none; }
+.apps-dialog::-webkit-scrollbar { display: none; width: 0; height: 0; }
+.app-card .download:disabled { background: var(--theme-color); color: white; }
+.app-card .development:disabled { background: #e8edf3; color: #5c6069; }
+@media (max-width: 1000px) {
+    .mobile-app-pages main .projects-section .projects-cards, .modal-apps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 580px) {
+    .mobile-app-pages main .projects-section { padding-top: 14rem; }
+    .mobile-app-pages main .projects-section .projects-cards { grid-template-columns: minmax(0, 1fr); }
+    .apps-dialog { width: calc(100% - 2rem); max-height: calc(100dvh - 2rem); }
+    .dialog-content { padding: 6rem 1.2rem 1.2rem; }
+    .modal-apps { gap: 1.2rem; }
+    .app-card { padding: 2rem .8rem; }
+    .app-card .btn { font-size: 1.2rem; padding: 1rem .7rem; }
+    .app-card .app-logo { width: 80px; height: 80px; }
+}
+@media (max-width: 340px) { .modal-apps { grid-template-columns: minmax(0, 1fr); } }

@@ -1,0 +1,19 @@
+{
+  "title": "Sudoku",
+  "category": "Games",
+  "module": "sudokumate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/sudoku/screenshots/01.png",
+    "/mobile-apps/sudoku/screenshots/02.png",
+    "/mobile-apps/sudoku/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/sudoku/logo.png",
+  "apk": "/mobile-apps/sudoku/sudoku.apk",
+  "apkBuild": "debug",
+  "apkSha256": "459be96ca536f70804eca8cb16ac15f6f5248f0790594a097a2ac47a8ea795ff",
+  "applicationId": "com.carpeincedo.mobile.sudokumate",
+  "apkSignatureVerified": true
+}

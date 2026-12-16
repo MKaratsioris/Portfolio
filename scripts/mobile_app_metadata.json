@@ -1,0 +1,587 @@
+{
+  "scoremate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [],
+    "logo": "/mobile-apps/music-composition/logo.png",
+    "apk": "/mobile-apps/music-composition/music-composition.apk",
+    "apkBuild": "debug",
+    "apkSha256": "40a753b81c9763a10ca0c69024002143d334eabb653cdb852e354670fc589be5",
+    "applicationId": "com.carpeincedo.mobile.scoremate",
+    "apkSignatureVerified": true
+  },
+  "taskmate": {
+    "version": "1.4.1",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/tasks/screenshots/01.png",
+      "/mobile-apps/tasks/screenshots/02.png",
+      "/mobile-apps/tasks/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/tasks/logo.png",
+    "apk": "/mobile-apps/tasks/tasks.apk",
+    "apkBuild": "release",
+    "apkSha256": "cdcb1934959299600c3bbbbd8a9f25d925df926e33e34cd31df9ef77e0b2cd71",
+    "applicationId": "com.carpeincedo.mobile.tasks",
+    "apkSignatureVerified": true
+  },
+  "calcmate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/calculator/screenshots/01.png",
+      "/mobile-apps/calculator/screenshots/02.png",
+      "/mobile-apps/calculator/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/calculator/logo.png",
+    "apk": "/mobile-apps/calculator/calculator.apk",
+    "apkBuild": "debug",
+    "apkSha256": "b8e6ac88cddd8dc26a202148236bf8a9672f56027da82e223814c0387dff5144",
+    "applicationId": "com.carpeincedo.mobile.calcmate",
+    "apkSignatureVerified": true
+  },
+  "notemate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/notepad/screenshots/01.png",
+      "/mobile-apps/notepad/screenshots/02.png",
+      "/mobile-apps/notepad/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/notepad/logo.png",
+    "apk": "/mobile-apps/notepad/notepad.apk",
+    "apkBuild": "debug",
+    "apkSha256": "01dbd4c61ff7af3fe3161129e550713dc6e83025c21e1b4b4103f9c4962023e1",
+    "applicationId": "com.carpeincedo.mobile.notemate",
+    "apkSignatureVerified": true
+  },
+  "bookmate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/library/screenshots/01.png",
+      "/mobile-apps/library/screenshots/02.png",
+      "/mobile-apps/library/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/library/logo.png",
+    "apk": "/mobile-apps/library/library.apk",
+    "apkBuild": "debug",
+    "apkSha256": "67b6eba9930e8eb70481b1bb1d68b4452da132056ea30130ee9dbb90fa3d5201",
+    "applicationId": "com.carpeincedo.mobile.bookmate",
+    "apkSignatureVerified": true
+  },
+  "musicmate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [],
+    "logo": "/mobile-apps/music/logo.png",
+    "apk": "/mobile-apps/music/music.apk",
+    "apkBuild": "debug",
+    "apkSha256": "952eb5cebc2479b8d5d2483f493a261651cad76f42122ae0052396643351913b",
+    "applicationId": "com.carpeincedo.mobile.musicmate",
+    "apkSignatureVerified": true
+  },
+  "passwordmate": {
+    "version": "1.1.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/passwords/screenshots/01.jpg",
+      "/mobile-apps/passwords/screenshots/02.jpg",
+      "/mobile-apps/passwords/screenshots/03.jpg"
+    ],
+    "logo": "/mobile-apps/passwords/logo.png",
+    "apk": "/mobile-apps/passwords/passwords.apk",
+    "apkBuild": "debug",
+    "apkSha256": "15235b27928364f1d3ee78b0a678f5004ba5d39230076250a25241975dc631cb",
+    "screenshotSource": "Bundled web interface, demo-generated passwords; native screenshot protection preserved.",
+    "applicationId": "com.carpeincedo.mobile.passwordmate",
+    "apkSignatureVerified": true
+  },
+  "clockmate": {
+    "version": "1.4.1",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/clock/screenshots/01.png",
+      "/mobile-apps/clock/screenshots/02.png",
+      "/mobile-apps/clock/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/clock/logo.png",
+    "apk": "/mobile-apps/clock/clock.apk",
+    "apkBuild": "debug",
+    "apkSha256": "66c20d399bcdc56fda0f039303f0ccc337eb1967f6b06feb7c0ecb193e68da0d",
+    "applicationId": "com.carpeincedo.mobile.timemate",
+    "apkSignatureVerified": true
+  },
+  "qrmate": {
+    "version": "1.1.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/qr/screenshots/01.png",
+      "/mobile-apps/qr/screenshots/02.png",
+      "/mobile-apps/qr/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/qr/logo.png",
+    "apk": "/mobile-apps/qr/qr.apk",
+    "apkBuild": "debug",
+    "apkSha256": "2eff3bc94150757974f077a557f4b94c455460f535630c3a904737cc8c224946",
+    "applicationId": "com.carpeincedo.mobile.qrmate",
+    "apkSignatureVerified": true
+  },
+  "recipemate": {
+    "version": "1.1.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/recipes/screenshots/01.png",
+      "/mobile-apps/recipes/screenshots/02.png",
+      "/mobile-apps/recipes/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/recipes/logo.png",
+    "apk": "/mobile-apps/recipes/recipes.apk",
+    "apkBuild": "debug",
+    "apkSha256": "abe93fe8dbb115bd145a81b9d325355dd01c3246a2b62d41c24c40b1f82cfc4b",
+    "applicationId": "com.carpeincedo.mobile.recipesmate",
+    "apkSignatureVerified": true
+  },
+  "steganomate": {
+    "version": "1.1.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/steganography/screenshots/01.png",
+      "/mobile-apps/steganography/screenshots/02.png",
+      "/mobile-apps/steganography/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/steganography/logo.png",
+    "apk": "/mobile-apps/steganography/steganography.apk",
+    "apkBuild": "debug",
+    "apkSha256": "35098bb52a03e4a18d754f380a9ca8f7f8050fc859b7c3f6477f7fdd5a49b2ca",
+    "applicationId": "com.carpeincedo.mobile.steganographymate",
+    "apkSignatureVerified": true
+  },
+  "translatemate": {
+    "version": "1.2.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/translate/screenshots/01.png",
+      "/mobile-apps/translate/screenshots/02.png",
+      "/mobile-apps/translate/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/translate/logo.png",
+    "apk": "/mobile-apps/translate/translate.apk",
+    "apkBuild": "debug",
+    "apkSha256": "2e4f4092b0921e5638e853c6657ea61f9389c399d0990a2d22a5e330a02ce39f",
+    "applicationId": "com.carpeincedo.mobile.translatormate",
+    "apkSignatureVerified": true
+  },
+  "weathermate": {
+    "version": "1.1.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/weather/screenshots/01.png",
+      "/mobile-apps/weather/screenshots/02.png",
+      "/mobile-apps/weather/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/weather/logo.png",
+    "apk": "/mobile-apps/weather/weather.apk",
+    "apkBuild": "debug",
+    "apkSha256": "b2c2a86a2b16a042c6a01ec0751dc20e42b8431cb00480191437fcc3a294a215",
+    "applicationId": "com.carpeincedo.mobile.weathermate",
+    "apkSignatureVerified": true
+  },
+  "fitnessmate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/fitness/screenshots/01.png",
+      "/mobile-apps/fitness/screenshots/02.png",
+      "/mobile-apps/fitness/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/fitness/logo.png",
+    "apk": "/mobile-apps/fitness/fitness.apk",
+    "apkBuild": "debug",
+    "apkSha256": "3a9299a9ca2b1dfce3c7121f612afce50130db56fdac8faa9a933201617dbabb",
+    "applicationId": "com.carpeincedo.mobile.fitnessmate",
+    "apkSignatureVerified": true
+  },
+  "calendarmate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/calendar/screenshots/01.png",
+      "/mobile-apps/calendar/screenshots/02.png",
+      "/mobile-apps/calendar/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/calendar/logo.png",
+    "apk": "/mobile-apps/calendar/calendar.apk",
+    "apkBuild": "debug",
+    "apkSha256": "283f585dc23ec9b2ae0a2cc436c25c2dd017f74a4696f421275c6db7759a37dc",
+    "applicationId": "com.carpeincedo.mobile.calendarmate",
+    "apkSignatureVerified": true
+  },
+  "financemate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/finance/screenshots/01.png",
+      "/mobile-apps/finance/screenshots/02.png",
+      "/mobile-apps/finance/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/finance/logo.png",
+    "apk": "/mobile-apps/finance/finance.apk",
+    "apkBuild": "debug",
+    "apkSha256": "f940e957d237746ec8794eb1403b2b3c07f7bb0554b3b829479deeb9528fbeeb",
+    "applicationId": "com.carpeincedo.mobile.financemate",
+    "apkSignatureVerified": true
+  },
+  "mapmate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [],
+    "logo": "/mobile-apps/map/logo.png",
+    "apk": "/mobile-apps/map/map.apk",
+    "apkBuild": "debug",
+    "apkSha256": "675f2ce6d6da211a2edc444df8b9d9e85d142f1c599c7a5e11ad4ca7450be1ab",
+    "applicationId": "com.carpeincedo.mobile.mapmate",
+    "apkSignatureVerified": true
+  },
+  "flightmate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/flight-radar/screenshots/01.png",
+      "/mobile-apps/flight-radar/screenshots/02.png",
+      "/mobile-apps/flight-radar/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/flight-radar/logo.png",
+    "apk": "/mobile-apps/flight-radar/flight-radar.apk",
+    "apkBuild": "debug",
+    "apkSha256": "274fb0f55014e5321c28eee5ac95c1e4bd69f54b9a17190710411aa32399c997",
+    "applicationId": "com.carpeincedo.mobile.flightradarmate",
+    "apkSignatureVerified": true
+  },
+  "videomate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/videos/screenshots/01.png",
+      "/mobile-apps/videos/screenshots/02.png",
+      "/mobile-apps/videos/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/videos/logo.png",
+    "apk": "/mobile-apps/videos/videos.apk",
+    "apkBuild": "debug",
+    "apkSha256": "111021961f4ecfa9eb29bf5356e3ba9d2c7adfa5a5ab758de43712488db8c672",
+    "applicationId": "com.carpeincedo.mobile.videomate",
+    "apkSignatureVerified": true
+  },
+  "photomate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/photos/screenshots/01.png",
+      "/mobile-apps/photos/screenshots/02.png",
+      "/mobile-apps/photos/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/photos/logo.png",
+    "apk": "/mobile-apps/photos/photos.apk",
+    "apkBuild": "debug",
+    "apkSha256": "972a6ac105dd3015b11fc057b5cc26b078bf4d78456bd2b8afe43edee45a524d",
+    "applicationId": "com.carpeincedo.mobile.photosmate",
+    "apkSignatureVerified": true
+  },
+  "tictactoemate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/tic-tac-toe/screenshots/01.png",
+      "/mobile-apps/tic-tac-toe/screenshots/02.png",
+      "/mobile-apps/tic-tac-toe/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/tic-tac-toe/logo.png",
+    "apk": "/mobile-apps/tic-tac-toe/tic-tac-toe.apk",
+    "apkBuild": "debug",
+    "apkSha256": "b04896af43a8cfdf36c3df8c7cef7457d6e211694c0eb4467debdcdcfc90222e",
+    "applicationId": "com.carpeincedo.mobile.tictactoemate",
+    "apkSignatureVerified": true
+  },
+  "sudokumate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/sudoku/screenshots/01.png",
+      "/mobile-apps/sudoku/screenshots/02.png",
+      "/mobile-apps/sudoku/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/sudoku/logo.png",
+    "apk": "/mobile-apps/sudoku/sudoku.apk",
+    "apkBuild": "debug",
+    "apkSha256": "459be96ca536f70804eca8cb16ac15f6f5248f0790594a097a2ac47a8ea795ff",
+    "applicationId": "com.carpeincedo.mobile.sudokumate",
+    "apkSignatureVerified": true
+  },
+  "snakemate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/snake/screenshots/01.png",
+      "/mobile-apps/snake/screenshots/02.png",
+      "/mobile-apps/snake/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/snake/logo.png",
+    "apk": "/mobile-apps/snake/snake.apk",
+    "apkBuild": "debug",
+    "apkSha256": "0449d40b5ebc175fc58b44f38b7a8117dbb5a8d02328c5476dde42561c9b2520",
+    "applicationId": "com.carpeincedo.mobile.snakemate",
+    "apkSignatureVerified": true
+  },
+  "mazemate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [],
+    "logo": "/mobile-apps/maze/logo.png",
+    "apk": "/mobile-apps/maze/maze.apk",
+    "apkBuild": "debug",
+    "apkSha256": "d78c264e4abe5eeb38e0a1dcfa3868880d86afb754f5d14122f47bcd040ff865",
+    "applicationId": "com.carpeincedo.mobile.mazemate",
+    "apkSignatureVerified": true
+  },
+  "hangmanmate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/hangman/screenshots/01.png",
+      "/mobile-apps/hangman/screenshots/02.png",
+      "/mobile-apps/hangman/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/hangman/logo.png",
+    "apk": "/mobile-apps/hangman/hangman.apk",
+    "apkBuild": "debug",
+    "apkSha256": "3074f898a5790bc0b9d31ab54b6e88a55ec2b9cc66f9cce599a2bbcec2dfaaa6",
+    "applicationId": "com.carpeincedo.mobile.hangmanmate",
+    "apkSignatureVerified": true
+  },
+  "dicemate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [],
+    "logo": "/mobile-apps/dice-roller/logo.png",
+    "apk": "/mobile-apps/dice-roller/dice-roller.apk",
+    "apkBuild": "debug",
+    "apkSha256": "5128773b191ce36d4619535e86d478fd6af70632d4a6bde7c130e5f4c9d6c97c",
+    "applicationId": "com.carpeincedo.mobile.dicesmate",
+    "apkSignatureVerified": true
+  },
+  "chessmate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [],
+    "logo": "/mobile-apps/chess/logo.png",
+    "apk": "/mobile-apps/chess/chess.apk",
+    "apkBuild": "debug",
+    "apkSha256": "fb39ddee03f5406c6169a3e23c2c62f85fa52c7d2b117bf019a2cdcb82c21d97",
+    "applicationId": "com.carpeincedo.mobile.chessmate",
+    "apkSignatureVerified": true
+  },
+  "backgammonmate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [],
+    "logo": "/mobile-apps/backgammon/logo.png",
+    "apk": "/mobile-apps/backgammon/backgammon.apk",
+    "apkBuild": "debug",
+    "apkSha256": "f3b6224a1c9cd1ebde3bace92678798acd4af8500e2815c9bdc917ea1955e7d5",
+    "applicationId": "com.carpeincedo.mobile.backgammonmate",
+    "apkSignatureVerified": true
+  },
+  "triviamate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [],
+    "logo": "/mobile-apps/trivia/logo.png",
+    "apk": "/mobile-apps/trivia/trivia.apk",
+    "apkBuild": "debug",
+    "apkSha256": "92ddea11eb140032bebdac97fab1c833c4c25e5ae1ded1804e213757b9d0bc08",
+    "applicationId": "com.carpeincedo.mobile.triviamate",
+    "apkSignatureVerified": true
+  },
+  "vaultquestmate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [],
+    "logo": "/mobile-apps/vault-quest/logo.png",
+    "apk": "/mobile-apps/vault-quest/vault-quest.apk",
+    "apkBuild": "debug",
+    "apkSha256": "01f8a997f24aebe0e82f7d6c53c736ebbf9db6dfd4bc35ba68b6b5a44589f309",
+    "applicationId": "com.carpeincedo.mobile.vaultquestmate",
+    "apkSignatureVerified": true
+  },
+  "casino": {
+    "version": "1.2.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/casino/screenshots/01.png",
+      "/mobile-apps/casino/screenshots/02.png",
+      "/mobile-apps/casino/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/casino/logo.svg",
+    "apk": "/mobile-apps/casino/casino.apk",
+    "apkBuild": "debug",
+    "apkSha256": "b5374fcfec7b885a948fdf8b2424780f942a661bd9e5398420d6a54cab2d4fee",
+    "applicationId": "com.carpeincedo.mobile.casino",
+    "apkSignatureVerified": true
+  },
+  "cinema": {
+    "version": "1.2.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [],
+    "logo": "/mobile-apps/cinema/logo.png",
+    "apk": "/mobile-apps/cinema/cinema.apk",
+    "apkBuild": "debug",
+    "apkSha256": "a5c6eea0f9b0da397a4b86ce89004c515d03870ab509137efa119fe1bbd1b8f3",
+    "applicationId": "com.carpeincedo.mobile.cinema",
+    "apkSignatureVerified": true
+  },
+  "chefcoach": {
+    "version": "1.2.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/chef-coach/screenshots/01.png",
+      "/mobile-apps/chef-coach/screenshots/02.png",
+      "/mobile-apps/chef-coach/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/chef-coach/logo.png",
+    "apk": "/mobile-apps/chef-coach/chef-coach.apk",
+    "apkBuild": "debug",
+    "apkSha256": "b23aa9132360e19bdd93da73882ced4022effba634f87ecb4084575f1c5f85e7",
+    "applicationId": "com.carpeincedo.mobile.chefcoach",
+    "apkSignatureVerified": true
+  },
+  "cookandgather": {
+    "version": "1.2.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/cook-mate/screenshots/01.png",
+      "/mobile-apps/cook-mate/screenshots/02.png",
+      "/mobile-apps/cook-mate/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/cook-mate/logo.png",
+    "apk": "/mobile-apps/cook-mate/cook-mate.apk",
+    "apkBuild": "debug",
+    "apkSha256": "54d623ba6a2f85d58aa8ebc24897e85022ea848487d46957e38b43f8799ee63b",
+    "applicationId": "com.carpeincedo.mobile.cookandgather",
+    "apkSignatureVerified": true
+  },
+  "secretary": {
+    "version": "1.1.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/secretary/screenshots/01.png",
+      "/mobile-apps/secretary/screenshots/02.png",
+      "/mobile-apps/secretary/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/secretary/logo.png",
+    "apk": "/mobile-apps/secretary/secretary.apk",
+    "apkBuild": "debug",
+    "apkSha256": "e410f55a9fc4578b5af0106e89360a5ec6c2353c27e485fc98a1b8db6a3dc858",
+    "applicationId": "com.carpeincedo.mobile.secretary",
+    "apkSignatureVerified": true
+  },
+  "chatmate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/chat/screenshots/01.png",
+      "/mobile-apps/chat/screenshots/02.png",
+      "/mobile-apps/chat/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/chat/logo.svg",
+    "apk": "/mobile-apps/chat/chat.apk",
+    "apkBuild": "debug",
+    "apkSha256": "6563d49a38efcdd89a8918b82775558f5196ffdfde877ffea1bee02ce65401df",
+    "applicationId": "com.carpeincedo.mobile.chatmate",
+    "apkSignatureVerified": true
+  },
+  "vpnmate": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/vpn/screenshots/01.png",
+      "/mobile-apps/vpn/screenshots/02.png",
+      "/mobile-apps/vpn/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/vpn/logo.svg",
+    "apk": "/mobile-apps/vpn/vpn.apk",
+    "apkBuild": "debug",
+    "apkSha256": "56bdaa34969bea45e21b65af5199594c00638c1c423ddf41d2bce9cfe2b8a214",
+    "applicationId": "com.carpeincedo.mobile.vpnmate",
+    "apkSignatureVerified": true
+  },
+  "flightsearch": {
+    "version": "1.0.0",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/flights/screenshots/01.png",
+      "/mobile-apps/flights/screenshots/02.png",
+      "/mobile-apps/flights/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/flights/logo.svg",
+    "apk": "/mobile-apps/flights/flights.apk",
+    "apkBuild": "debug",
+    "apkSha256": "365206b2b79b45a96cc43467d1e6536a8ce5365b6eb70f538d50fe235f900491",
+    "applicationId": "com.carpeincedo.mobile.flightsearch",
+    "apkSignatureVerified": true
+  },
+  "choreo": {
+    "version": "0.2.1",
+    "downloads": null,
+    "updated": null,
+    "screenshots": [
+      "/mobile-apps/choreography/screenshots/01.png",
+      "/mobile-apps/choreography/screenshots/02.png",
+      "/mobile-apps/choreography/screenshots/03.png"
+    ],
+    "logo": "/mobile-apps/choreography/logo.png",
+    "apk": "/mobile-apps/choreography/choreography.apk",
+    "apkBuild": "debug",
+    "apkSha256": "f51a14da7ee8e3bedcc3b443d52a8516fc184630473f03bf97705a258b8c6675",
+    "applicationId": "com.carpeincedo.mobile.choreo",
+    "apkSignatureVerified": true
+  }
+}

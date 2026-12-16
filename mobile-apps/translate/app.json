@@ -1,0 +1,19 @@
+{
+  "title": "Translate",
+  "category": "Travel",
+  "module": "translatemate",
+  "version": "1.2.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/translate/screenshots/01.png",
+    "/mobile-apps/translate/screenshots/02.png",
+    "/mobile-apps/translate/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/translate/logo.png",
+  "apk": "/mobile-apps/translate/translate.apk",
+  "apkBuild": "debug",
+  "apkSha256": "2e4f4092b0921e5638e853c6657ea61f9389c399d0990a2d22a5e330a02ce39f",
+  "applicationId": "com.carpeincedo.mobile.translatormate",
+  "apkSignatureVerified": true
+}

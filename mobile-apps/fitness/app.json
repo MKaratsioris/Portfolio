@@ -1,0 +1,19 @@
+{
+  "title": "Fitness",
+  "category": "Hobbies",
+  "module": "fitnessmate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/fitness/screenshots/01.png",
+    "/mobile-apps/fitness/screenshots/02.png",
+    "/mobile-apps/fitness/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/fitness/logo.png",
+  "apk": "/mobile-apps/fitness/fitness.apk",
+  "apkBuild": "debug",
+  "apkSha256": "3a9299a9ca2b1dfce3c7121f612afce50130db56fdac8faa9a933201617dbabb",
+  "applicationId": "com.carpeincedo.mobile.fitnessmate",
+  "apkSignatureVerified": true
+}

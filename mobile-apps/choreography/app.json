@@ -1,0 +1,19 @@
+{
+  "title": "Choreography",
+  "category": "Hobbies",
+  "module": "choreo",
+  "version": "0.2.1",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/choreography/screenshots/01.png",
+    "/mobile-apps/choreography/screenshots/02.png",
+    "/mobile-apps/choreography/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/choreography/logo.png",
+  "apk": "/mobile-apps/choreography/choreography.apk",
+  "apkBuild": "debug",
+  "apkSha256": "f51a14da7ee8e3bedcc3b443d52a8516fc184630473f03bf97705a258b8c6675",
+  "applicationId": "com.carpeincedo.mobile.choreo",
+  "apkSignatureVerified": true
+}

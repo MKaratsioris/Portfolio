@@ -1,0 +1,19 @@
+{
+  "title": "Weather",
+  "category": "Travel",
+  "module": "weathermate",
+  "version": "1.1.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/weather/screenshots/01.png",
+    "/mobile-apps/weather/screenshots/02.png",
+    "/mobile-apps/weather/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/weather/logo.png",
+  "apk": "/mobile-apps/weather/weather.apk",
+  "apkBuild": "debug",
+  "apkSha256": "b2c2a86a2b16a042c6a01ec0751dc20e42b8431cb00480191437fcc3a294a215",
+  "applicationId": "com.carpeincedo.mobile.weathermate",
+  "apkSignatureVerified": true
+}

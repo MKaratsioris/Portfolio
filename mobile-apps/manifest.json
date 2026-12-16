@@ -1,0 +1,236 @@
+[
+  {
+    "title": "Tasks",
+    "folder": "mobile-apps/tasks",
+    "apk": "/mobile-apps/tasks/tasks.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Calendar",
+    "folder": "mobile-apps/calendar",
+    "apk": "/mobile-apps/calendar/calendar.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Notepad",
+    "folder": "mobile-apps/notepad",
+    "apk": "/mobile-apps/notepad/notepad.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Calculator",
+    "folder": "mobile-apps/calculator",
+    "apk": "/mobile-apps/calculator/calculator.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Clock",
+    "folder": "mobile-apps/clock",
+    "apk": "/mobile-apps/clock/clock.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Finance",
+    "folder": "mobile-apps/finance",
+    "apk": "/mobile-apps/finance/finance.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Steganography",
+    "folder": "mobile-apps/steganography",
+    "apk": "/mobile-apps/steganography/steganography.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Passwords",
+    "folder": "mobile-apps/passwords",
+    "apk": "/mobile-apps/passwords/passwords.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "QR",
+    "folder": "mobile-apps/qr",
+    "apk": "/mobile-apps/qr/qr.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Secretary",
+    "folder": "mobile-apps/secretary",
+    "apk": "/mobile-apps/secretary/secretary.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Chat",
+    "folder": "mobile-apps/chat",
+    "apk": "/mobile-apps/chat/chat.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Cinema",
+    "folder": "mobile-apps/cinema",
+    "apk": "/mobile-apps/cinema/cinema.apk",
+    "screenshots": 0
+  },
+  {
+    "title": "Music",
+    "folder": "mobile-apps/music",
+    "apk": "/mobile-apps/music/music.apk",
+    "screenshots": 0
+  },
+  {
+    "title": "Videos",
+    "folder": "mobile-apps/videos",
+    "apk": "/mobile-apps/videos/videos.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Photos",
+    "folder": "mobile-apps/photos",
+    "apk": "/mobile-apps/photos/photos.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Library",
+    "folder": "mobile-apps/library",
+    "apk": "/mobile-apps/library/library.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Fitness",
+    "folder": "mobile-apps/fitness",
+    "apk": "/mobile-apps/fitness/fitness.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Recipes",
+    "folder": "mobile-apps/recipes",
+    "apk": "/mobile-apps/recipes/recipes.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Music Composition",
+    "folder": "mobile-apps/music-composition",
+    "apk": "/mobile-apps/music-composition/music-composition.apk",
+    "screenshots": 0
+  },
+  {
+    "title": "Chef Coach",
+    "folder": "mobile-apps/chef-coach",
+    "apk": "/mobile-apps/chef-coach/chef-coach.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Cook Mate",
+    "folder": "mobile-apps/cook-mate",
+    "apk": "/mobile-apps/cook-mate/cook-mate.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Choreography",
+    "folder": "mobile-apps/choreography",
+    "apk": "/mobile-apps/choreography/choreography.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Weather",
+    "folder": "mobile-apps/weather",
+    "apk": "/mobile-apps/weather/weather.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Flight Radar",
+    "folder": "mobile-apps/flight-radar",
+    "apk": "/mobile-apps/flight-radar/flight-radar.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Translate",
+    "folder": "mobile-apps/translate",
+    "apk": "/mobile-apps/translate/translate.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Map",
+    "folder": "mobile-apps/map",
+    "apk": "/mobile-apps/map/map.apk",
+    "screenshots": 0
+  },
+  {
+    "title": "Flights",
+    "folder": "mobile-apps/flights",
+    "apk": "/mobile-apps/flights/flights.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "VPN",
+    "folder": "mobile-apps/vpn",
+    "apk": "/mobile-apps/vpn/vpn.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Tic Tac Toe",
+    "folder": "mobile-apps/tic-tac-toe",
+    "apk": "/mobile-apps/tic-tac-toe/tic-tac-toe.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Sudoku",
+    "folder": "mobile-apps/sudoku",
+    "apk": "/mobile-apps/sudoku/sudoku.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Hangman",
+    "folder": "mobile-apps/hangman",
+    "apk": "/mobile-apps/hangman/hangman.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Dice Roller",
+    "folder": "mobile-apps/dice-roller",
+    "apk": "/mobile-apps/dice-roller/dice-roller.apk",
+    "screenshots": 0
+  },
+  {
+    "title": "Maze",
+    "folder": "mobile-apps/maze",
+    "apk": "/mobile-apps/maze/maze.apk",
+    "screenshots": 0
+  },
+  {
+    "title": "Snake",
+    "folder": "mobile-apps/snake",
+    "apk": "/mobile-apps/snake/snake.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Chess",
+    "folder": "mobile-apps/chess",
+    "apk": "/mobile-apps/chess/chess.apk",
+    "screenshots": 0
+  },
+  {
+    "title": "Backgammon",
+    "folder": "mobile-apps/backgammon",
+    "apk": "/mobile-apps/backgammon/backgammon.apk",
+    "screenshots": 0
+  },
+  {
+    "title": "Casino",
+    "folder": "mobile-apps/casino",
+    "apk": "/mobile-apps/casino/casino.apk",
+    "screenshots": 3
+  },
+  {
+    "title": "Trivia",
+    "folder": "mobile-apps/trivia",
+    "apk": "/mobile-apps/trivia/trivia.apk",
+    "screenshots": 0
+  },
+  {
+    "title": "Vault Quest",
+    "folder": "mobile-apps/vault-quest",
+    "apk": "/mobile-apps/vault-quest/vault-quest.apk",
+    "screenshots": 0
+  }
+]

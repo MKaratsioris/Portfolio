@@ -1,0 +1,19 @@
+{
+  "title": "Tic Tac Toe",
+  "category": "Games",
+  "module": "tictactoemate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/tic-tac-toe/screenshots/01.png",
+    "/mobile-apps/tic-tac-toe/screenshots/02.png",
+    "/mobile-apps/tic-tac-toe/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/tic-tac-toe/logo.png",
+  "apk": "/mobile-apps/tic-tac-toe/tic-tac-toe.apk",
+  "apkBuild": "debug",
+  "apkSha256": "b04896af43a8cfdf36c3df8c7cef7457d6e211694c0eb4467debdcdcfc90222e",
+  "applicationId": "com.carpeincedo.mobile.tictactoemate",
+  "apkSignatureVerified": true
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Flight Radar",
+  "category": "Travel",
+  "module": "flightmate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/flight-radar/screenshots/01.png",
+    "/mobile-apps/flight-radar/screenshots/02.png",
+    "/mobile-apps/flight-radar/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/flight-radar/logo.png",
+  "apk": "/mobile-apps/flight-radar/flight-radar.apk",
+  "apkBuild": "debug",
+  "apkSha256": "274fb0f55014e5321c28eee5ac95c1e4bd69f54b9a17190710411aa32399c997",
+  "applicationId": "com.carpeincedo.mobile.flightradarmate",
+  "apkSignatureVerified": true
+}

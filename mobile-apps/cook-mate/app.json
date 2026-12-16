@@ -1,0 +1,19 @@
+{
+  "title": "Cook Mate",
+  "category": "Hobbies",
+  "module": "cookandgather",
+  "version": "1.2.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/cook-mate/screenshots/01.png",
+    "/mobile-apps/cook-mate/screenshots/02.png",
+    "/mobile-apps/cook-mate/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/cook-mate/logo.png",
+  "apk": "/mobile-apps/cook-mate/cook-mate.apk",
+  "apkBuild": "debug",
+  "apkSha256": "54d623ba6a2f85d58aa8ebc24897e85022ea848487d46957e38b43f8799ee63b",
+  "applicationId": "com.carpeincedo.mobile.cookandgather",
+  "apkSignatureVerified": true
+}

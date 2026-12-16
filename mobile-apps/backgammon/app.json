@@ -1,0 +1,15 @@
+{
+  "title": "Backgammon",
+  "category": "Games",
+  "module": "backgammonmate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [],
+  "logo": "/mobile-apps/backgammon/logo.png",
+  "apk": "/mobile-apps/backgammon/backgammon.apk",
+  "apkBuild": "debug",
+  "apkSha256": "f3b6224a1c9cd1ebde3bace92678798acd4af8500e2815c9bdc917ea1955e7d5",
+  "applicationId": "com.carpeincedo.mobile.backgammonmate",
+  "apkSignatureVerified": true
+}

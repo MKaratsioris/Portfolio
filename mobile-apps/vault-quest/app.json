@@ -1,0 +1,15 @@
+{
+  "title": "Vault Quest",
+  "category": "Games",
+  "module": "vaultquestmate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [],
+  "logo": "/mobile-apps/vault-quest/logo.png",
+  "apk": "/mobile-apps/vault-quest/vault-quest.apk",
+  "apkBuild": "debug",
+  "apkSha256": "01f8a997f24aebe0e82f7d6c53c736ebbf9db6dfd4bc35ba68b6b5a44589f309",
+  "applicationId": "com.carpeincedo.mobile.vaultquestmate",
+  "apkSignatureVerified": true
+}

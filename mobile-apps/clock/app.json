@@ -1,0 +1,19 @@
+{
+  "title": "Clock",
+  "category": "Tools",
+  "module": "clockmate",
+  "version": "1.4.1",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/clock/screenshots/01.png",
+    "/mobile-apps/clock/screenshots/02.png",
+    "/mobile-apps/clock/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/clock/logo.png",
+  "apk": "/mobile-apps/clock/clock.apk",
+  "apkBuild": "debug",
+  "apkSha256": "66c20d399bcdc56fda0f039303f0ccc337eb1967f6b06feb7c0ecb193e68da0d",
+  "applicationId": "com.carpeincedo.mobile.timemate",
+  "apkSignatureVerified": true
+}

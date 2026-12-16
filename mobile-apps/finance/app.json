@@ -1,0 +1,19 @@
+{
+  "title": "Finance",
+  "category": "Tools",
+  "module": "financemate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/finance/screenshots/01.png",
+    "/mobile-apps/finance/screenshots/02.png",
+    "/mobile-apps/finance/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/finance/logo.png",
+  "apk": "/mobile-apps/finance/finance.apk",
+  "apkBuild": "debug",
+  "apkSha256": "f940e957d237746ec8794eb1403b2b3c07f7bb0554b3b829479deeb9528fbeeb",
+  "applicationId": "com.carpeincedo.mobile.financemate",
+  "apkSignatureVerified": true
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Music Composition",
+  "category": "Hobbies",
+  "module": "scoremate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [],
+  "logo": "/mobile-apps/music-composition/logo.png",
+  "apk": "/mobile-apps/music-composition/music-composition.apk",
+  "apkBuild": "debug",
+  "apkSha256": "40a753b81c9763a10ca0c69024002143d334eabb653cdb852e354670fc589be5",
+  "applicationId": "com.carpeincedo.mobile.scoremate",
+  "apkSignatureVerified": true
+}

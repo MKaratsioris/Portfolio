@@ -1,0 +1,19 @@
+{
+  "title": "Calendar",
+  "category": "Tools",
+  "module": "calendarmate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/calendar/screenshots/01.png",
+    "/mobile-apps/calendar/screenshots/02.png",
+    "/mobile-apps/calendar/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/calendar/logo.png",
+  "apk": "/mobile-apps/calendar/calendar.apk",
+  "apkBuild": "debug",
+  "apkSha256": "283f585dc23ec9b2ae0a2cc436c25c2dd017f74a4696f421275c6db7759a37dc",
+  "applicationId": "com.carpeincedo.mobile.calendarmate",
+  "apkSignatureVerified": true
+}

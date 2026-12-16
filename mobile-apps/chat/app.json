@@ -1,0 +1,19 @@
+{
+  "title": "Chat",
+  "category": "Tools",
+  "module": "chatmate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/chat/screenshots/01.png",
+    "/mobile-apps/chat/screenshots/02.png",
+    "/mobile-apps/chat/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/chat/logo.svg",
+  "apk": "/mobile-apps/chat/chat.apk",
+  "apkBuild": "debug",
+  "apkSha256": "6563d49a38efcdd89a8918b82775558f5196ffdfde877ffea1bee02ce65401df",
+  "applicationId": "com.carpeincedo.mobile.chatmate",
+  "apkSignatureVerified": true
+}

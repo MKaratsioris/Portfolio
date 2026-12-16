@@ -1,0 +1,19 @@
+{
+  "title": "VPN",
+  "category": "Travel",
+  "module": "vpnmate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/vpn/screenshots/01.png",
+    "/mobile-apps/vpn/screenshots/02.png",
+    "/mobile-apps/vpn/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/vpn/logo.svg",
+  "apk": "/mobile-apps/vpn/vpn.apk",
+  "apkBuild": "debug",
+  "apkSha256": "56bdaa34969bea45e21b65af5199594c00638c1c423ddf41d2bce9cfe2b8a214",
+  "applicationId": "com.carpeincedo.mobile.vpnmate",
+  "apkSignatureVerified": true
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Tasks",
+  "category": "Tools",
+  "module": "taskmate",
+  "version": "1.4.1",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/tasks/screenshots/01.png",
+    "/mobile-apps/tasks/screenshots/02.png",
+    "/mobile-apps/tasks/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/tasks/logo.png",
+  "apk": "/mobile-apps/tasks/tasks.apk",
+  "apkBuild": "release",
+  "apkSha256": "cdcb1934959299600c3bbbbd8a9f25d925df926e33e34cd31df9ef77e0b2cd71",
+  "applicationId": "com.carpeincedo.mobile.tasks",
+  "apkSignatureVerified": true
+}

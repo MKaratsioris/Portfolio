@@ -1,0 +1,20 @@
+{
+  "title": "Passwords",
+  "category": "Tools",
+  "module": "passwordmate",
+  "version": "1.1.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/passwords/screenshots/01.jpg",
+    "/mobile-apps/passwords/screenshots/02.jpg",
+    "/mobile-apps/passwords/screenshots/03.jpg"
+  ],
+  "logo": "/mobile-apps/passwords/logo.png",
+  "apk": "/mobile-apps/passwords/passwords.apk",
+  "apkBuild": "debug",
+  "apkSha256": "15235b27928364f1d3ee78b0a678f5004ba5d39230076250a25241975dc631cb",
+  "screenshotSource": "Bundled web interface, demo-generated passwords; native screenshot protection preserved.",
+  "applicationId": "com.carpeincedo.mobile.passwordmate",
+  "apkSignatureVerified": true
+}

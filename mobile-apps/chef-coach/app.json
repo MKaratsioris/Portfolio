@@ -1,0 +1,19 @@
+{
+  "title": "Chef Coach",
+  "category": "Hobbies",
+  "module": "chefcoach",
+  "version": "1.2.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/chef-coach/screenshots/01.png",
+    "/mobile-apps/chef-coach/screenshots/02.png",
+    "/mobile-apps/chef-coach/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/chef-coach/logo.png",
+  "apk": "/mobile-apps/chef-coach/chef-coach.apk",
+  "apkBuild": "debug",
+  "apkSha256": "b23aa9132360e19bdd93da73882ced4022effba634f87ecb4084575f1c5f85e7",
+  "applicationId": "com.carpeincedo.mobile.chefcoach",
+  "apkSignatureVerified": true
+}

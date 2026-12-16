@@ -1,0 +1,19 @@
+{
+  "title": "Videos",
+  "category": "Hobbies",
+  "module": "videomate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/videos/screenshots/01.png",
+    "/mobile-apps/videos/screenshots/02.png",
+    "/mobile-apps/videos/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/videos/logo.png",
+  "apk": "/mobile-apps/videos/videos.apk",
+  "apkBuild": "debug",
+  "apkSha256": "111021961f4ecfa9eb29bf5356e3ba9d2c7adfa5a5ab758de43712488db8c672",
+  "applicationId": "com.carpeincedo.mobile.videomate",
+  "apkSignatureVerified": true
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Secretary",
+  "category": "Tools",
+  "module": "secretary",
+  "version": "1.1.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/secretary/screenshots/01.png",
+    "/mobile-apps/secretary/screenshots/02.png",
+    "/mobile-apps/secretary/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/secretary/logo.png",
+  "apk": "/mobile-apps/secretary/secretary.apk",
+  "apkBuild": "debug",
+  "apkSha256": "e410f55a9fc4578b5af0106e89360a5ec6c2353c27e485fc98a1b8db6a3dc858",
+  "applicationId": "com.carpeincedo.mobile.secretary",
+  "apkSignatureVerified": true
+}

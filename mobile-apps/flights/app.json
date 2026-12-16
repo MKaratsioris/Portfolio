@@ -1,0 +1,19 @@
+{
+  "title": "Flights",
+  "category": "Travel",
+  "module": "flightsearch",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/flights/screenshots/01.png",
+    "/mobile-apps/flights/screenshots/02.png",
+    "/mobile-apps/flights/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/flights/logo.svg",
+  "apk": "/mobile-apps/flights/flights.apk",
+  "apkBuild": "debug",
+  "apkSha256": "365206b2b79b45a96cc43467d1e6536a8ce5365b6eb70f538d50fe235f900491",
+  "applicationId": "com.carpeincedo.mobile.flightsearch",
+  "apkSignatureVerified": true
+}

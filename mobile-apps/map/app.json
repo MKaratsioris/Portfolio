@@ -1,0 +1,15 @@
+{
+  "title": "Map",
+  "category": "Travel",
+  "module": "mapmate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [],
+  "logo": "/mobile-apps/map/logo.png",
+  "apk": "/mobile-apps/map/map.apk",
+  "apkBuild": "debug",
+  "apkSha256": "675f2ce6d6da211a2edc444df8b9d9e85d142f1c599c7a5e11ad4ca7450be1ab",
+  "applicationId": "com.carpeincedo.mobile.mapmate",
+  "apkSignatureVerified": true
+}

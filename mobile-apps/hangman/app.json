@@ -1,0 +1,19 @@
+{
+  "title": "Hangman",
+  "category": "Games",
+  "module": "hangmanmate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/hangman/screenshots/01.png",
+    "/mobile-apps/hangman/screenshots/02.png",
+    "/mobile-apps/hangman/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/hangman/logo.png",
+  "apk": "/mobile-apps/hangman/hangman.apk",
+  "apkBuild": "debug",
+  "apkSha256": "3074f898a5790bc0b9d31ab54b6e88a55ec2b9cc66f9cce599a2bbcec2dfaaa6",
+  "applicationId": "com.carpeincedo.mobile.hangmanmate",
+  "apkSignatureVerified": true
+}

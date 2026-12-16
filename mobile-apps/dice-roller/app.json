@@ -1,0 +1,15 @@
+{
+  "title": "Dice Roller",
+  "category": "Games",
+  "module": "dicemate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [],
+  "logo": "/mobile-apps/dice-roller/logo.png",
+  "apk": "/mobile-apps/dice-roller/dice-roller.apk",
+  "apkBuild": "debug",
+  "apkSha256": "5128773b191ce36d4619535e86d478fd6af70632d4a6bde7c130e5f4c9d6c97c",
+  "applicationId": "com.carpeincedo.mobile.dicesmate",
+  "apkSignatureVerified": true
+}

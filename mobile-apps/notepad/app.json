@@ -1,0 +1,19 @@
+{
+  "title": "Notepad",
+  "category": "Tools",
+  "module": "notemate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/notepad/screenshots/01.png",
+    "/mobile-apps/notepad/screenshots/02.png",
+    "/mobile-apps/notepad/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/notepad/logo.png",
+  "apk": "/mobile-apps/notepad/notepad.apk",
+  "apkBuild": "debug",
+  "apkSha256": "01dbd4c61ff7af3fe3161129e550713dc6e83025c21e1b4b4103f9c4962023e1",
+  "applicationId": "com.carpeincedo.mobile.notemate",
+  "apkSignatureVerified": true
+}

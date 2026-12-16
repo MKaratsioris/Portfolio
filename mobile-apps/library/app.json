@@ -1,0 +1,19 @@
+{
+  "title": "Library",
+  "category": "Hobbies",
+  "module": "bookmate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/library/screenshots/01.png",
+    "/mobile-apps/library/screenshots/02.png",
+    "/mobile-apps/library/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/library/logo.png",
+  "apk": "/mobile-apps/library/library.apk",
+  "apkBuild": "debug",
+  "apkSha256": "67b6eba9930e8eb70481b1bb1d68b4452da132056ea30130ee9dbb90fa3d5201",
+  "applicationId": "com.carpeincedo.mobile.bookmate",
+  "apkSignatureVerified": true
+}

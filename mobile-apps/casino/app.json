@@ -1,0 +1,19 @@
+{
+  "title": "Casino",
+  "category": "Games",
+  "module": "casino",
+  "version": "1.2.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/casino/screenshots/01.png",
+    "/mobile-apps/casino/screenshots/02.png",
+    "/mobile-apps/casino/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/casino/logo.svg",
+  "apk": "/mobile-apps/casino/casino.apk",
+  "apkBuild": "debug",
+  "apkSha256": "b5374fcfec7b885a948fdf8b2424780f942a661bd9e5398420d6a54cab2d4fee",
+  "applicationId": "com.carpeincedo.mobile.casino",
+  "apkSignatureVerified": true
+}

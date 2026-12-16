@@ -1,0 +1,15 @@
+{
+  "title": "Cinema",
+  "category": "Hobbies",
+  "module": "cinema",
+  "version": "1.2.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [],
+  "logo": "/mobile-apps/cinema/logo.png",
+  "apk": "/mobile-apps/cinema/cinema.apk",
+  "apkBuild": "debug",
+  "apkSha256": "a5c6eea0f9b0da397a4b86ce89004c515d03870ab509137efa119fe1bbd1b8f3",
+  "applicationId": "com.carpeincedo.mobile.cinema",
+  "apkSignatureVerified": true
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Snake",
+  "category": "Games",
+  "module": "snakemate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/snake/screenshots/01.png",
+    "/mobile-apps/snake/screenshots/02.png",
+    "/mobile-apps/snake/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/snake/logo.png",
+  "apk": "/mobile-apps/snake/snake.apk",
+  "apkBuild": "debug",
+  "apkSha256": "0449d40b5ebc175fc58b44f38b7a8117dbb5a8d02328c5476dde42561c9b2520",
+  "applicationId": "com.carpeincedo.mobile.snakemate",
+  "apkSignatureVerified": true
+}

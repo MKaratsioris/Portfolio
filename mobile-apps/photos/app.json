@@ -1,0 +1,19 @@
+{
+  "title": "Photos",
+  "category": "Hobbies",
+  "module": "photomate",
+  "version": "1.0.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/photos/screenshots/01.png",
+    "/mobile-apps/photos/screenshots/02.png",
+    "/mobile-apps/photos/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/photos/logo.png",
+  "apk": "/mobile-apps/photos/photos.apk",
+  "apkBuild": "debug",
+  "apkSha256": "972a6ac105dd3015b11fc057b5cc26b078bf4d78456bd2b8afe43edee45a524d",
+  "applicationId": "com.carpeincedo.mobile.photosmate",
+  "apkSignatureVerified": true
+}

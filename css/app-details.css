@@ -1,0 +1,44 @@
+.app-detail { max-width: 1080px; padding: 18rem 0 7rem; }
+.detail-hero { display: flex; justify-content: space-between; align-items: center; gap: 5rem; }
+.detail-information { flex: 1; min-width: 0; }
+.detail-hero h1 { font-size: clamp(3.2rem, 5vw, 5.6rem); font-weight: 700; line-height: 1.2; color: var(--theme-color); overflow-wrap: anywhere; }
+.detail-hero > .app-logo { width: 180px; height: 180px; border-radius: 30px; }
+.app-back { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-bottom: 2rem; color: var(--theme-color); }
+.app-back svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.app-back svg, .app-back path { color: inherit; }
+.app-stats { display: flex; flex-direction: column; gap: 1rem; margin: 2rem 0 3rem; }
+.app-stats div { display: flex; align-items: baseline; gap: .8rem; }
+.app-stats dt { font-size: 1.4rem; color: var(--theme-text-long); }
+.app-stats dd { font-size: 1.7rem; font-weight: 500; }
+.detail-actions { display: flex; flex-wrap: wrap; gap: 1.6rem; }
+.detail-actions .btn { min-height: 44px; padding: 1.2rem 3rem; display: inline-flex; align-items: center; justify-content: center; gap: .9rem; }
+.detail-actions .btn span, .detail-actions .button-icon, .detail-actions .button-icon * { color: inherit; }
+.button-icon { width: 1.8rem; height: 1.8rem; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.detail-actions .download-button { background: var(--theme-color); color: white; }
+.detail-actions .download-button:hover { background: var(--theme-color-hover); }
+.detail-actions .download-button:disabled { cursor: default; }
+.detail-actions .share-button, .detail-actions .share-button:hover { color: #000; background: transparent; }
+.share-feedback { font-size: 1.4rem; margin-top: 1.2rem; color: var(--theme-text-long); }
+.share-feedback:empty { display: none; }
+.app-screenshots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.4rem; margin: 5rem 0; align-items: start; }
+.screenshot { aspect-ratio: 1 / 2; border-radius: 20px; overflow: hidden; background: var(--theme-section-bg); box-shadow: 0 0 35px rgb(140 152 164 / 13%); }
+.screenshot img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.screenshot-placeholder { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; border: 1px dashed #c5d3e4; }
+.screenshot-placeholder span:first-child { font-size: 1.8rem; }
+.screenshot-placeholder span:last-child { font-size: 1.4rem; color: var(--theme-text-long); }
+.app-about { max-width: 800px; }
+.app-about h2 { font-size: 2.6rem; margin-bottom: 1.6rem; }
+.app-about p { font-size: 1.6rem; line-height: 1.9; color: var(--theme-text-long); }
+.updated-on { margin-top: 3rem; }
+.updated-on h3 { font-size: 1.6rem; font-weight: 500; }
+@media (max-width: 580px) {
+    .app-detail { padding-top: 14rem; }
+    .detail-hero { gap: 2rem; align-items: flex-start; }
+    .detail-hero > .app-logo { width: 84px; height: 84px; border-radius: 20px; }
+    .app-stats dd { font-size: 1.4rem; }
+    .app-screenshots { gap: 1rem; margin: 3rem 0; }
+    .screenshot { border-radius: 10px; }
+    .screenshot-placeholder span:first-child { font-size: 1.1rem; }
+    .screenshot-placeholder span:last-child { font-size: 1rem; }
+    .detail-actions .btn { padding: 1rem 1.8rem; }
+}

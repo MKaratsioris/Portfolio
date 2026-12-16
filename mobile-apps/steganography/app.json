@@ -1,0 +1,19 @@
+{
+  "title": "Steganography",
+  "category": "Tools",
+  "module": "steganomate",
+  "version": "1.1.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/steganography/screenshots/01.png",
+    "/mobile-apps/steganography/screenshots/02.png",
+    "/mobile-apps/steganography/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/steganography/logo.png",
+  "apk": "/mobile-apps/steganography/steganography.apk",
+  "apkBuild": "debug",
+  "apkSha256": "35098bb52a03e4a18d754f380a9ca8f7f8050fc859b7c3f6477f7fdd5a49b2ca",
+  "applicationId": "com.carpeincedo.mobile.steganographymate",
+  "apkSignatureVerified": true
+}

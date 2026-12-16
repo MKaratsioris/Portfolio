@@ -1,0 +1,19 @@
+{
+  "title": "QR",
+  "category": "Tools",
+  "module": "qrmate",
+  "version": "1.1.0",
+  "downloads": null,
+  "updated": null,
+  "screenshots": [
+    "/mobile-apps/qr/screenshots/01.png",
+    "/mobile-apps/qr/screenshots/02.png",
+    "/mobile-apps/qr/screenshots/03.png"
+  ],
+  "logo": "/mobile-apps/qr/logo.png",
+  "apk": "/mobile-apps/qr/qr.apk",
+  "apkBuild": "debug",
+  "apkSha256": "2eff3bc94150757974f077a557f4b94c455460f535630c3a904737cc8c224946",
+  "applicationId": "com.carpeincedo.mobile.qrmate",
+  "apkSignatureVerified": true
+}

@@ -146,7 +146,14 @@ for category, apps in CATEGORIES.items():
         download_catalog[slug] = data.get('apk') if ready else None
         version = html.escape(data.get('version') or '—')
         downloads = '0'
-        stats = f'<dl class="app-stats"><div><dt>Version</dt><dd>{version}</dd></div><div><dt>Downloads</dt><dd data-download-count="{slug}" aria-live="polite">{downloads}</dd></div></dl>' if ready else ''
+        apk_file = ROOT / data['apk'].lstrip('/') if data.get('apk') else None
+        size = f'{apk_file.stat().st_size / 1_000_000:.2f} MB' if apk_file and apk_file.is_file() else None
+        stat_lines = [f'<div><dt>Version</dt><dd>{version}</dd></div>'] if ready else []
+        if size:
+            stat_lines.append(f'<div><dt>Size</dt><dd>{size}</dd></div>')
+        if ready:
+            stat_lines.append(f'<div><dt>Downloads</dt><dd data-download-count="{slug}" aria-live="polite">{downloads}</dd></div>')
+        stats = '<dl class="app-stats">' + ''.join(stat_lines) + '</dl>' if stat_lines else ''
         updated = html.escape(data.get('updated') or 'Not released yet')
         shots = []
         for i in range(3):

@@ -56,6 +56,7 @@ source_apk_bytes = apk.read_bytes()
 with zipfile.ZipFile(io.BytesIO(source_apk_bytes)) as original:
     private = json.loads(original.read('assets/restaurant-data.json'))
     public = {key: public_fields(private[key]) for key in ('version', 'menu', 'recipes', 'drinks', 'menuPages')}
+    public['recipes'] = []
     public['defaultRoster'] = json.loads((public_sources / 'default-roster.json').read_text(encoding='utf-8'))
     public['version'] += '-public'
     # Keep only menu/catalogue content. No historical month, staff or account data.

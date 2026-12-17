@@ -1,7 +1,7 @@
 /* Public distribution bootstrap: restaurant menu only, never seeded staff data. */
 (function (root) {
     function applyRestaurantSeed(db, seed) {
-        for (const kind of ['recipes', 'drinks']) {
+        for (const kind of ['drinks']) {
             for (const item of seed[kind]) {
                 if (!db[kind].some(existing => existing.id === item.id)) db[kind].push(structuredClone(item));
             }

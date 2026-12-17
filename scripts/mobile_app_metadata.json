@@ -781,7 +781,7 @@
     "apkSignatureVerified": true
   },
   "la-degu": {
-    "version": "1.18.0",
+    "version": "1.18.1",
     "downloads": null,
     "updated": "December 17, 2026",
     "screenshots": [
@@ -791,19 +791,20 @@
     ],
     "logo": "/mobile-apps/la-degu/logo.png",
     "apkSizeBytes": 74883381,
-    "apkSha256": "b1485d7ae51d798d0a0c8cb61d9c6f1dd4696d7468dddb72c7fb028c7f4b9f64",
+    "apkSha256": "46e4af46874572d16495fa2e80f6b50ee10245100409e75827cdc63d7f7a5ada",
     "applicationId": "com.carpeincedo.mobile.chefroster",
     "apkBuild": "debug",
     "apkSignatureVerified": true,
-    "versionCode": "59",
-    "screenshotSource": "App UI: Checklist, Recipes, and normal-user Settings with Zoom In/Out, Offline translation and Google Calendar sync.",
+    "versionCode": "60",
+    "screenshotSource": "App UI: Checklist, empty Recipes, and normal-user Settings with Zoom In/Out, Offline translation and Google Calendar sync.",
     "apk": "/mobile-apps/la-degu/la-degu.apk",
     "firstLaunchPassword": true,
-    "updatedAt": "2026-12-17T23:21:10.098308+01:00",
+    "updatedAt": "2026-12-17T23:44:42.164176+01:00",
     "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
     "featuresPasswordRequired": true,
     "apkManagedBuild": "la-degu-public",
     "activationMode": "offline-password-per-apk",
-    "defaultRosterCount": 12
+    "defaultRosterCount": 12,
+    "seededRecipeCount": 0
   }
 }

@@ -14,7 +14,7 @@ test('public bootstrap preserves menu data without importing staff or schedules'
     assert.deepEqual(db.months, {});
     assert.equal(db.menuPages.length, 1);
     Public.applyRestaurantSeed(db, seed);
-    assert.equal(db.recipes.length, 1);
+    assert.equal(db.recipes.length, 0);
     assert.equal(db.drinks.length, 1);
     assert.deepEqual(db.tastingMenu, seed.menu);
     seed.menuPages.pop();
@@ -43,7 +43,7 @@ test('browser bootstrap and generated engine work together without legacy staff 
     assert.equal(db.menuPages.length, 119);
     context.Roster.prepareMenuCatalogue(db, seed);
     context.Roster.prepareMenuCategories(db);
-    assert.ok(db.recipes.length > 0);
+    assert.equal(db.recipes.length, 0);
     assert.ok(db.drinks.length > 0);
     const app = readFileSync('build/private/la-degu/public-app.js', 'utf8');
     assert.ok(app.includes("KEY='la-degu-public-v1'"));

@@ -56,6 +56,7 @@ source_apk_bytes = apk.read_bytes()
 with zipfile.ZipFile(io.BytesIO(source_apk_bytes)) as original:
     private = json.loads(original.read('assets/restaurant-data.json'))
     public = {key: public_fields(private[key]) for key in ('version', 'menu', 'recipes', 'drinks', 'menuPages')}
+    public['defaultRoster'] = json.loads((public_sources / 'default-roster.json').read_text(encoding='utf-8'))
     public['version'] += '-public'
     # Keep only menu/catalogue content. No historical month, staff or account data.
     public_json = json.dumps(public, ensure_ascii=False, separators=(',', ':'))
@@ -114,6 +115,8 @@ with zipfile.ZipFile(io.BytesIO(source_apk_bytes)) as original:
         forbidden.update(str(month[field]) for field in ('filename', 'sha256') if month.get(field))
         for person in month['staff']:
             forbidden.update(str(person[field]) for field in ('id', 'name', 'salt', 'hash') if person.get(field))
+    # The user explicitly requested these active names in every download.
+    forbidden.difference_update(member['name'] for member in public['defaultRoster']['members'])
     entries = {}
     for item in original.infolist():
         if item.filename == 'assets/card-photos/secret-santa.jpg':
@@ -142,6 +145,6 @@ with zipfile.ZipFile(io.BytesIO(source_apk_bytes)) as original:
     (out / 'first-launch-source.cjs').write_text(gate, encoding='utf-8')
     (out / 'first-launch-verifier.json').write_text(json.dumps(access_config), encoding='utf-8')
     verifier_file.write_text(json.dumps(access_config), encoding='utf-8')
-    report = {'sourceApkSha256': hashlib.sha256(source_apk_bytes).hexdigest(), 'menuPages': len(public['menuPages']), 'historicalMonthsIncluded': 0, 'staffIncluded': 0, 'sourceFilesIncluded': False, 'privateValueChecks': len(forbidden), 'nativeDexUnchanged': all(original.read(name) == data for name, data in entries.items() if name.endswith('.dex')), 'firstLaunchPassword': True}
+    report = {'sourceApkSha256': hashlib.sha256(source_apk_bytes).hexdigest(), 'menuPages': len(public['menuPages']), 'historicalMonthsIncluded': 0, 'staffIncluded': len(public['defaultRoster']['members']), 'defaultRosterIncluded': True, 'sourceFilesIncluded': False, 'privateValueChecks': len(forbidden), 'nativeDexUnchanged': all(original.read(name) == data for name, data in entries.items() if name.endswith('.dex')), 'firstLaunchPassword': True}
     (out / 'privacy-report.json').write_text(json.dumps(report, indent=2) + '\n')
     print(json.dumps(report))

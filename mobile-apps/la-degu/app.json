@@ -2,7 +2,7 @@
   "title": "La Degu",
   "category": "Tools",
   "module": "la-degu",
-  "version": "1.16.2",
+  "version": "1.18.0",
   "downloads": null,
   "updated": "December 17, 2026",
   "screenshots": [
@@ -12,17 +12,18 @@
   ],
   "logo": "/mobile-apps/la-degu/logo.png",
   "apkSizeBytes": 74883381,
-  "apkSha256": "fe5d40f89fe7444bbbc8aba8c7e0878e6923d5c9bd62b9e7d899fe46bfbabc15",
+  "apkSha256": "b1485d7ae51d798d0a0c8cb61d9c6f1dd4696d7468dddb72c7fb028c7f4b9f64",
   "applicationId": "com.carpeincedo.mobile.chefroster",
   "apkBuild": "debug",
   "apkSignatureVerified": true,
-  "versionCode": "57",
-  "screenshotSource": "Current APK UI: Checklist, Settings, and Michalis Karatsioris personal schedule for November 2026. Other staff data excluded.",
+  "versionCode": "59",
+  "screenshotSource": "App UI: Checklist, Recipes, and normal-user Settings with Zoom In/Out, Offline translation and Google Calendar sync.",
   "apk": "/mobile-apps/la-degu/la-degu.apk",
   "firstLaunchPassword": true,
-  "updatedAt": "2026-12-17T21:57:41.428758+01:00",
+  "updatedAt": "2026-12-17T23:21:10.098308+01:00",
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
   "featuresPasswordRequired": true,
   "apkManagedBuild": "la-degu-public",
-  "activationMode": "offline-password-per-apk"
+  "activationMode": "offline-password-per-apk",
+  "defaultRosterCount": 12
 }

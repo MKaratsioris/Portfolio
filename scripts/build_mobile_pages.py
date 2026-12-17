@@ -98,7 +98,7 @@ page = f'''<!DOCTYPE html>
 
 metadata = json.loads((ROOT / 'scripts/mobile_app_metadata.json').read_text(encoding='utf-8'))
 descriptions = {
-    'La Degu': 'Organize restaurant workflows with menus, kitchen checklists and recipe tools.',
+    'La Degu': 'A minimal workspace for restaurant routines: view personal schedules, access kitchen station checklists, and browse recipes. Use Settings for Google Calendar sync and feature controls.',
     'Tasks': 'Organize your day with named task lists, notes and priorities. Search, filter and reorder tasks, mark them complete, and keep a local backup of your lists.',
     'Calendar': 'Keep track of events and appointments in a calendar on your phone.',
     'Notepad': 'Capture ideas, write notes and keep everyday information close at hand.',

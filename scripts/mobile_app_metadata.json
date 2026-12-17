@@ -785,18 +785,18 @@
     "downloads": null,
     "updated": "December 17, 2026",
     "screenshots": [
-      "/mobile-apps/la-degu/screenshots/01.jpg",
       "/mobile-apps/la-degu/screenshots/01.png",
-      "/mobile-apps/la-degu/screenshots/02.jpg"
+      "/mobile-apps/la-degu/screenshots/02.png",
+      "/mobile-apps/la-degu/screenshots/03.png"
     ],
     "logo": "/mobile-apps/la-degu/logo.png",
     "apkSizeBytes": 74883381,
-    "apkSha256": "fdf24d99fa051ecd9b8555612319d4bd920551e182f7e5003b40ea3a0ea9207e",
+    "apkSha256": "fe5d40f89fe7444bbbc8aba8c7e0878e6923d5c9bd62b9e7d899fe46bfbabc15",
     "applicationId": "com.carpeincedo.mobile.chefroster",
     "apkBuild": "debug",
     "apkSignatureVerified": true,
     "versionCode": "57",
-    "screenshotSource": "Sanitized app UI: Checklist, Recipes and station selector. No staff names or schedules.",
+    "screenshotSource": "Current APK UI: Checklist, Settings, and Michalis Karatsioris personal schedule for November 2026. Other staff data excluded.",
     "apk": "/mobile-apps/la-degu/la-degu.apk",
     "firstLaunchPassword": true,
     "updatedAt": "2026-12-17T21:57:41.428758+01:00",

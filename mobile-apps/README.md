@@ -27,7 +27,9 @@ them. The 13 Under development apps retain debug APKs built from the source
 checkout; these are not linked by their disabled website buttons. Debug APKs may
 not update an existing release installation with a different signature.
 
-La Degu is listed in Tools with three screenshots of its public Menu. Its sanitized
+La Degu is listed in Tools with Checklist, Settings, and the explicitly requested
+Michalis Karatsioris personal November 2026 calendar screenshots. The gallery
+uses the APK UI rendered locally; other staff names and schedules are excluded. Its sanitized
 package retains the Menu catalogue while removing historical staff schedules,
 staff profiles, credential seeds and source document references. The website
 password endpoint and private Netlify upload setup have been removed.

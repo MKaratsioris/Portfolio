@@ -54,7 +54,12 @@ for category, apps in catalog.items():
             # Tasks is available as a signed release; other apps use their debug build.
             candidates = []
             releases = source / 'releases' / key
-            if releases.exists():
+            if data.get('apkSource'):
+                pinned = source / data['apkSource']
+                if not pinned.is_file() or sha256(pinned) != data['apkSourceSha256']:
+                    raise ValueError(f'{name}: pinned APK is missing or its checksum changed: {pinned}')
+                candidates = [pinned]
+            elif releases.exists():
                 candidates = sorted(releases.rglob('*.apk'), key=lambda p:p.stat().st_mtime, reverse=True)
             if not candidates:
                 candidates = sorted((source / key / 'build/outputs/apk').rglob('*.apk'), key=lambda p:p.stat().st_mtime, reverse=True)

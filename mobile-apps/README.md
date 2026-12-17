@@ -20,7 +20,9 @@ its existing store screenshots.
 
 `app.json` records the app version, APK build type, SHA-256 checksum, screenshot
 paths and package identity. The APKs contain no signing keys or app source code.
-Tasks uses the existing signed 1.4.1 release APK; other apps use debug APKs built
+Tasks uses the exact signed 1.4.1 APK recovered from the Xiaomi installation on
+2026-12-17. Its source path and checksum are pinned in the packaging metadata
+so an older release with the same version number cannot replace it. Other apps use debug APKs built
 from the current source checkout. Debug APKs are installable development builds.
 They may not update an existing release installation with a different signature.
 

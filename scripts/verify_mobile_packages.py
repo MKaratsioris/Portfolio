@@ -10,6 +10,8 @@ TOOLS = Path(os.environ['LOCALAPPDATA']) / 'Android/Sdk/build-tools/36.0.0'
 env = dict(os.environ, JAVA_HOME=str(Path.home() / '.jdks/jbr-21.0.11'))
 results = []
 for entry in json.loads((ROOT / 'mobile-apps/manifest.json').read_text(encoding='utf-8')):
+    if not entry.get('apk'):
+        continue
     info_path = ROOT / entry['folder'] / 'app.json'
     info = json.loads(info_path.read_text(encoding='utf-8'))
     apk = ROOT / info['apk'].lstrip('/')

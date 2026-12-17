@@ -1,0 +1,28 @@
+{
+  "title": "La Degu",
+  "category": "Tools",
+  "module": "la-degu",
+  "version": "1.16.2",
+  "downloads": null,
+  "updated": "December 17, 2026",
+  "screenshots": [
+    "/mobile-apps/la-degu/screenshots/01.jpg",
+    "/mobile-apps/la-degu/screenshots/01.png",
+    "/mobile-apps/la-degu/screenshots/02.jpg"
+  ],
+  "logo": "/mobile-apps/la-degu/logo.png",
+  "apkSizeBytes": 74883381,
+  "apkSha256": "fdf24d99fa051ecd9b8555612319d4bd920551e182f7e5003b40ea3a0ea9207e",
+  "applicationId": "com.carpeincedo.mobile.chefroster",
+  "apkBuild": "debug",
+  "apkSignatureVerified": true,
+  "versionCode": "57",
+  "screenshotSource": "Sanitized app UI: Checklist, Recipes and station selector. No staff names or schedules.",
+  "apk": "/mobile-apps/la-degu/la-degu.apk",
+  "firstLaunchPassword": true,
+  "updatedAt": "2026-12-17T21:57:41.428758+01:00",
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "featuresPasswordRequired": true,
+  "apkManagedBuild": "la-degu-public",
+  "activationMode": "offline-password-per-apk"
+}

@@ -11,7 +11,7 @@ ASSETS = ROOT / 'media/mobile-apps'
 ASSETS.mkdir(parents=True, exist_ok=True)
 # Display name, Android module, availability.
 CATEGORIES = {
-    'Tools': [('Tasks','taskmate',1),('Calendar','calendarmate',1),('Notepad','notemate',1),('Calculator','calcmate',1),('Clock','clockmate',1),('Finance','financemate',1),('Steganography','steganomate',1),('Passwords','passwordmate',1),('QR','qrmate',1),('Secretary','secretary',0),('Chat','chatmate',0)],
+    'Tools': [('Tasks','taskmate',1),('Calendar','calendarmate',1),('Notepad','notemate',1),('Calculator','calcmate',1),('Clock','clockmate',1),('Finance','financemate',1),('Steganography','steganomate',1),('Passwords','passwordmate',1),('QR','qrmate',1),('Secretary','secretary',0),('Chat','chatmate',0),('La Degu','la-degu',1)],
     'Hobbies': [('Cinema','cinema',1),('Music','musicmate',1),('Videos','videomate',1),('Photos','photomate',1),('Library','librarymate',1),('Fitness','fitnessmate',0),('Recipes','recipemate',0),('Music Composition','scoremate',0),('Chef Coach','chefcoach',0),('Cook Mate','cookandgather',0),('Choreography','choreo',0)],
     'Travel': [('Weather','weathermate',1),('Flight Radar','flightmate',1),('Translate','translatemate',1),('Map','mapmate',1),('Flights','flightsearch',0),('VPN','vpnmate',0)],
     'Games': [('Tic Tac Toe','tictactoemate',1),('Sudoku','sudokumate',1),('Hangman','hangmanmate',1),('Dice Roller','dicemate',1),('Maze','mazemate',1),('Snake','snakemate',1),('Chess','chessmate',1),('Backgammon','backgammonmate',1),('Casino','casino',0),('Trivia','triviamate',0),('Vault Quest','vaultquestmate',0)],
@@ -98,6 +98,7 @@ page = f'''<!DOCTYPE html>
 
 metadata = json.loads((ROOT / 'scripts/mobile_app_metadata.json').read_text(encoding='utf-8'))
 descriptions = {
+    'La Degu': 'Organize restaurant workflows with menus, kitchen checklists and recipe tools.',
     'Tasks': 'Organize your day with named task lists, notes and priorities. Search, filter and reorder tasks, mark them complete, and keep a local backup of your lists.',
     'Calendar': 'Keep track of events and appointments in a calendar on your phone.',
     'Notepad': 'Capture ideas, write notes and keep everyday information close at hand.',
@@ -171,7 +172,8 @@ for category, apps in CATEGORIES.items():
             apk = data.get('apk')
             if not apk or not (ROOT / apk.lstrip('/')).is_file():
                 raise ValueError(f'{name}: missing APK for Download button')
-            download_control = f'<a class="btn download-button" href="/api/app-downloads?app={slug}&amp;download=1" download>{action_icon}<span>Download</span></a>'
+            else:
+                download_control = f'<a class="btn download-button" href="/api/app-downloads?app={slug}&amp;download=1" download>{action_icon}<span>Download</span></a>'
         else:
             download_control = f'<button class="btn download-button" type="button" disabled>{action_icon}<span>Under development</span></button>'
         about = html.escape(descriptions[name])

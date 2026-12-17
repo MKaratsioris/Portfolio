@@ -4,7 +4,7 @@ const path = require('node:path');
 const { spawnSync } = require('node:child_process');
 const root = path.resolve(__dirname, '..');
 const apps = JSON.parse(fs.readFileSync(path.join(root, 'mobile-apps/manifest.json'), 'utf8'));
-const files = apps.map(app => path.join(root, app.apk.replace(/^\//, '')));
+const files = apps.filter(app => app.apk).map(app => path.join(root, app.apk.replace(/^\//, '')));
 function header(file) {
     const fd = fs.openSync(file, 'r');
     try {

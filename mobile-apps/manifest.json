@@ -66,6 +66,12 @@
     "screenshots": 3
   },
   {
+    "title": "La Degu",
+    "folder": "mobile-apps/la-degu",
+    "apk": "/mobile-apps/la-degu/la-degu.apk",
+    "screenshots": 3
+  },
+  {
     "title": "Cinema",
     "folder": "mobile-apps/cinema",
     "apk": "/mobile-apps/cinema/cinema.apk",

@@ -50,7 +50,7 @@ for category, apps in catalog.items():
             data['screenshots'] = ['/' + p.relative_to(ROOT).as_posix() for p in captured]
             screenshots = data['screenshots']
         apk = None
-        if source:
+        if source and not data.get('apkManagedBuild'):
             # Tasks is available as a signed release; other apps use their debug build.
             candidates = []
             releases = source / 'releases' / key
@@ -76,7 +76,7 @@ for category, apps in catalog.items():
                 data['apkSha256'] = sha256(apk)
         (target / 'app.json').write_text(json.dumps({'title':name,'category':category,'module':key,**data},indent=2)+'\n',encoding='utf-8')
         evidence = verified.get(name, {})
-        if evidence.get('sha256') == data.get('apkSha256'):
+        if data.get('apkSha256') and evidence.get('sha256') == data['apkSha256']:
             data['applicationId'] = evidence['package']
             data['apkSignatureVerified'] = True
             data['version'] = evidence['version']

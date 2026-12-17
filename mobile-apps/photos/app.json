@@ -4,7 +4,7 @@
   "module": "photomate",
   "version": "1.0.0",
   "downloads": null,
-  "updated": null,
+  "updated": "December 17, 2026",
   "screenshots": [
     "/mobile-apps/photos/screenshots/01.png",
     "/mobile-apps/photos/screenshots/02.png",
@@ -13,7 +13,13 @@
   "logo": "/mobile-apps/photos/logo.png",
   "apk": "/mobile-apps/photos/photos.apk",
   "apkBuild": "debug",
-  "apkSha256": "972a6ac105dd3015b11fc057b5cc26b078bf4d78456bd2b8afe43edee45a524d",
+  "apkSha256": "6499e728ae6fb7ac8269036a34c43a383b888204e8061ee3bef28f4ca6f7c64e",
   "applicationId": "com.carpeincedo.mobile.photosmate",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "apkSource": "releases/photomate/installed-xiaomi-20261217/photos.apk",
+  "apkSourceSha256": "6499e728ae6fb7ac8269036a34c43a383b888204e8061ee3bef28f4ca6f7c64e",
+  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+  "versionCode": "1",
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSourceBuild": "debug"
 }

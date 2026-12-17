@@ -4,7 +4,7 @@
   "module": "steganomate",
   "version": "1.1.0",
   "downloads": null,
-  "updated": null,
+  "updated": "December 17, 2026",
   "screenshots": [
     "/mobile-apps/steganography/screenshots/01.png",
     "/mobile-apps/steganography/screenshots/02.png",
@@ -13,7 +13,13 @@
   "logo": "/mobile-apps/steganography/logo.png",
   "apk": "/mobile-apps/steganography/steganography.apk",
   "apkBuild": "debug",
-  "apkSha256": "35098bb52a03e4a18d754f380a9ca8f7f8050fc859b7c3f6477f7fdd5a49b2ca",
+  "apkSha256": "f3734616416826085c9bbe577b5d69f9ed51af0ba5461d9b298c80c87b4276dc",
   "applicationId": "com.carpeincedo.mobile.steganographymate",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "apkSource": "releases/steganomate/installed-xiaomi-20261217/steganography.apk",
+  "apkSourceSha256": "f3734616416826085c9bbe577b5d69f9ed51af0ba5461d9b298c80c87b4276dc",
+  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+  "versionCode": "2",
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSourceBuild": "debug"
 }

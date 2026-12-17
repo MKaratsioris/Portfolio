@@ -72,7 +72,7 @@ for category, apps in catalog.items():
                     shutil.copyfile(candidates[0], temporary)
                     temporary.replace(apk)
                 data['apk'] = '/' + apk.relative_to(ROOT).as_posix()
-                data['apkBuild'] = 'release' if 'releases' in candidates[0].parts or 'release' in candidates[0].parts else 'debug'
+                data['apkBuild'] = data.get('apkSourceBuild') or ('release' if 'releases' in candidates[0].parts or 'release' in candidates[0].parts else 'debug')
                 data['apkSha256'] = sha256(apk)
         (target / 'app.json').write_text(json.dumps({'title':name,'category':category,'module':key,**data},indent=2)+'\n',encoding='utf-8')
         evidence = verified.get(name, {})

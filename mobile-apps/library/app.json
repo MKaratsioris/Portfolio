@@ -4,7 +4,7 @@
   "module": "bookmate",
   "version": "1.0.0",
   "downloads": null,
-  "updated": null,
+  "updated": "December 17, 2026",
   "screenshots": [
     "/mobile-apps/library/screenshots/01.png",
     "/mobile-apps/library/screenshots/02.png",
@@ -13,7 +13,13 @@
   "logo": "/mobile-apps/library/logo.png",
   "apk": "/mobile-apps/library/library.apk",
   "apkBuild": "debug",
-  "apkSha256": "67b6eba9930e8eb70481b1bb1d68b4452da132056ea30130ee9dbb90fa3d5201",
+  "apkSha256": "4f05c76590b8c2e6f9f77572f49972f027133b2d4f974f73b69652c98b180bb0",
   "applicationId": "com.carpeincedo.mobile.bookmate",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "apkSource": "releases/bookmate/installed-xiaomi-20261217/library.apk",
+  "apkSourceSha256": "4f05c76590b8c2e6f9f77572f49972f027133b2d4f974f73b69652c98b180bb0",
+  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+  "versionCode": "1",
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSourceBuild": "debug"
 }

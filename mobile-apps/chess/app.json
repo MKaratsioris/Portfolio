@@ -4,7 +4,7 @@
   "module": "chessmate",
   "version": "1.0.0",
   "downloads": null,
-  "updated": null,
+  "updated": "December 17, 2026",
   "screenshots": [
     "/mobile-apps/chess/screenshots/01.png",
     "/mobile-apps/chess/screenshots/02.png",
@@ -13,7 +13,13 @@
   "logo": "/mobile-apps/chess/logo.png",
   "apk": "/mobile-apps/chess/chess.apk",
   "apkBuild": "debug",
-  "apkSha256": "fb39ddee03f5406c6169a3e23c2c62f85fa52c7d2b117bf019a2cdcb82c21d97",
+  "apkSha256": "39290ff23a9d1c71d1a244bd90f9bb641d1fd5f16386310e8b068183d37ff650",
   "applicationId": "com.carpeincedo.mobile.chessmate",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "apkSource": "releases/chessmate/installed-xiaomi-20261217/chess.apk",
+  "apkSourceSha256": "39290ff23a9d1c71d1a244bd90f9bb641d1fd5f16386310e8b068183d37ff650",
+  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+  "versionCode": "1",
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSourceBuild": "debug"
 }

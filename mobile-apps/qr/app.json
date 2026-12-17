@@ -4,7 +4,7 @@
   "module": "qrmate",
   "version": "1.1.0",
   "downloads": null,
-  "updated": null,
+  "updated": "December 17, 2026",
   "screenshots": [
     "/mobile-apps/qr/screenshots/01.png",
     "/mobile-apps/qr/screenshots/02.png",
@@ -13,7 +13,13 @@
   "logo": "/mobile-apps/qr/logo.png",
   "apk": "/mobile-apps/qr/qr.apk",
   "apkBuild": "debug",
-  "apkSha256": "2eff3bc94150757974f077a557f4b94c455460f535630c3a904737cc8c224946",
+  "apkSha256": "9775881ad25e2f4cb6cfa2f10fdaea025361c02ed2f49749adb7c0d320f81779",
   "applicationId": "com.carpeincedo.mobile.qrmate",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "apkSource": "releases/qrmate/installed-xiaomi-20261217/qr.apk",
+  "apkSourceSha256": "9775881ad25e2f4cb6cfa2f10fdaea025361c02ed2f49749adb7c0d320f81779",
+  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+  "versionCode": "2",
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSourceBuild": "debug"
 }

@@ -4,7 +4,7 @@
   "module": "hangmanmate",
   "version": "1.0.0",
   "downloads": null,
-  "updated": null,
+  "updated": "December 17, 2026",
   "screenshots": [
     "/mobile-apps/hangman/screenshots/01.png",
     "/mobile-apps/hangman/screenshots/02.png",
@@ -13,7 +13,13 @@
   "logo": "/mobile-apps/hangman/logo.png",
   "apk": "/mobile-apps/hangman/hangman.apk",
   "apkBuild": "debug",
-  "apkSha256": "3074f898a5790bc0b9d31ab54b6e88a55ec2b9cc66f9cce599a2bbcec2dfaaa6",
+  "apkSha256": "daa46d41ab504de6419f94c60c679f9f02deef70a9f0b1a0262c3caa724c4e0e",
   "applicationId": "com.carpeincedo.mobile.hangmanmate",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "apkSource": "releases/hangmanmate/installed-xiaomi-20261217/hangman.apk",
+  "apkSourceSha256": "daa46d41ab504de6419f94c60c679f9f02deef70a9f0b1a0262c3caa724c4e0e",
+  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+  "versionCode": "1",
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSourceBuild": "debug"
 }

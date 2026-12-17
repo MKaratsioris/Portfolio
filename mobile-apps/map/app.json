@@ -4,7 +4,7 @@
   "module": "mapmate",
   "version": "1.0.0",
   "downloads": null,
-  "updated": null,
+  "updated": "December 17, 2026",
   "screenshots": [
     "/mobile-apps/map/screenshots/01.png",
     "/mobile-apps/map/screenshots/02.png",
@@ -13,7 +13,13 @@
   "logo": "/mobile-apps/map/logo.png",
   "apk": "/mobile-apps/map/map.apk",
   "apkBuild": "debug",
-  "apkSha256": "675f2ce6d6da211a2edc444df8b9d9e85d142f1c599c7a5e11ad4ca7450be1ab",
+  "apkSha256": "d938ef2fde31aa240f6fef5caa3156532d1de2d964e2e560d3cb407708d34a82",
   "applicationId": "com.carpeincedo.mobile.mapmate",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "apkSource": "releases/mapmate/installed-xiaomi-20261217/map.apk",
+  "apkSourceSha256": "d938ef2fde31aa240f6fef5caa3156532d1de2d964e2e560d3cb407708d34a82",
+  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+  "versionCode": "1",
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSourceBuild": "debug"
 }

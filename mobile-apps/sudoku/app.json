@@ -4,7 +4,7 @@
   "module": "sudokumate",
   "version": "1.0.0",
   "downloads": null,
-  "updated": null,
+  "updated": "December 17, 2026",
   "screenshots": [
     "/mobile-apps/sudoku/screenshots/01.png",
     "/mobile-apps/sudoku/screenshots/02.png",
@@ -13,7 +13,13 @@
   "logo": "/mobile-apps/sudoku/logo.png",
   "apk": "/mobile-apps/sudoku/sudoku.apk",
   "apkBuild": "debug",
-  "apkSha256": "459be96ca536f70804eca8cb16ac15f6f5248f0790594a097a2ac47a8ea795ff",
+  "apkSha256": "802a1451d37802f18b47b116896d4dfdd58c1f90f43e2b674b14a824fe4a3ab3",
   "applicationId": "com.carpeincedo.mobile.sudokumate",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "apkSource": "releases/sudokumate/installed-xiaomi-20261217/sudoku.apk",
+  "apkSourceSha256": "802a1451d37802f18b47b116896d4dfdd58c1f90f43e2b674b14a824fe4a3ab3",
+  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+  "versionCode": "1",
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSourceBuild": "debug"
 }

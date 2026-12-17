@@ -4,7 +4,7 @@
   "module": "notemate",
   "version": "1.0.0",
   "downloads": null,
-  "updated": null,
+  "updated": "December 17, 2026",
   "screenshots": [
     "/mobile-apps/notepad/screenshots/01.png",
     "/mobile-apps/notepad/screenshots/02.png",
@@ -13,7 +13,13 @@
   "logo": "/mobile-apps/notepad/logo.png",
   "apk": "/mobile-apps/notepad/notepad.apk",
   "apkBuild": "debug",
-  "apkSha256": "01dbd4c61ff7af3fe3161129e550713dc6e83025c21e1b4b4103f9c4962023e1",
+  "apkSha256": "d71974ffbc95241d29e3543e6b3ed331dcf9c383e67ed97839d9316cc858aa5f",
   "applicationId": "com.carpeincedo.mobile.notemate",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "apkSource": "releases/notemate/installed-xiaomi-20261217/notepad.apk",
+  "apkSourceSha256": "d71974ffbc95241d29e3543e6b3ed331dcf9c383e67ed97839d9316cc858aa5f",
+  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+  "versionCode": "1",
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSourceBuild": "debug"
 }

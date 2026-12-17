@@ -138,11 +138,15 @@ descriptions = {
     'Trivia': 'Test your knowledge with trivia questions.',
     'Vault Quest': 'Explore a puzzle adventure from your phone.',
 }
+download_catalog = {}
 for category, apps in CATEGORIES.items():
     for name, module, ready in apps:
         data = metadata.get('bookmate' if module == 'librarymate' else module, {})
+        slug = name.lower().replace(' ', '-')
+        download_catalog[slug] = data.get('apk') if ready else None
         version = html.escape(data.get('version') or '—')
         downloads = '0'
+        stats = f'<dl class="app-stats"><div><dt>Version</dt><dd>{version}</dd></div><div><dt>Downloads</dt><dd data-download-count="{slug}" aria-live="polite">{downloads}</dd></div></dl>' if ready else ''
         updated = html.escape(data.get('updated') or 'Not released yet')
         shots = []
         for i in range(3):
@@ -160,7 +164,7 @@ for category, apps in CATEGORIES.items():
             apk = data.get('apk')
             if not apk or not (ROOT / apk.lstrip('/')).is_file():
                 raise ValueError(f'{name}: missing APK for Download button')
-            download_control = f'<a class="btn download-button" href="{html.escape(apk)}" download>{action_icon}<span>Download</span></a>'
+            download_control = f'<a class="btn download-button" href="/api/app-downloads?app={slug}&amp;download=1" download>{action_icon}<span>Download</span></a>'
         else:
             download_control = f'<button class="btn download-button" type="button" disabled>{action_icon}<span>Under development</span></button>'
         about = html.escape(descriptions[name])
@@ -172,7 +176,7 @@ for category, apps in CATEGORIES.items():
 <body class="mobile-app-pages">{header}<main class="app-detail container">
 <a class="app-back" href="/mobile-app-categories/#{category.lower()}" aria-label="Back to {category} apps"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4-6 6 6 6M3 10h11a7 7 0 0 1 7 7v3"/></svg></a>
 <section class="detail-hero" aria-labelledby="app-title"><div class="detail-information"><h1 id="app-title">{name}</h1>
-<dl class="app-stats"><div><dt>Version</dt><dd>{version}</dd></div><div><dt>Downloads</dt><dd>{downloads}</dd></div></dl>
+{stats}
 <div class="detail-actions">{download_control}<button class="btn share-button" type="button" data-share>{share_icon}<span>Share</span></button></div><p class="share-feedback" role="status" aria-live="polite"></p></div>{image(module,name)}</section>
 <section class="app-screenshots" aria-label="{name} screenshots">{''.join(shots)}</section>
 <section class="app-about" aria-labelledby="about-title"><h2 id="about-title">About</h2><p>{about}</p><div class="updated-on"><h3>Updated on</h3><p>{updated}</p></div></section>
@@ -180,3 +184,7 @@ for category, apps in CATEGORIES.items():
         destination = ROOT / url.strip('/')
         destination.mkdir(parents=True, exist_ok=True)
         (destination / 'index.html').write_text(detail, encoding='utf-8')
+
+catalog_path = ROOT / 'netlify/lib/download-catalog.json'
+catalog_path.parent.mkdir(parents=True, exist_ok=True)
+catalog_path.write_text(json.dumps(download_catalog, indent=2) + '\n', encoding='utf-8')

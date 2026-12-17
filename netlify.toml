@@ -2,6 +2,14 @@
   command = "node scripts/prepare_site.cjs"
   publish = "."
 
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+[[redirects]]
+from = "/api/app-downloads"
+to = "/.netlify/functions/app-downloads"
+status = 200
 
 [[redirects]]
 from = "/*"

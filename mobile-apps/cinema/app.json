@@ -4,7 +4,7 @@
   "module": "cinema",
   "version": "1.2.0",
   "downloads": null,
-  "updated": null,
+  "updated": "December 17, 2026",
   "screenshots": [
     "/mobile-apps/cinema/screenshots/01.png",
     "/mobile-apps/cinema/screenshots/02.png",
@@ -13,7 +13,13 @@
   "logo": "/mobile-apps/cinema/logo.png",
   "apk": "/mobile-apps/cinema/cinema.apk",
   "apkBuild": "debug",
-  "apkSha256": "a5c6eea0f9b0da397a4b86ce89004c515d03870ab509137efa119fe1bbd1b8f3",
+  "apkSha256": "5c62db6d2fee9dad98b758b42c40e189071524e716a97243e81a3bee6d58423a",
   "applicationId": "com.carpeincedo.mobile.cinema",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "apkSource": "releases/cinema/installed-xiaomi-20261217/cinema.apk",
+  "apkSourceSha256": "5c62db6d2fee9dad98b758b42c40e189071524e716a97243e81a3bee6d58423a",
+  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+  "versionCode": "3",
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSourceBuild": "debug"
 }

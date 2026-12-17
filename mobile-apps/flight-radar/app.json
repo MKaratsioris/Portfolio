@@ -4,7 +4,7 @@
   "module": "flightmate",
   "version": "1.0.0",
   "downloads": null,
-  "updated": null,
+  "updated": "December 17, 2026",
   "screenshots": [
     "/mobile-apps/flight-radar/screenshots/01.png",
     "/mobile-apps/flight-radar/screenshots/02.png",
@@ -13,7 +13,13 @@
   "logo": "/mobile-apps/flight-radar/logo.png",
   "apk": "/mobile-apps/flight-radar/flight-radar.apk",
   "apkBuild": "debug",
-  "apkSha256": "274fb0f55014e5321c28eee5ac95c1e4bd69f54b9a17190710411aa32399c997",
+  "apkSha256": "64a2a5ede61870a36038efc646b0b134e739f50f4db63f02d870edae1894e144",
   "applicationId": "com.carpeincedo.mobile.flightradarmate",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "apkSource": "releases/flightmate/installed-xiaomi-20261217/flight-radar.apk",
+  "apkSourceSha256": "64a2a5ede61870a36038efc646b0b134e739f50f4db63f02d870edae1894e144",
+  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+  "versionCode": "1",
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSourceBuild": "debug"
 }

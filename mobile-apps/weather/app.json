@@ -4,7 +4,7 @@
   "module": "weathermate",
   "version": "1.1.0",
   "downloads": null,
-  "updated": null,
+  "updated": "December 17, 2026",
   "screenshots": [
     "/mobile-apps/weather/screenshots/01.png",
     "/mobile-apps/weather/screenshots/02.png",
@@ -13,7 +13,13 @@
   "logo": "/mobile-apps/weather/logo.png",
   "apk": "/mobile-apps/weather/weather.apk",
   "apkBuild": "debug",
-  "apkSha256": "b2c2a86a2b16a042c6a01ec0751dc20e42b8431cb00480191437fcc3a294a215",
+  "apkSha256": "7ad386d516d1bcf1cb70f39a72372af0be5ade62902ab6f8f754c89dbfc9216b",
   "applicationId": "com.carpeincedo.mobile.weathermate",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "apkSource": "releases/weathermate/installed-xiaomi-20261217/weather.apk",
+  "apkSourceSha256": "7ad386d516d1bcf1cb70f39a72372af0be5ade62902ab6f8f754c89dbfc9216b",
+  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+  "versionCode": "2",
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSourceBuild": "debug"
 }

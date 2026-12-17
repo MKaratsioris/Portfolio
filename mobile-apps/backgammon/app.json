@@ -4,7 +4,7 @@
   "module": "backgammonmate",
   "version": "1.0.0",
   "downloads": null,
-  "updated": null,
+  "updated": "December 17, 2026",
   "screenshots": [
     "/mobile-apps/backgammon/screenshots/01.png",
     "/mobile-apps/backgammon/screenshots/02.png",
@@ -13,7 +13,13 @@
   "logo": "/mobile-apps/backgammon/logo.png",
   "apk": "/mobile-apps/backgammon/backgammon.apk",
   "apkBuild": "debug",
-  "apkSha256": "f3b6224a1c9cd1ebde3bace92678798acd4af8500e2815c9bdc917ea1955e7d5",
+  "apkSha256": "6feea61226629114190a0487755c227c8b531858c096c040dd726754923380ef",
   "applicationId": "com.carpeincedo.mobile.backgammonmate",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "apkSource": "releases/backgammonmate/installed-xiaomi-20261217/backgammon.apk",
+  "apkSourceSha256": "6feea61226629114190a0487755c227c8b531858c096c040dd726754923380ef",
+  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+  "versionCode": "1",
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSourceBuild": "debug"
 }

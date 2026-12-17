@@ -18,7 +18,7 @@
   "taskmate": {
     "version": "1.4.1",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/tasks/screenshots/01.png",
       "/mobile-apps/tasks/screenshots/02.png",
@@ -30,14 +30,17 @@
     "apkSha256": "4f2924b40f8d72a0eca9836a1e1835c370f75e8721dd21cae139663c1162f135",
     "applicationId": "com.carpeincedo.mobile.tasks",
     "apkSignatureVerified": true,
-    "apkSource": "releases/taskmate/1.4.1-xiaomi-20261124/taskmate-1.4.1-xiaomi.apk",
+    "apkSource": "releases/taskmate/installed-xiaomi-20261217/tasks.apk",
     "apkSourceSha256": "4f2924b40f8d72a0eca9836a1e1835c370f75e8721dd21cae139663c1162f135",
-    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17."
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "6",
+    "apkSigningCertificateSha256": "ef69299396f6660b73f0eb9e4b8189f9ed2c02a9c3ca2aed635c1397db69621e",
+    "apkSourceBuild": "release"
   },
   "calcmate": {
     "version": "1.0.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/calculator/screenshots/01.png",
       "/mobile-apps/calculator/screenshots/02.png",
@@ -46,14 +49,20 @@
     "logo": "/mobile-apps/calculator/logo.png",
     "apk": "/mobile-apps/calculator/calculator.apk",
     "apkBuild": "debug",
-    "apkSha256": "b8e6ac88cddd8dc26a202148236bf8a9672f56027da82e223814c0387dff5144",
+    "apkSha256": "8f33a260e574fe89b698333c6892b6242ddae878c4ba7aa27e1cac2f588fc83b",
     "applicationId": "com.carpeincedo.mobile.calcmate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/calcmate/installed-xiaomi-20261217/calculator.apk",
+    "apkSourceSha256": "8f33a260e574fe89b698333c6892b6242ddae878c4ba7aa27e1cac2f588fc83b",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "1",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "notemate": {
     "version": "1.0.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/notepad/screenshots/01.png",
       "/mobile-apps/notepad/screenshots/02.png",
@@ -62,14 +71,20 @@
     "logo": "/mobile-apps/notepad/logo.png",
     "apk": "/mobile-apps/notepad/notepad.apk",
     "apkBuild": "debug",
-    "apkSha256": "01dbd4c61ff7af3fe3161129e550713dc6e83025c21e1b4b4103f9c4962023e1",
+    "apkSha256": "d71974ffbc95241d29e3543e6b3ed331dcf9c383e67ed97839d9316cc858aa5f",
     "applicationId": "com.carpeincedo.mobile.notemate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/notemate/installed-xiaomi-20261217/notepad.apk",
+    "apkSourceSha256": "d71974ffbc95241d29e3543e6b3ed331dcf9c383e67ed97839d9316cc858aa5f",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "1",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "bookmate": {
     "version": "1.0.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/library/screenshots/01.png",
       "/mobile-apps/library/screenshots/02.png",
@@ -78,14 +93,20 @@
     "logo": "/mobile-apps/library/logo.png",
     "apk": "/mobile-apps/library/library.apk",
     "apkBuild": "debug",
-    "apkSha256": "67b6eba9930e8eb70481b1bb1d68b4452da132056ea30130ee9dbb90fa3d5201",
+    "apkSha256": "4f05c76590b8c2e6f9f77572f49972f027133b2d4f974f73b69652c98b180bb0",
     "applicationId": "com.carpeincedo.mobile.bookmate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/bookmate/installed-xiaomi-20261217/library.apk",
+    "apkSourceSha256": "4f05c76590b8c2e6f9f77572f49972f027133b2d4f974f73b69652c98b180bb0",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "1",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "musicmate": {
     "version": "1.0.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/music/screenshots/01.png",
       "/mobile-apps/music/screenshots/02.png",
@@ -94,14 +115,20 @@
     "logo": "/mobile-apps/music/logo.png",
     "apk": "/mobile-apps/music/music.apk",
     "apkBuild": "debug",
-    "apkSha256": "952eb5cebc2479b8d5d2483f493a261651cad76f42122ae0052396643351913b",
+    "apkSha256": "008ce5d8c9904512f338602502537b53b313481254d100363d3c5ce17da60e4a",
     "applicationId": "com.carpeincedo.mobile.musicmate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/musicmate/installed-xiaomi-20261217/music.apk",
+    "apkSourceSha256": "008ce5d8c9904512f338602502537b53b313481254d100363d3c5ce17da60e4a",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "1",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "passwordmate": {
     "version": "1.1.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/passwords/screenshots/01.jpg",
       "/mobile-apps/passwords/screenshots/02.jpg",
@@ -110,15 +137,21 @@
     "logo": "/mobile-apps/passwords/logo.png",
     "apk": "/mobile-apps/passwords/passwords.apk",
     "apkBuild": "debug",
-    "apkSha256": "15235b27928364f1d3ee78b0a678f5004ba5d39230076250a25241975dc631cb",
+    "apkSha256": "f60bc46afcd088ad6fc17fab7a3c6f177c304b7ca855781827dba6c3e288e0b7",
     "screenshotSource": "Bundled web interface, demo-generated passwords; native screenshot protection preserved.",
     "applicationId": "com.carpeincedo.mobile.passwordmate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/passwordmate/installed-xiaomi-20261217/passwords.apk",
+    "apkSourceSha256": "f60bc46afcd088ad6fc17fab7a3c6f177c304b7ca855781827dba6c3e288e0b7",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "2",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "clockmate": {
     "version": "1.4.1",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/clock/screenshots/01.png",
       "/mobile-apps/clock/screenshots/02.png",
@@ -127,14 +160,20 @@
     "logo": "/mobile-apps/clock/logo.png",
     "apk": "/mobile-apps/clock/clock.apk",
     "apkBuild": "debug",
-    "apkSha256": "66c20d399bcdc56fda0f039303f0ccc337eb1967f6b06feb7c0ecb193e68da0d",
+    "apkSha256": "52d230cdd40d2c23f5e8b3501a543219f0d827635c7c4cf305651f20f748ae5e",
     "applicationId": "com.carpeincedo.mobile.timemate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/clockmate/installed-xiaomi-20261217/clock.apk",
+    "apkSourceSha256": "52d230cdd40d2c23f5e8b3501a543219f0d827635c7c4cf305651f20f748ae5e",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "11",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "qrmate": {
     "version": "1.1.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/qr/screenshots/01.png",
       "/mobile-apps/qr/screenshots/02.png",
@@ -143,9 +182,15 @@
     "logo": "/mobile-apps/qr/logo.png",
     "apk": "/mobile-apps/qr/qr.apk",
     "apkBuild": "debug",
-    "apkSha256": "2eff3bc94150757974f077a557f4b94c455460f535630c3a904737cc8c224946",
+    "apkSha256": "9775881ad25e2f4cb6cfa2f10fdaea025361c02ed2f49749adb7c0d320f81779",
     "applicationId": "com.carpeincedo.mobile.qrmate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/qrmate/installed-xiaomi-20261217/qr.apk",
+    "apkSourceSha256": "9775881ad25e2f4cb6cfa2f10fdaea025361c02ed2f49749adb7c0d320f81779",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "2",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "recipemate": {
     "version": "1.1.0",
@@ -166,7 +211,7 @@
   "steganomate": {
     "version": "1.1.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/steganography/screenshots/01.png",
       "/mobile-apps/steganography/screenshots/02.png",
@@ -175,14 +220,20 @@
     "logo": "/mobile-apps/steganography/logo.png",
     "apk": "/mobile-apps/steganography/steganography.apk",
     "apkBuild": "debug",
-    "apkSha256": "35098bb52a03e4a18d754f380a9ca8f7f8050fc859b7c3f6477f7fdd5a49b2ca",
+    "apkSha256": "f3734616416826085c9bbe577b5d69f9ed51af0ba5461d9b298c80c87b4276dc",
     "applicationId": "com.carpeincedo.mobile.steganographymate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/steganomate/installed-xiaomi-20261217/steganography.apk",
+    "apkSourceSha256": "f3734616416826085c9bbe577b5d69f9ed51af0ba5461d9b298c80c87b4276dc",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "2",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "translatemate": {
     "version": "1.2.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/translate/screenshots/01.png",
       "/mobile-apps/translate/screenshots/02.png",
@@ -191,14 +242,20 @@
     "logo": "/mobile-apps/translate/logo.png",
     "apk": "/mobile-apps/translate/translate.apk",
     "apkBuild": "debug",
-    "apkSha256": "2e4f4092b0921e5638e853c6657ea61f9389c399d0990a2d22a5e330a02ce39f",
+    "apkSha256": "71d79f60784cd77d6774b4b05cc82efcc2fc31c8ca17b312cec72ebd4c51dd96",
     "applicationId": "com.carpeincedo.mobile.translatormate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/translatemate/installed-xiaomi-20261217/translate.apk",
+    "apkSourceSha256": "71d79f60784cd77d6774b4b05cc82efcc2fc31c8ca17b312cec72ebd4c51dd96",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "3",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "weathermate": {
     "version": "1.1.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/weather/screenshots/01.png",
       "/mobile-apps/weather/screenshots/02.png",
@@ -207,9 +264,15 @@
     "logo": "/mobile-apps/weather/logo.png",
     "apk": "/mobile-apps/weather/weather.apk",
     "apkBuild": "debug",
-    "apkSha256": "b2c2a86a2b16a042c6a01ec0751dc20e42b8431cb00480191437fcc3a294a215",
+    "apkSha256": "7ad386d516d1bcf1cb70f39a72372af0be5ade62902ab6f8f754c89dbfc9216b",
     "applicationId": "com.carpeincedo.mobile.weathermate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/weathermate/installed-xiaomi-20261217/weather.apk",
+    "apkSourceSha256": "7ad386d516d1bcf1cb70f39a72372af0be5ade62902ab6f8f754c89dbfc9216b",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "2",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "fitnessmate": {
     "version": "1.0.0",
@@ -230,7 +293,7 @@
   "calendarmate": {
     "version": "1.0.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/calendar/screenshots/01.png",
       "/mobile-apps/calendar/screenshots/02.png",
@@ -239,14 +302,20 @@
     "logo": "/mobile-apps/calendar/logo.png",
     "apk": "/mobile-apps/calendar/calendar.apk",
     "apkBuild": "debug",
-    "apkSha256": "283f585dc23ec9b2ae0a2cc436c25c2dd017f74a4696f421275c6db7759a37dc",
+    "apkSha256": "bda185a2ab992f973baf3cc37d88d094c924aba21b0c3412d5df01087cca1773",
     "applicationId": "com.carpeincedo.mobile.calendarmate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/calendarmate/installed-xiaomi-20261217/calendar.apk",
+    "apkSourceSha256": "bda185a2ab992f973baf3cc37d88d094c924aba21b0c3412d5df01087cca1773",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "1",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "financemate": {
     "version": "1.0.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/finance/screenshots/01.png",
       "/mobile-apps/finance/screenshots/02.png",
@@ -255,14 +324,20 @@
     "logo": "/mobile-apps/finance/logo.png",
     "apk": "/mobile-apps/finance/finance.apk",
     "apkBuild": "debug",
-    "apkSha256": "f940e957d237746ec8794eb1403b2b3c07f7bb0554b3b829479deeb9528fbeeb",
+    "apkSha256": "fb18694230c7972b495e14b5e933f7c7a9003567b4e96f6ef186d6cf4bb6b6bf",
     "applicationId": "com.carpeincedo.mobile.financemate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/financemate/installed-xiaomi-20261217/finance.apk",
+    "apkSourceSha256": "fb18694230c7972b495e14b5e933f7c7a9003567b4e96f6ef186d6cf4bb6b6bf",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "1",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "mapmate": {
     "version": "1.0.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/map/screenshots/01.png",
       "/mobile-apps/map/screenshots/02.png",
@@ -271,14 +346,20 @@
     "logo": "/mobile-apps/map/logo.png",
     "apk": "/mobile-apps/map/map.apk",
     "apkBuild": "debug",
-    "apkSha256": "675f2ce6d6da211a2edc444df8b9d9e85d142f1c599c7a5e11ad4ca7450be1ab",
+    "apkSha256": "d938ef2fde31aa240f6fef5caa3156532d1de2d964e2e560d3cb407708d34a82",
     "applicationId": "com.carpeincedo.mobile.mapmate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/mapmate/installed-xiaomi-20261217/map.apk",
+    "apkSourceSha256": "d938ef2fde31aa240f6fef5caa3156532d1de2d964e2e560d3cb407708d34a82",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "1",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "flightmate": {
     "version": "1.0.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/flight-radar/screenshots/01.png",
       "/mobile-apps/flight-radar/screenshots/02.png",
@@ -287,14 +368,20 @@
     "logo": "/mobile-apps/flight-radar/logo.png",
     "apk": "/mobile-apps/flight-radar/flight-radar.apk",
     "apkBuild": "debug",
-    "apkSha256": "274fb0f55014e5321c28eee5ac95c1e4bd69f54b9a17190710411aa32399c997",
+    "apkSha256": "64a2a5ede61870a36038efc646b0b134e739f50f4db63f02d870edae1894e144",
     "applicationId": "com.carpeincedo.mobile.flightradarmate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/flightmate/installed-xiaomi-20261217/flight-radar.apk",
+    "apkSourceSha256": "64a2a5ede61870a36038efc646b0b134e739f50f4db63f02d870edae1894e144",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "1",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "videomate": {
     "version": "1.0.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/videos/screenshots/01.png",
       "/mobile-apps/videos/screenshots/02.png",
@@ -303,14 +390,20 @@
     "logo": "/mobile-apps/videos/logo.png",
     "apk": "/mobile-apps/videos/videos.apk",
     "apkBuild": "debug",
-    "apkSha256": "111021961f4ecfa9eb29bf5356e3ba9d2c7adfa5a5ab758de43712488db8c672",
+    "apkSha256": "cb5fe3b996434de469a3aae21f549bbb20bd00a07859889d079f30cbb769e9b6",
     "applicationId": "com.carpeincedo.mobile.videomate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/videomate/installed-xiaomi-20261217/videos.apk",
+    "apkSourceSha256": "cb5fe3b996434de469a3aae21f549bbb20bd00a07859889d079f30cbb769e9b6",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "1",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "photomate": {
     "version": "1.0.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/photos/screenshots/01.png",
       "/mobile-apps/photos/screenshots/02.png",
@@ -319,14 +412,20 @@
     "logo": "/mobile-apps/photos/logo.png",
     "apk": "/mobile-apps/photos/photos.apk",
     "apkBuild": "debug",
-    "apkSha256": "972a6ac105dd3015b11fc057b5cc26b078bf4d78456bd2b8afe43edee45a524d",
+    "apkSha256": "6499e728ae6fb7ac8269036a34c43a383b888204e8061ee3bef28f4ca6f7c64e",
     "applicationId": "com.carpeincedo.mobile.photosmate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/photomate/installed-xiaomi-20261217/photos.apk",
+    "apkSourceSha256": "6499e728ae6fb7ac8269036a34c43a383b888204e8061ee3bef28f4ca6f7c64e",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "1",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "tictactoemate": {
     "version": "1.0.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/tic-tac-toe/screenshots/01.png",
       "/mobile-apps/tic-tac-toe/screenshots/02.png",
@@ -335,14 +434,20 @@
     "logo": "/mobile-apps/tic-tac-toe/logo.png",
     "apk": "/mobile-apps/tic-tac-toe/tic-tac-toe.apk",
     "apkBuild": "debug",
-    "apkSha256": "b04896af43a8cfdf36c3df8c7cef7457d6e211694c0eb4467debdcdcfc90222e",
+    "apkSha256": "c2a3ed1ef5101ccc366ea02557f2b5ef067d35b5277034068e5ce9b54a685b0b",
     "applicationId": "com.carpeincedo.mobile.tictactoemate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/tictactoemate/installed-xiaomi-20261217/tic-tac-toe.apk",
+    "apkSourceSha256": "c2a3ed1ef5101ccc366ea02557f2b5ef067d35b5277034068e5ce9b54a685b0b",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "1",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "sudokumate": {
     "version": "1.0.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/sudoku/screenshots/01.png",
       "/mobile-apps/sudoku/screenshots/02.png",
@@ -351,14 +456,20 @@
     "logo": "/mobile-apps/sudoku/logo.png",
     "apk": "/mobile-apps/sudoku/sudoku.apk",
     "apkBuild": "debug",
-    "apkSha256": "459be96ca536f70804eca8cb16ac15f6f5248f0790594a097a2ac47a8ea795ff",
+    "apkSha256": "802a1451d37802f18b47b116896d4dfdd58c1f90f43e2b674b14a824fe4a3ab3",
     "applicationId": "com.carpeincedo.mobile.sudokumate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/sudokumate/installed-xiaomi-20261217/sudoku.apk",
+    "apkSourceSha256": "802a1451d37802f18b47b116896d4dfdd58c1f90f43e2b674b14a824fe4a3ab3",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "1",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "snakemate": {
     "version": "1.0.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/snake/screenshots/01.png",
       "/mobile-apps/snake/screenshots/02.png",
@@ -367,14 +478,20 @@
     "logo": "/mobile-apps/snake/logo.png",
     "apk": "/mobile-apps/snake/snake.apk",
     "apkBuild": "debug",
-    "apkSha256": "0449d40b5ebc175fc58b44f38b7a8117dbb5a8d02328c5476dde42561c9b2520",
+    "apkSha256": "6e9d92ff8c2d31e3c09d5450745804a80767266eafe0fad7406e3bcb508080b6",
     "applicationId": "com.carpeincedo.mobile.snakemate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/snakemate/installed-xiaomi-20261217/snake.apk",
+    "apkSourceSha256": "6e9d92ff8c2d31e3c09d5450745804a80767266eafe0fad7406e3bcb508080b6",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "1",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "mazemate": {
     "version": "1.0.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/maze/screenshots/01.png",
       "/mobile-apps/maze/screenshots/02.png",
@@ -383,14 +500,20 @@
     "logo": "/mobile-apps/maze/logo.png",
     "apk": "/mobile-apps/maze/maze.apk",
     "apkBuild": "debug",
-    "apkSha256": "d78c264e4abe5eeb38e0a1dcfa3868880d86afb754f5d14122f47bcd040ff865",
+    "apkSha256": "4ce66b641424a6dc08eaa34ccc44e0ca36a3ec5452111a7f3977b74d0a6c8c32",
     "applicationId": "com.carpeincedo.mobile.mazemate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/mazemate/installed-xiaomi-20261217/maze.apk",
+    "apkSourceSha256": "4ce66b641424a6dc08eaa34ccc44e0ca36a3ec5452111a7f3977b74d0a6c8c32",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "1",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "hangmanmate": {
     "version": "1.0.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/hangman/screenshots/01.png",
       "/mobile-apps/hangman/screenshots/02.png",
@@ -399,14 +522,20 @@
     "logo": "/mobile-apps/hangman/logo.png",
     "apk": "/mobile-apps/hangman/hangman.apk",
     "apkBuild": "debug",
-    "apkSha256": "3074f898a5790bc0b9d31ab54b6e88a55ec2b9cc66f9cce599a2bbcec2dfaaa6",
+    "apkSha256": "daa46d41ab504de6419f94c60c679f9f02deef70a9f0b1a0262c3caa724c4e0e",
     "applicationId": "com.carpeincedo.mobile.hangmanmate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/hangmanmate/installed-xiaomi-20261217/hangman.apk",
+    "apkSourceSha256": "daa46d41ab504de6419f94c60c679f9f02deef70a9f0b1a0262c3caa724c4e0e",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "1",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "dicemate": {
     "version": "1.0.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/dice-roller/screenshots/01.png",
       "/mobile-apps/dice-roller/screenshots/02.png",
@@ -415,14 +544,20 @@
     "logo": "/mobile-apps/dice-roller/logo.png",
     "apk": "/mobile-apps/dice-roller/dice-roller.apk",
     "apkBuild": "debug",
-    "apkSha256": "5128773b191ce36d4619535e86d478fd6af70632d4a6bde7c130e5f4c9d6c97c",
+    "apkSha256": "dbded1bd2bedeeca1e241aed6a5fc2e6debf0e20a341d7b58dc27b9ba1a2e923",
     "applicationId": "com.carpeincedo.mobile.dicesmate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/dicemate/installed-xiaomi-20261217/dice-roller.apk",
+    "apkSourceSha256": "dbded1bd2bedeeca1e241aed6a5fc2e6debf0e20a341d7b58dc27b9ba1a2e923",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "1",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "chessmate": {
     "version": "1.0.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/chess/screenshots/01.png",
       "/mobile-apps/chess/screenshots/02.png",
@@ -431,14 +566,20 @@
     "logo": "/mobile-apps/chess/logo.png",
     "apk": "/mobile-apps/chess/chess.apk",
     "apkBuild": "debug",
-    "apkSha256": "fb39ddee03f5406c6169a3e23c2c62f85fa52c7d2b117bf019a2cdcb82c21d97",
+    "apkSha256": "39290ff23a9d1c71d1a244bd90f9bb641d1fd5f16386310e8b068183d37ff650",
     "applicationId": "com.carpeincedo.mobile.chessmate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/chessmate/installed-xiaomi-20261217/chess.apk",
+    "apkSourceSha256": "39290ff23a9d1c71d1a244bd90f9bb641d1fd5f16386310e8b068183d37ff650",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "1",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "backgammonmate": {
     "version": "1.0.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/backgammon/screenshots/01.png",
       "/mobile-apps/backgammon/screenshots/02.png",
@@ -447,9 +588,15 @@
     "logo": "/mobile-apps/backgammon/logo.png",
     "apk": "/mobile-apps/backgammon/backgammon.apk",
     "apkBuild": "debug",
-    "apkSha256": "f3b6224a1c9cd1ebde3bace92678798acd4af8500e2815c9bdc917ea1955e7d5",
+    "apkSha256": "6feea61226629114190a0487755c227c8b531858c096c040dd726754923380ef",
     "applicationId": "com.carpeincedo.mobile.backgammonmate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/backgammonmate/installed-xiaomi-20261217/backgammon.apk",
+    "apkSourceSha256": "6feea61226629114190a0487755c227c8b531858c096c040dd726754923380ef",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "1",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "triviamate": {
     "version": "1.0.0",
@@ -502,7 +649,7 @@
   "cinema": {
     "version": "1.2.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 17, 2026",
     "screenshots": [
       "/mobile-apps/cinema/screenshots/01.png",
       "/mobile-apps/cinema/screenshots/02.png",
@@ -511,9 +658,15 @@
     "logo": "/mobile-apps/cinema/logo.png",
     "apk": "/mobile-apps/cinema/cinema.apk",
     "apkBuild": "debug",
-    "apkSha256": "a5c6eea0f9b0da397a4b86ce89004c515d03870ab509137efa119fe1bbd1b8f3",
+    "apkSha256": "5c62db6d2fee9dad98b758b42c40e189071524e716a97243e81a3bee6d58423a",
     "applicationId": "com.carpeincedo.mobile.cinema",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSource": "releases/cinema/installed-xiaomi-20261217/cinema.apk",
+    "apkSourceSha256": "5c62db6d2fee9dad98b758b42c40e189071524e716a97243e81a3bee6d58423a",
+    "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+    "versionCode": "3",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "chefcoach": {
     "version": "1.2.0",

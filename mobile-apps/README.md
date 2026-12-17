@@ -20,11 +20,12 @@ its existing store screenshots.
 
 `app.json` records the app version, APK build type, SHA-256 checksum, screenshot
 paths and package identity. The APKs contain no signing keys or app source code.
-Tasks uses the exact signed 1.4.1 APK recovered from the Xiaomi installation on
-2026-12-17. Its source path and checksum are pinned in the packaging metadata
-so an older release with the same version number cannot replace it. Other apps use debug APKs built
-from the current source checkout. Debug APKs are installable development builds.
-They may not update an existing release installation with a different signature.
+All 26 downloadable apps use the exact signed APKs recovered from the Xiaomi
+installation on 2026-12-17. Their source paths and checksums are pinned in the
+packaging metadata so older releases with the same version number cannot replace
+them. The 13 Under development apps retain debug APKs built from the source
+checkout; these are not linked by their disabled website buttons. Debug APKs may
+not update an existing release installation with a different signature.
 
 `manifest.json` lists all 39 apps and their packaged files. The website detail pages
 remain at `/mobile-app-categories/<category>/<app-title>/` and reference assets here.
@@ -49,3 +50,18 @@ For Git LFS checkout at clone time, set `GIT_LFS_ENABLED=true` and
 
 The 26 app pages originally marked Download link directly to their APK files.
 The remaining pages keep their disabled Under development buttons.
+
+Download buttons pass through `/api/app-downloads` before redirecting to the APK.
+A Netlify Function stores independent per-app totals in the site-wide
+`mobile-app-downloads` Blobs store with strongly consistent reads and conditional
+writes. Counts survive deployments and are shared across devices. The first
+tracked request starts at 1; past downloads cannot be reconstructed. This records
+download requests, since a website cannot confirm an Android installation or a
+completed browser transfer. Repeated downloads count again. Page visits, HEAD
+requests and browser prefetches do not increment the counters.
+
+The pages refresh counts when opened, after a Download click, when returning to
+the tab, and every 30 seconds while visible. Run `npm test` for counter tests;
+deploy through Netlify to enable the function and persistent store. A plain static
+preview does not run the counter API. No API keys or extra database are required
+for Netlify's integrated Blobs store. Storage failures leave APK downloads working.

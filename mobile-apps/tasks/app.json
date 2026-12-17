@@ -4,7 +4,7 @@
   "module": "taskmate",
   "version": "1.4.1",
   "downloads": null,
-  "updated": null,
+  "updated": "December 17, 2026",
   "screenshots": [
     "/mobile-apps/tasks/screenshots/01.png",
     "/mobile-apps/tasks/screenshots/02.png",
@@ -16,7 +16,10 @@
   "apkSha256": "4f2924b40f8d72a0eca9836a1e1835c370f75e8721dd21cae139663c1162f135",
   "applicationId": "com.carpeincedo.mobile.tasks",
   "apkSignatureVerified": true,
-  "apkSource": "releases/taskmate/1.4.1-xiaomi-20261124/taskmate-1.4.1-xiaomi.apk",
+  "apkSource": "releases/taskmate/installed-xiaomi-20261217/tasks.apk",
   "apkSourceSha256": "4f2924b40f8d72a0eca9836a1e1835c370f75e8721dd21cae139663c1162f135",
-  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17."
+  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
+  "versionCode": "6",
+  "apkSigningCertificateSha256": "ef69299396f6660b73f0eb9e4b8189f9ed2c02a9c3ca2aed635c1397db69621e",
+  "apkSourceBuild": "release"
 }

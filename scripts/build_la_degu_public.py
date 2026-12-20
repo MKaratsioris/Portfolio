@@ -61,6 +61,8 @@ metadata['la-degu'].update({
     'apkManagedBuild': 'la-degu-public', 'firstLaunchPassword': True,
     'activationMode': 'offline-password-per-apk',
     'updated': datetime.now().strftime('%B %d, %Y'),
+    'updatedAt': datetime.now().astimezone().isoformat(),
+    'apkSigningCertificateSha256': re.search(pattern, certificate)[1],
 })
 metadata_path.write_text(json.dumps(metadata, indent=2) + '\n', encoding='utf-8')
 run([sys.executable, ROOT / 'scripts/package_mobile_apps.py'])

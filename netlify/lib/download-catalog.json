@@ -17,7 +17,7 @@
   "photos": "/mobile-apps/photos/photos.apk",
   "library": "/mobile-apps/library/library.apk",
   "fitness": null,
-  "recipes": null,
+  "recipes": "/mobile-apps/recipes/recipes.apk",
   "music-composition": null,
   "chef-coach": null,
   "cook-mate": null,

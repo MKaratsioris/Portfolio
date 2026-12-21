@@ -195,7 +195,7 @@
   "recipemate": {
     "version": "1.1.0",
     "downloads": null,
-    "updated": null,
+    "updated": "December 21, 2026",
     "screenshots": [
       "/mobile-apps/recipes/screenshots/01.png",
       "/mobile-apps/recipes/screenshots/02.png",
@@ -206,7 +206,8 @@
     "apkBuild": "debug",
     "apkSha256": "abe93fe8dbb115bd145a81b9d325355dd01c3246a2b62d41c24c40b1f82cfc4b",
     "applicationId": "com.carpeincedo.mobile.recipesmate",
-    "apkSignatureVerified": true
+    "apkSignatureVerified": true,
+    "apkSizeBytes": 459979643
   },
   "steganomate": {
     "version": "1.1.0",

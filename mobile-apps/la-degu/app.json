@@ -17,7 +17,7 @@
   "apkBuild": "debug",
   "apkSignatureVerified": true,
   "versionCode": "65",
-  "screenshotSource": "App UI: editable Stations daily plan, colored service-station buttons, and numbered Mignoneur checklist. Staff names omitted from the plan.",
+  "screenshotSource": "App UI: Checklist, empty Recipes, and normal-user Settings with compact header controls.",
   "apk": "/mobile-apps/la-degu/la-degu.apk",
   "firstLaunchPassword": true,
   "updatedAt": "2026-12-21T08:10:38.768554+01:00",

@@ -111,7 +111,7 @@ descriptions = {
     'Secretary': 'Turn spoken notes into editable drafts, saved transcripts and summaries.',
     'Chat': 'Exchange messages with paired devices over Bluetooth, or open your phone’s messaging app.',
     'Cinema': 'Discover films with movie information and artwork from TMDB.',
-    'Music': 'Keep a personal music library with tracks selected from your device.',
+    'Music': 'Keep a personal music library and mix with two or five decks. In five-deck mode, A–D form a 2×2 grid on the left and deck E fills the right third. Open the full mixer from the top-center button without interrupting playback.',
     'Videos': 'Organize and watch videos selected from your device in a personal library.',
     'Photos': 'Browse and organize photos selected from your device in a personal library.',
     'Library': 'Keep books and document links together in your personal library.',

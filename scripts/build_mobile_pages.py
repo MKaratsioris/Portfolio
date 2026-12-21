@@ -121,7 +121,7 @@ descriptions = {
     'Chef Coach': 'Explore cooking lessons and keep track of your lesson progress.',
     'Cook Mate': 'Plan cooking gatherings and manage invitations and guest responses.',
     'Choreography': 'Organize choreography notebooks and imported musical scores.',
-    'Weather': 'Check weather conditions and forecasts for your chosen locations.',
+    'Weather': 'Check current weather and seven-day forecasts worldwide. Reopen instantly to your last saved forecast, and use the city button to revisit a unique, newest-first city search history. Selecting a city loads its current weather and moves it to the top.',
     'Flight Radar': 'Explore flight tracking from your phone.',
     'Translate': 'Translate text between languages.',
     'Map': 'Explore locations and find your way with a mobile map.',

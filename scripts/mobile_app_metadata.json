@@ -781,7 +781,7 @@
     "apkSignatureVerified": true
   },
   "la-degu": {
-    "version": "1.19.0",
+    "version": "1.19.1",
     "downloads": null,
     "updated": "December 21, 2026",
     "screenshots": [
@@ -790,16 +790,16 @@
       "/mobile-apps/la-degu/screenshots/03.png"
     ],
     "logo": "/mobile-apps/la-degu/logo.png",
-    "apkSizeBytes": 74887477,
-    "apkSha256": "d004cd70d583b6081219cea7c636fc44606008fe16003e2a696acac7b5153102",
+    "apkSizeBytes": 74891573,
+    "apkSha256": "9be5241c5a0615ae4fcb5ee3e8dfac14b2cad0ed9584b233aed087ef374c66a2",
     "applicationId": "com.carpeincedo.mobile.chefroster",
     "apkBuild": "debug",
     "apkSignatureVerified": true,
-    "versionCode": "65",
+    "versionCode": "66",
     "screenshotSource": "App UI: Checklist, empty Recipes, and normal-user Settings with compact header controls.",
     "apk": "/mobile-apps/la-degu/la-degu.apk",
     "firstLaunchPassword": true,
-    "updatedAt": "2026-12-21T08:10:38.768554+01:00",
+    "updatedAt": "2026-12-21T22:06:09.268781+01:00",
     "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
     "featuresPasswordRequired": true,
     "apkManagedBuild": "la-degu-public",

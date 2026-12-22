@@ -193,9 +193,9 @@
     "apkSourceBuild": "debug"
   },
   "recipemate": {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "downloads": null,
-    "updated": "December 21, 2026",
+    "updated": "December 22, 2026",
     "screenshots": [
       "/mobile-apps/recipes/screenshots/01.png",
       "/mobile-apps/recipes/screenshots/02.png",
@@ -204,10 +204,16 @@
     "logo": "/mobile-apps/recipes/logo.png",
     "apk": "/mobile-apps/recipes/recipes.apk",
     "apkBuild": "debug",
-    "apkSha256": "abe93fe8dbb115bd145a81b9d325355dd01c3246a2b62d41c24c40b1f82cfc4b",
+    "apkSha256": "0ee5f584eadbb5feea375b39c6f7e1b8839b58c5c25d6af7e13b4de1604a3de5",
     "applicationId": "com.carpeincedo.mobile.recipesmate",
     "apkSignatureVerified": true,
-    "apkSizeBytes": 459979643
+    "apkSizeBytes": 459991077,
+    "versionCode": "3",
+    "apkSourceSha256": "0ee5f584eadbb5feea375b39c6f7e1b8839b58c5c25d6af7e13b4de1604a3de5",
+    "apkSource": "releases/recipemate/20261222-station-catalogue/0ee5f584eadbb5feea375b39c6f7e1b8839b58c5c25d6af7e13b4de1604a3de5/recipes.apk",
+    "apkProvenance": "Built from source with verified 100% app/shared coverage. Existing Recipes identity, logos and offline Create model preserved; 2026-12-22.",
+    "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+    "apkSourceBuild": "debug"
   },
   "steganomate": {
     "version": "1.1.0",

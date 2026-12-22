@@ -116,7 +116,7 @@ descriptions = {
     'Photos': 'Browse and organize photos selected from your device in a personal library.',
     'Library': 'Keep books and document links together in your personal library.',
     'Fitness': 'Organize your fitness activities and workout routines.',
-    'Recipes': 'Keep recipes together for inspiration in the kitchen.',
+    'Recipes': 'Browse an offline cookbook with station filters, photo and video recipe cards, detailed ingredients and preparation, and PDF export. Create and refine recipes with the on-device AI model.',
     'Music Composition': 'Work with musical scores, imported PDF references and markup.',
     'Chef Coach': 'Explore cooking lessons and keep track of your lesson progress.',
     'Cook Mate': 'Plan cooking gatherings and manage invitations and guest responses.',

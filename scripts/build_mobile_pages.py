@@ -134,7 +134,7 @@ descriptions = {
     'Maze': 'Find your way through a maze and work toward the exit.',
     'Snake': 'Guide the snake around the board in this classic arcade game.',
     'Chess': 'Play chess against the computer or another player on the same device.',
-    'Backgammon': 'Enjoy pass-and-play backgammon with another player on the same device.',
+    'Backgammon': 'Play Portes, Plakoto and Fevga on a naturally proportioned wooden board. Watch dice roll on the board, see four dice for doubles on the central bar, and rotate the board 180 degrees for the other player. Portrait mode leaves space above and below to preserve the board shape.',
     'Casino': 'Play Blackjack, Poker and Roulette with practice chips on your device.',
     'Trivia': 'Test your knowledge with trivia questions.',
     'Vault Quest': 'Explore a puzzle adventure from your phone.',

@@ -2,9 +2,9 @@
   "title": "Backgammon",
   "category": "Games",
   "module": "backgammonmate",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "downloads": null,
-  "updated": "December 22, 2026",
+  "updated": "December 23, 2026",
   "screenshots": [
     "/mobile-apps/backgammon/screenshots/01.png",
     "/mobile-apps/backgammon/screenshots/02.png",
@@ -13,13 +13,15 @@
   "logo": "/mobile-apps/backgammon/logo.png",
   "apk": "/mobile-apps/backgammon/backgammon.apk",
   "apkBuild": "debug",
-  "apkSha256": "f824a369fec973297766bbe32abee02887d06e06b1bc3d259025aa1dfc287540",
+  "apkSha256": "16c8297ab3e7577cbc9bf697b8d54eab65ab1d07a237330079fcf87120afc898",
   "applicationId": "com.carpeincedo.mobile.backgammonmate",
   "apkSignatureVerified": true,
-  "apkSource": "releases/backgammonmate/20261222-real-board/f824a369fec973297766bbe32abee02887d06e06b1bc3d259025aa1dfc287540/backgammon.apk",
-  "apkSourceSha256": "f824a369fec973297766bbe32abee02887d06e06b1bc3d259025aa1dfc287540",
-  "apkProvenance": "Source-matched signed debug build; 100% native and browser coverage verified; 2026-12-22.",
-  "versionCode": "2",
+  "apkSource": "releases/backgammonmate/20261223-app-fixes/16c8297ab3e7577cbc9bf697b8d54eab65ab1d07a237330079fcf87120afc898/backgammon.apk",
+  "apkSourceSha256": "16c8297ab3e7577cbc9bf697b8d54eab65ab1d07a237330079fcf87120afc898",
+  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified.",
+  "versionCode": "3",
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSourceBuild": "debug"
+  "apkSourceBuild": "debug",
+  "apkSizeBytes": 580978,
+  "coverage100Verified": true
 }

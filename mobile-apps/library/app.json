@@ -2,9 +2,9 @@
   "title": "Library",
   "category": "Hobbies",
   "module": "bookmate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "downloads": null,
-  "updated": "December 17, 2026",
+  "updated": "December 23, 2026",
   "screenshots": [
     "/mobile-apps/library/screenshots/01.png",
     "/mobile-apps/library/screenshots/02.png",
@@ -13,13 +13,15 @@
   "logo": "/mobile-apps/library/logo.png",
   "apk": "/mobile-apps/library/library.apk",
   "apkBuild": "debug",
-  "apkSha256": "4f05c76590b8c2e6f9f77572f49972f027133b2d4f974f73b69652c98b180bb0",
+  "apkSha256": "dea6e665d52ef06f6e79c5e49735a1819827bcd43175c3a0de79c552418f31a6",
   "applicationId": "com.carpeincedo.mobile.bookmate",
   "apkSignatureVerified": true,
-  "apkSource": "releases/bookmate/installed-xiaomi-20261217/library.apk",
-  "apkSourceSha256": "4f05c76590b8c2e6f9f77572f49972f027133b2d4f974f73b69652c98b180bb0",
-  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
-  "versionCode": "1",
+  "apkSource": "releases/bookmate/20261223-app-fixes/dea6e665d52ef06f6e79c5e49735a1819827bcd43175c3a0de79c552418f31a6/library.apk",
+  "apkSourceSha256": "dea6e665d52ef06f6e79c5e49735a1819827bcd43175c3a0de79c552418f31a6",
+  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified.",
+  "versionCode": "2",
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSourceBuild": "debug"
+  "apkSourceBuild": "debug",
+  "apkSizeBytes": 412636,
+  "coverage100Verified": true
 }

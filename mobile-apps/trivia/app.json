@@ -2,9 +2,9 @@
   "title": "Trivia",
   "category": "Games",
   "module": "triviamate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "downloads": null,
-  "updated": null,
+  "updated": "December 23, 2026",
   "screenshots": [
     "/mobile-apps/trivia/screenshots/01.png",
     "/mobile-apps/trivia/screenshots/02.png",
@@ -13,7 +13,15 @@
   "logo": "/mobile-apps/trivia/logo.png",
   "apk": "/mobile-apps/trivia/trivia.apk",
   "apkBuild": "debug",
-  "apkSha256": "92ddea11eb140032bebdac97fab1c833c4c25e5ae1ded1804e213757b9d0bc08",
+  "apkSha256": "44fc881bbf7d863ceba395c79faea1da4fe672450483e053a8c005df59b25da8",
   "applicationId": "com.carpeincedo.mobile.triviamate",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "versionCode": "2",
+  "apkSourceBuild": "debug",
+  "apkSizeBytes": 581978,
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSource": "releases/triviamate/20261223-app-fixes/44fc881bbf7d863ceba395c79faea1da4fe672450483e053a8c005df59b25da8/trivia.apk",
+  "apkSourceSha256": "44fc881bbf7d863ceba395c79faea1da4fe672450483e053a8c005df59b25da8",
+  "coverage100Verified": true,
+  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

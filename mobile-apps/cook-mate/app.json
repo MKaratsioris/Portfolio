@@ -2,9 +2,9 @@
   "title": "Cook Mate",
   "category": "Hobbies",
   "module": "cookandgather",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "downloads": null,
-  "updated": null,
+  "updated": "December 23, 2026",
   "screenshots": [
     "/mobile-apps/cook-mate/screenshots/01.png",
     "/mobile-apps/cook-mate/screenshots/02.png",
@@ -13,7 +13,15 @@
   "logo": "/mobile-apps/cook-mate/logo.png",
   "apk": "/mobile-apps/cook-mate/cook-mate.apk",
   "apkBuild": "debug",
-  "apkSha256": "54d623ba6a2f85d58aa8ebc24897e85022ea848487d46957e38b43f8799ee63b",
+  "apkSha256": "afddc92df582c5bc527f4f6d91031e8d7b88820030dd6ed5e967ddc2063df8f7",
   "applicationId": "com.carpeincedo.mobile.cookandgather",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "versionCode": "4",
+  "apkSourceBuild": "debug",
+  "apkSizeBytes": 736710,
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSource": "releases/cookandgather/20261223-app-fixes/afddc92df582c5bc527f4f6d91031e8d7b88820030dd6ed5e967ddc2063df8f7/cook-mate.apk",
+  "apkSourceSha256": "afddc92df582c5bc527f4f6d91031e8d7b88820030dd6ed5e967ddc2063df8f7",
+  "coverage100Verified": true,
+  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

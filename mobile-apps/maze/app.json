@@ -2,9 +2,9 @@
   "title": "Maze",
   "category": "Games",
   "module": "mazemate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "downloads": null,
-  "updated": "December 17, 2026",
+  "updated": "December 23, 2026",
   "screenshots": [
     "/mobile-apps/maze/screenshots/01.png",
     "/mobile-apps/maze/screenshots/02.png",
@@ -13,13 +13,15 @@
   "logo": "/mobile-apps/maze/logo.png",
   "apk": "/mobile-apps/maze/maze.apk",
   "apkBuild": "debug",
-  "apkSha256": "4ce66b641424a6dc08eaa34ccc44e0ca36a3ec5452111a7f3977b74d0a6c8c32",
+  "apkSha256": "5648fc7d26e3da1afa76818e00653702e3bc23e6cb9c76dc08430e729aeca1f4",
   "applicationId": "com.carpeincedo.mobile.mazemate",
   "apkSignatureVerified": true,
-  "apkSource": "releases/mazemate/installed-xiaomi-20261217/maze.apk",
-  "apkSourceSha256": "4ce66b641424a6dc08eaa34ccc44e0ca36a3ec5452111a7f3977b74d0a6c8c32",
-  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
-  "versionCode": "1",
+  "apkSource": "releases/mazemate/20261223-app-fixes/5648fc7d26e3da1afa76818e00653702e3bc23e6cb9c76dc08430e729aeca1f4/maze.apk",
+  "apkSourceSha256": "5648fc7d26e3da1afa76818e00653702e3bc23e6cb9c76dc08430e729aeca1f4",
+  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified.",
+  "versionCode": "2",
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSourceBuild": "debug"
+  "apkSourceBuild": "debug",
+  "apkSizeBytes": 757950,
+  "coverage100Verified": true
 }

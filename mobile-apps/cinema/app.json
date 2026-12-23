@@ -2,9 +2,9 @@
   "title": "Cinema",
   "category": "Hobbies",
   "module": "cinema",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "downloads": null,
-  "updated": "December 17, 2026",
+  "updated": "December 23, 2026",
   "screenshots": [
     "/mobile-apps/cinema/screenshots/01.png",
     "/mobile-apps/cinema/screenshots/02.png",
@@ -13,13 +13,15 @@
   "logo": "/mobile-apps/cinema/logo.png",
   "apk": "/mobile-apps/cinema/cinema.apk",
   "apkBuild": "debug",
-  "apkSha256": "5c62db6d2fee9dad98b758b42c40e189071524e716a97243e81a3bee6d58423a",
+  "apkSha256": "a4fd99f87ff8f399a788aff28821d8924dd4c57dd7523e2a4dbab10994a38151",
   "applicationId": "com.carpeincedo.mobile.cinema",
   "apkSignatureVerified": true,
-  "apkSource": "releases/cinema/installed-xiaomi-20261217/cinema.apk",
-  "apkSourceSha256": "5c62db6d2fee9dad98b758b42c40e189071524e716a97243e81a3bee6d58423a",
-  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
-  "versionCode": "3",
+  "apkSource": "releases/cinema/20261223-app-fixes/a4fd99f87ff8f399a788aff28821d8924dd4c57dd7523e2a4dbab10994a38151/cinema.apk",
+  "apkSourceSha256": "a4fd99f87ff8f399a788aff28821d8924dd4c57dd7523e2a4dbab10994a38151",
+  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified.",
+  "versionCode": "4",
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSourceBuild": "debug"
+  "apkSourceBuild": "debug",
+  "apkSizeBytes": 497851,
+  "coverage100Verified": true
 }

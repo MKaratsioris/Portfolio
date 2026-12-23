@@ -2,9 +2,9 @@
   "title": "Flights",
   "category": "Travel",
   "module": "flightsearch",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "downloads": null,
-  "updated": null,
+  "updated": "December 23, 2026",
   "screenshots": [
     "/mobile-apps/flights/screenshots/01.png",
     "/mobile-apps/flights/screenshots/02.png",
@@ -13,7 +13,15 @@
   "logo": "/mobile-apps/flights/logo.svg",
   "apk": "/mobile-apps/flights/flights.apk",
   "apkBuild": "debug",
-  "apkSha256": "365206b2b79b45a96cc43467d1e6536a8ce5365b6eb70f538d50fe235f900491",
+  "apkSha256": "e262fa42205cb02bbfdd92a4392bb54ded0736c86206fdead61fa31a4857b207",
   "applicationId": "com.carpeincedo.mobile.flightsearch",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "versionCode": "2",
+  "apkSourceBuild": "debug",
+  "apkSizeBytes": 252764,
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSource": "releases/flightsearch/20261223-app-fixes/e262fa42205cb02bbfdd92a4392bb54ded0736c86206fdead61fa31a4857b207/flights.apk",
+  "apkSourceSha256": "e262fa42205cb02bbfdd92a4392bb54ded0736c86206fdead61fa31a4857b207",
+  "coverage100Verified": true,
+  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

@@ -2,9 +2,9 @@
   "title": "Dice Roller",
   "category": "Games",
   "module": "dicemate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "downloads": null,
-  "updated": "December 17, 2026",
+  "updated": "December 23, 2026",
   "screenshots": [
     "/mobile-apps/dice-roller/screenshots/01.png",
     "/mobile-apps/dice-roller/screenshots/02.png",
@@ -13,13 +13,15 @@
   "logo": "/mobile-apps/dice-roller/logo.png",
   "apk": "/mobile-apps/dice-roller/dice-roller.apk",
   "apkBuild": "debug",
-  "apkSha256": "dbded1bd2bedeeca1e241aed6a5fc2e6debf0e20a341d7b58dc27b9ba1a2e923",
+  "apkSha256": "03f3178f08abf29b7bc7a20050c372cf0606f30769295d0954f5c0ac35eda1d9",
   "applicationId": "com.carpeincedo.mobile.dicesmate",
   "apkSignatureVerified": true,
-  "apkSource": "releases/dicemate/installed-xiaomi-20261217/dice-roller.apk",
-  "apkSourceSha256": "dbded1bd2bedeeca1e241aed6a5fc2e6debf0e20a341d7b58dc27b9ba1a2e923",
-  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
-  "versionCode": "1",
+  "apkSource": "releases/dicemate/20261223-app-fixes/03f3178f08abf29b7bc7a20050c372cf0606f30769295d0954f5c0ac35eda1d9/dice-roller.apk",
+  "apkSourceSha256": "03f3178f08abf29b7bc7a20050c372cf0606f30769295d0954f5c0ac35eda1d9",
+  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified.",
+  "versionCode": "2",
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSourceBuild": "debug"
+  "apkSourceBuild": "debug",
+  "apkSizeBytes": 481364,
+  "coverage100Verified": true
 }

@@ -2,9 +2,9 @@
   "title": "Snake",
   "category": "Games",
   "module": "snakemate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "downloads": null,
-  "updated": "December 17, 2026",
+  "updated": "December 23, 2026",
   "screenshots": [
     "/mobile-apps/snake/screenshots/01.png",
     "/mobile-apps/snake/screenshots/02.png",
@@ -13,13 +13,15 @@
   "logo": "/mobile-apps/snake/logo.png",
   "apk": "/mobile-apps/snake/snake.apk",
   "apkBuild": "debug",
-  "apkSha256": "6e9d92ff8c2d31e3c09d5450745804a80767266eafe0fad7406e3bcb508080b6",
+  "apkSha256": "1b50f4d7ab687eb3e998eb90f23f21ddceefae73b1f930a6368be0ba51c9f8a9",
   "applicationId": "com.carpeincedo.mobile.snakemate",
   "apkSignatureVerified": true,
-  "apkSource": "releases/snakemate/installed-xiaomi-20261217/snake.apk",
-  "apkSourceSha256": "6e9d92ff8c2d31e3c09d5450745804a80767266eafe0fad7406e3bcb508080b6",
-  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
-  "versionCode": "1",
+  "apkSource": "releases/snakemate/20261223-app-fixes/1b50f4d7ab687eb3e998eb90f23f21ddceefae73b1f930a6368be0ba51c9f8a9/snake.apk",
+  "apkSourceSha256": "1b50f4d7ab687eb3e998eb90f23f21ddceefae73b1f930a6368be0ba51c9f8a9",
+  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified.",
+  "versionCode": "2",
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSourceBuild": "debug"
+  "apkSourceBuild": "debug",
+  "apkSizeBytes": 561414,
+  "coverage100Verified": true
 }

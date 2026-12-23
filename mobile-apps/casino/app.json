@@ -2,9 +2,9 @@
   "title": "Casino",
   "category": "Games",
   "module": "casino",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "downloads": null,
-  "updated": null,
+  "updated": "December 23, 2026",
   "screenshots": [
     "/mobile-apps/casino/screenshots/01.png",
     "/mobile-apps/casino/screenshots/02.png",
@@ -13,7 +13,15 @@
   "logo": "/mobile-apps/casino/logo.svg",
   "apk": "/mobile-apps/casino/casino.apk",
   "apkBuild": "debug",
-  "apkSha256": "b5374fcfec7b885a948fdf8b2424780f942a661bd9e5398420d6a54cab2d4fee",
+  "apkSha256": "c78f346cf9348059bbee667a5d9b2b62474c68ca4cd8fd050f94b35980559282",
   "applicationId": "com.carpeincedo.mobile.casino",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "versionCode": "6",
+  "apkSourceBuild": "debug",
+  "apkSizeBytes": 2571865,
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSource": "releases/casino/20261223-app-fixes/c78f346cf9348059bbee667a5d9b2b62474c68ca4cd8fd050f94b35980559282/casino.apk",
+  "apkSourceSha256": "c78f346cf9348059bbee667a5d9b2b62474c68ca4cd8fd050f94b35980559282",
+  "coverage100Verified": true,
+  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

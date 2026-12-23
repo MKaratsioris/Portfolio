@@ -2,9 +2,9 @@
   "title": "Finance",
   "category": "Tools",
   "module": "financemate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "downloads": null,
-  "updated": "December 17, 2026",
+  "updated": "December 23, 2026",
   "screenshots": [
     "/mobile-apps/finance/screenshots/01.png",
     "/mobile-apps/finance/screenshots/02.png",
@@ -13,13 +13,15 @@
   "logo": "/mobile-apps/finance/logo.png",
   "apk": "/mobile-apps/finance/finance.apk",
   "apkBuild": "debug",
-  "apkSha256": "fb18694230c7972b495e14b5e933f7c7a9003567b4e96f6ef186d6cf4bb6b6bf",
+  "apkSha256": "3d1a1c8cd44a2170d40707d0850d7860df91256cfe54d37996cf5d3bc384d27e",
   "applicationId": "com.carpeincedo.mobile.financemate",
   "apkSignatureVerified": true,
-  "apkSource": "releases/financemate/installed-xiaomi-20261217/finance.apk",
-  "apkSourceSha256": "fb18694230c7972b495e14b5e933f7c7a9003567b4e96f6ef186d6cf4bb6b6bf",
-  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
-  "versionCode": "1",
+  "apkSource": "releases/financemate/20261223-app-fixes/3d1a1c8cd44a2170d40707d0850d7860df91256cfe54d37996cf5d3bc384d27e/finance.apk",
+  "apkSourceSha256": "3d1a1c8cd44a2170d40707d0850d7860df91256cfe54d37996cf5d3bc384d27e",
+  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified.",
+  "versionCode": "2",
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSourceBuild": "debug"
+  "apkSourceBuild": "debug",
+  "apkSizeBytes": 1892751,
+  "coverage100Verified": true
 }

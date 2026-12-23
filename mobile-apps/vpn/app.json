@@ -2,9 +2,9 @@
   "title": "VPN",
   "category": "Travel",
   "module": "vpnmate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "downloads": null,
-  "updated": null,
+  "updated": "December 23, 2026",
   "screenshots": [
     "/mobile-apps/vpn/screenshots/01.png",
     "/mobile-apps/vpn/screenshots/02.png",
@@ -13,7 +13,15 @@
   "logo": "/mobile-apps/vpn/logo.svg",
   "apk": "/mobile-apps/vpn/vpn.apk",
   "apkBuild": "debug",
-  "apkSha256": "56bdaa34969bea45e21b65af5199594c00638c1c423ddf41d2bce9cfe2b8a214",
+  "apkSha256": "293a31582f1b3c4f47d4b629085d069f9e28425538fbe31fdfaeea77b0bb6d16",
   "applicationId": "com.carpeincedo.mobile.vpnmate",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "versionCode": "2",
+  "apkSourceBuild": "debug",
+  "apkSizeBytes": 15678892,
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSource": "releases/vpnmate/20261223-app-fixes/293a31582f1b3c4f47d4b629085d069f9e28425538fbe31fdfaeea77b0bb6d16/vpn.apk",
+  "apkSourceSha256": "293a31582f1b3c4f47d4b629085d069f9e28425538fbe31fdfaeea77b0bb6d16",
+  "coverage100Verified": true,
+  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

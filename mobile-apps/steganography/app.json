@@ -2,9 +2,9 @@
   "title": "Steganography",
   "category": "Tools",
   "module": "steganomate",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "downloads": null,
-  "updated": "December 17, 2026",
+  "updated": "December 23, 2026",
   "screenshots": [
     "/mobile-apps/steganography/screenshots/01.png",
     "/mobile-apps/steganography/screenshots/02.png",
@@ -13,13 +13,15 @@
   "logo": "/mobile-apps/steganography/logo.png",
   "apk": "/mobile-apps/steganography/steganography.apk",
   "apkBuild": "debug",
-  "apkSha256": "f3734616416826085c9bbe577b5d69f9ed51af0ba5461d9b298c80c87b4276dc",
+  "apkSha256": "9de1f8ea7dd38103aba722ad00ab6836400e2305fd8a2afe6a0a077ecf2130ce",
   "applicationId": "com.carpeincedo.mobile.steganographymate",
   "apkSignatureVerified": true,
-  "apkSource": "releases/steganomate/installed-xiaomi-20261217/steganography.apk",
-  "apkSourceSha256": "f3734616416826085c9bbe577b5d69f9ed51af0ba5461d9b298c80c87b4276dc",
-  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
-  "versionCode": "2",
+  "apkSource": "releases/steganomate/20261223-app-fixes/9de1f8ea7dd38103aba722ad00ab6836400e2305fd8a2afe6a0a077ecf2130ce/steganography.apk",
+  "apkSourceSha256": "9de1f8ea7dd38103aba722ad00ab6836400e2305fd8a2afe6a0a077ecf2130ce",
+  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified.",
+  "versionCode": "3",
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSourceBuild": "debug"
+  "apkSourceBuild": "debug",
+  "apkSizeBytes": 564128,
+  "coverage100Verified": true
 }

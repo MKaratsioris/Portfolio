@@ -2,9 +2,9 @@
   "title": "Clock",
   "category": "Tools",
   "module": "clockmate",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "downloads": null,
-  "updated": "December 17, 2026",
+  "updated": "December 23, 2026",
   "screenshots": [
     "/mobile-apps/clock/screenshots/01.png",
     "/mobile-apps/clock/screenshots/02.png",
@@ -13,13 +13,15 @@
   "logo": "/mobile-apps/clock/logo.png",
   "apk": "/mobile-apps/clock/clock.apk",
   "apkBuild": "debug",
-  "apkSha256": "52d230cdd40d2c23f5e8b3501a543219f0d827635c7c4cf305651f20f748ae5e",
+  "apkSha256": "9364f84584b14caa7c0a8bc5ada55b7d6d77653e6c1c7ce1a47adb87ce927de9",
   "applicationId": "com.carpeincedo.mobile.timemate",
   "apkSignatureVerified": true,
-  "apkSource": "releases/clockmate/installed-xiaomi-20261217/clock.apk",
-  "apkSourceSha256": "52d230cdd40d2c23f5e8b3501a543219f0d827635c7c4cf305651f20f748ae5e",
-  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
-  "versionCode": "11",
+  "apkSource": "releases/clockmate/20261223-app-fixes/9364f84584b14caa7c0a8bc5ada55b7d6d77653e6c1c7ce1a47adb87ce927de9/clock.apk",
+  "apkSourceSha256": "9364f84584b14caa7c0a8bc5ada55b7d6d77653e6c1c7ce1a47adb87ce927de9",
+  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified.",
+  "versionCode": "12",
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSourceBuild": "debug"
+  "apkSourceBuild": "debug",
+  "apkSizeBytes": 458769,
+  "coverage100Verified": true
 }

@@ -2,9 +2,9 @@
   "title": "Secretary",
   "category": "Tools",
   "module": "secretary",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "downloads": null,
-  "updated": null,
+  "updated": "December 23, 2026",
   "screenshots": [
     "/mobile-apps/secretary/screenshots/01.png",
     "/mobile-apps/secretary/screenshots/02.png",
@@ -13,7 +13,15 @@
   "logo": "/mobile-apps/secretary/logo.png",
   "apk": "/mobile-apps/secretary/secretary.apk",
   "apkBuild": "debug",
-  "apkSha256": "e410f55a9fc4578b5af0106e89360a5ec6c2353c27e485fc98a1b8db6a3dc858",
+  "apkSha256": "802ef825390d3344aae9759a93412567d552e1939f727e754d837411628dd348",
   "applicationId": "com.carpeincedo.mobile.secretary",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "versionCode": "3",
+  "apkSourceBuild": "debug",
+  "apkSizeBytes": 518406,
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSource": "releases/secretary/20261223-app-fixes/802ef825390d3344aae9759a93412567d552e1939f727e754d837411628dd348/secretary.apk",
+  "apkSourceSha256": "802ef825390d3344aae9759a93412567d552e1939f727e754d837411628dd348",
+  "coverage100Verified": true,
+  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

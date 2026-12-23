@@ -2,9 +2,9 @@
   "title": "Choreography",
   "category": "Hobbies",
   "module": "choreo",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "downloads": null,
-  "updated": null,
+  "updated": "December 23, 2026",
   "screenshots": [
     "/mobile-apps/choreography/screenshots/01.png",
     "/mobile-apps/choreography/screenshots/02.png",
@@ -13,7 +13,15 @@
   "logo": "/mobile-apps/choreography/logo.png",
   "apk": "/mobile-apps/choreography/choreography.apk",
   "apkBuild": "debug",
-  "apkSha256": "f51a14da7ee8e3bedcc3b443d52a8516fc184630473f03bf97705a258b8c6675",
+  "apkSha256": "73d223ac081a21800ca280570bbdd13580d46d6d8800b452a1ded1202bcb4342",
   "applicationId": "com.carpeincedo.mobile.choreo",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "versionCode": "4",
+  "apkSourceBuild": "debug",
+  "apkSizeBytes": 1480379,
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSource": "releases/choreo/20261223-app-fixes/73d223ac081a21800ca280570bbdd13580d46d6d8800b452a1ded1202bcb4342/choreography.apk",
+  "apkSourceSha256": "73d223ac081a21800ca280570bbdd13580d46d6d8800b452a1ded1202bcb4342",
+  "coverage100Verified": true,
+  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

@@ -2,9 +2,9 @@
   "title": "Fitness",
   "category": "Hobbies",
   "module": "fitnessmate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "downloads": null,
-  "updated": null,
+  "updated": "December 23, 2026",
   "screenshots": [
     "/mobile-apps/fitness/screenshots/01.png",
     "/mobile-apps/fitness/screenshots/02.png",
@@ -13,7 +13,15 @@
   "logo": "/mobile-apps/fitness/logo.png",
   "apk": "/mobile-apps/fitness/fitness.apk",
   "apkBuild": "debug",
-  "apkSha256": "3a9299a9ca2b1dfce3c7121f612afce50130db56fdac8faa9a933201617dbabb",
+  "apkSha256": "e43f16a8f6d7bb80fb7c9b0cfe9aedb118882727004feaa0bb58eec2cc21520f",
   "applicationId": "com.carpeincedo.mobile.fitnessmate",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "versionCode": "2",
+  "apkSourceBuild": "debug",
+  "apkSizeBytes": 369110,
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSource": "releases/fitnessmate/20261223-app-fixes/e43f16a8f6d7bb80fb7c9b0cfe9aedb118882727004feaa0bb58eec2cc21520f/fitness.apk",
+  "apkSourceSha256": "e43f16a8f6d7bb80fb7c9b0cfe9aedb118882727004feaa0bb58eec2cc21520f",
+  "coverage100Verified": true,
+  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

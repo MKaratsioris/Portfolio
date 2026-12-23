@@ -2,9 +2,9 @@
   "title": "Notepad",
   "category": "Tools",
   "module": "notemate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "downloads": null,
-  "updated": "December 17, 2026",
+  "updated": "December 23, 2026",
   "screenshots": [
     "/mobile-apps/notepad/screenshots/01.png",
     "/mobile-apps/notepad/screenshots/02.png",
@@ -13,13 +13,15 @@
   "logo": "/mobile-apps/notepad/logo.png",
   "apk": "/mobile-apps/notepad/notepad.apk",
   "apkBuild": "debug",
-  "apkSha256": "d71974ffbc95241d29e3543e6b3ed331dcf9c383e67ed97839d9316cc858aa5f",
+  "apkSha256": "f1ba0b9a52cee4be24da6956c86ce27f4436e08ab4a89e3e5f8c534a682a5896",
   "applicationId": "com.carpeincedo.mobile.notemate",
   "apkSignatureVerified": true,
-  "apkSource": "releases/notemate/installed-xiaomi-20261217/notepad.apk",
-  "apkSourceSha256": "d71974ffbc95241d29e3543e6b3ed331dcf9c383e67ed97839d9316cc858aa5f",
-  "apkProvenance": "Exact signed APK recovered from the installed Xiaomi build; 2026-12-17.",
-  "versionCode": "1",
+  "apkSource": "releases/notemate/20261223-app-fixes/f1ba0b9a52cee4be24da6956c86ce27f4436e08ab4a89e3e5f8c534a682a5896/notepad.apk",
+  "apkSourceSha256": "f1ba0b9a52cee4be24da6956c86ce27f4436e08ab4a89e3e5f8c534a682a5896",
+  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified.",
+  "versionCode": "2",
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSourceBuild": "debug"
+  "apkSourceBuild": "debug",
+  "apkSizeBytes": 444594,
+  "coverage100Verified": true
 }

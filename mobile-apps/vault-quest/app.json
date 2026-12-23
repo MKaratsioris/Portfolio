@@ -2,9 +2,9 @@
   "title": "Vault Quest",
   "category": "Games",
   "module": "vaultquestmate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "downloads": null,
-  "updated": null,
+  "updated": "December 23, 2026",
   "screenshots": [
     "/mobile-apps/vault-quest/screenshots/01.png",
     "/mobile-apps/vault-quest/screenshots/02.png",
@@ -13,7 +13,15 @@
   "logo": "/mobile-apps/vault-quest/logo.png",
   "apk": "/mobile-apps/vault-quest/vault-quest.apk",
   "apkBuild": "debug",
-  "apkSha256": "01f8a997f24aebe0e82f7d6c53c736ebbf9db6dfd4bc35ba68b6b5a44589f309",
+  "apkSha256": "5abe641396eebedd43cc83551f2ebec7260ec18a43efa68ade8ed30e755d73dd",
   "applicationId": "com.carpeincedo.mobile.vaultquestmate",
-  "apkSignatureVerified": true
+  "apkSignatureVerified": true,
+  "versionCode": "2",
+  "apkSourceBuild": "debug",
+  "apkSizeBytes": 662970,
+  "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
+  "apkSource": "releases/vaultquestmate/20261223-app-fixes/5abe641396eebedd43cc83551f2ebec7260ec18a43efa68ade8ed30e755d73dd/vault-quest.apk",
+  "apkSourceSha256": "5abe641396eebedd43cc83551f2ebec7260ec18a43efa68ade8ed30e755d73dd",
+  "coverage100Verified": true,
+  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

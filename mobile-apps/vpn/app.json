@@ -2,7 +2,7 @@
   "title": "VPN",
   "category": "Travel",
   "module": "vpnmate",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "downloads": null,
   "updated": "December 23, 2026",
   "screenshots": [
@@ -13,15 +13,15 @@
   "logo": "/mobile-apps/vpn/logo.svg",
   "apk": "/mobile-apps/vpn/vpn.apk",
   "apkBuild": "debug",
-  "apkSha256": "293a31582f1b3c4f47d4b629085d069f9e28425538fbe31fdfaeea77b0bb6d16",
+  "apkSha256": "85e778afadc19128731593ea40230d8cc4126247a395248c37f9f2f7afbfd26c",
   "applicationId": "com.carpeincedo.mobile.vpnmate",
   "apkSignatureVerified": true,
-  "versionCode": "2",
+  "versionCode": "3",
   "apkSourceBuild": "debug",
-  "apkSizeBytes": 15678892,
+  "apkSizeBytes": 15682624,
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSource": "releases/vpnmate/20261223-app-fixes/293a31582f1b3c4f47d4b629085d069f9e28425538fbe31fdfaeea77b0bb6d16/vpn.apk",
-  "apkSourceSha256": "293a31582f1b3c4f47d4b629085d069f9e28425538fbe31fdfaeea77b0bb6d16",
+  "apkSource": "releases/vpnmate/20261223-input-controls/85e778afadc19128731593ea40230d8cc4126247a395248c37f9f2f7afbfd26c/vpn.apk",
+  "apkSourceSha256": "85e778afadc19128731593ea40230d8cc4126247a395248c37f9f2f7afbfd26c",
   "coverage100Verified": true,
-  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
+  "apkProvenance": "Built from current source for shared editing controls, Notepad folders, Tasks drag handles and Music discovery/DJ updates; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

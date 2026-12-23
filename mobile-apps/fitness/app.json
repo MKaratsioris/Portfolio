@@ -2,7 +2,7 @@
   "title": "Fitness",
   "category": "Hobbies",
   "module": "fitnessmate",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "downloads": null,
   "updated": "December 23, 2026",
   "screenshots": [
@@ -13,15 +13,15 @@
   "logo": "/mobile-apps/fitness/logo.png",
   "apk": "/mobile-apps/fitness/fitness.apk",
   "apkBuild": "debug",
-  "apkSha256": "e43f16a8f6d7bb80fb7c9b0cfe9aedb118882727004feaa0bb58eec2cc21520f",
+  "apkSha256": "f60a6fd8dde36226978492b3beb7014e3b19936a76192a616cafb0b46528834a",
   "applicationId": "com.carpeincedo.mobile.fitnessmate",
   "apkSignatureVerified": true,
-  "versionCode": "2",
+  "versionCode": "3",
   "apkSourceBuild": "debug",
-  "apkSizeBytes": 369110,
+  "apkSizeBytes": 377122,
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSource": "releases/fitnessmate/20261223-app-fixes/e43f16a8f6d7bb80fb7c9b0cfe9aedb118882727004feaa0bb58eec2cc21520f/fitness.apk",
-  "apkSourceSha256": "e43f16a8f6d7bb80fb7c9b0cfe9aedb118882727004feaa0bb58eec2cc21520f",
+  "apkSource": "releases/fitnessmate/20261223-input-controls/f60a6fd8dde36226978492b3beb7014e3b19936a76192a616cafb0b46528834a/fitness.apk",
+  "apkSourceSha256": "f60a6fd8dde36226978492b3beb7014e3b19936a76192a616cafb0b46528834a",
   "coverage100Verified": true,
-  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
+  "apkProvenance": "Built from current source for shared editing controls, Notepad folders, Tasks drag handles and Music discovery/DJ updates; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

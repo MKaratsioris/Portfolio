@@ -2,7 +2,7 @@
   "title": "Vault Quest",
   "category": "Games",
   "module": "vaultquestmate",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "downloads": null,
   "updated": "December 23, 2026",
   "screenshots": [
@@ -13,15 +13,15 @@
   "logo": "/mobile-apps/vault-quest/logo.png",
   "apk": "/mobile-apps/vault-quest/vault-quest.apk",
   "apkBuild": "debug",
-  "apkSha256": "5abe641396eebedd43cc83551f2ebec7260ec18a43efa68ade8ed30e755d73dd",
+  "apkSha256": "5800a72c35c9c64d5415b785e9f5e29d5ec53fea3d1855e393efaa5b9b80c900",
   "applicationId": "com.carpeincedo.mobile.vaultquestmate",
   "apkSignatureVerified": true,
-  "versionCode": "2",
+  "versionCode": "3",
   "apkSourceBuild": "debug",
-  "apkSizeBytes": 662970,
+  "apkSizeBytes": 671010,
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSource": "releases/vaultquestmate/20261223-app-fixes/5abe641396eebedd43cc83551f2ebec7260ec18a43efa68ade8ed30e755d73dd/vault-quest.apk",
-  "apkSourceSha256": "5abe641396eebedd43cc83551f2ebec7260ec18a43efa68ade8ed30e755d73dd",
+  "apkSource": "releases/vaultquestmate/20261223-input-controls/5800a72c35c9c64d5415b785e9f5e29d5ec53fea3d1855e393efaa5b9b80c900/vault-quest.apk",
+  "apkSourceSha256": "5800a72c35c9c64d5415b785e9f5e29d5ec53fea3d1855e393efaa5b9b80c900",
   "coverage100Verified": true,
-  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
+  "apkProvenance": "Built from current source for shared editing controls, Notepad folders, Tasks drag handles and Music discovery/DJ updates; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

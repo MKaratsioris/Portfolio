@@ -2,7 +2,7 @@
   "title": "Secretary",
   "category": "Tools",
   "module": "secretary",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "downloads": null,
   "updated": "December 23, 2026",
   "screenshots": [
@@ -13,15 +13,15 @@
   "logo": "/mobile-apps/secretary/logo.png",
   "apk": "/mobile-apps/secretary/secretary.apk",
   "apkBuild": "debug",
-  "apkSha256": "802ef825390d3344aae9759a93412567d552e1939f727e754d837411628dd348",
+  "apkSha256": "f3094ebb240e1f146997dcc7b731c84ac074989d65b0e7e808dc8a63c2d6a492",
   "applicationId": "com.carpeincedo.mobile.secretary",
   "apkSignatureVerified": true,
-  "versionCode": "3",
+  "versionCode": "4",
   "apkSourceBuild": "debug",
-  "apkSizeBytes": 518406,
+  "apkSizeBytes": 526454,
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSource": "releases/secretary/20261223-app-fixes/802ef825390d3344aae9759a93412567d552e1939f727e754d837411628dd348/secretary.apk",
-  "apkSourceSha256": "802ef825390d3344aae9759a93412567d552e1939f727e754d837411628dd348",
+  "apkSource": "releases/secretary/20261223-input-controls/f3094ebb240e1f146997dcc7b731c84ac074989d65b0e7e808dc8a63c2d6a492/secretary.apk",
+  "apkSourceSha256": "f3094ebb240e1f146997dcc7b731c84ac074989d65b0e7e808dc8a63c2d6a492",
   "coverage100Verified": true,
-  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
+  "apkProvenance": "Built from current source for shared editing controls, Notepad folders, Tasks drag handles and Music discovery/DJ updates; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

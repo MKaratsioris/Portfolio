@@ -2,7 +2,7 @@
   "title": "Chef Coach",
   "category": "Hobbies",
   "module": "chefcoach",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "downloads": null,
   "updated": "December 23, 2026",
   "screenshots": [
@@ -13,15 +13,15 @@
   "logo": "/mobile-apps/chef-coach/logo.png",
   "apk": "/mobile-apps/chef-coach/chef-coach.apk",
   "apkBuild": "debug",
-  "apkSha256": "f9b99028cbc74a06a38746251036e5d8b0fc8b797661c58ff1efec0005510123",
+  "apkSha256": "31b58bc41ed09f39886cf0a11176983579259831ff5165d933c2a940954c261b",
   "applicationId": "com.carpeincedo.mobile.chefcoach",
   "apkSignatureVerified": true,
-  "versionCode": "4",
+  "versionCode": "5",
   "apkSourceBuild": "debug",
-  "apkSizeBytes": 532265,
+  "apkSizeBytes": 540305,
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSource": "releases/chefcoach/20261223-app-fixes/f9b99028cbc74a06a38746251036e5d8b0fc8b797661c58ff1efec0005510123/chef-coach.apk",
-  "apkSourceSha256": "f9b99028cbc74a06a38746251036e5d8b0fc8b797661c58ff1efec0005510123",
+  "apkSource": "releases/chefcoach/20261223-input-controls/31b58bc41ed09f39886cf0a11176983579259831ff5165d933c2a940954c261b/chef-coach.apk",
+  "apkSourceSha256": "31b58bc41ed09f39886cf0a11176983579259831ff5165d933c2a940954c261b",
   "coverage100Verified": true,
-  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
+  "apkProvenance": "Built from current source for shared editing controls, Notepad folders, Tasks drag handles and Music discovery/DJ updates; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

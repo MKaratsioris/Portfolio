@@ -99,9 +99,9 @@ page = f'''<!DOCTYPE html>
 metadata = json.loads((ROOT / 'scripts/mobile_app_metadata.json').read_text(encoding='utf-8'))
 descriptions = {
     'La Degu': 'A minimal workspace for restaurant routines: view personal schedules, access kitchen station checklists, and create and browse personal recipes. Use Settings for Zooming, Downloading offline translation, and Google Calendar syncing.',
-    'Tasks': 'Organize your day with named task lists, notes and priorities. Search, filter and reorder tasks, mark them complete, and keep a local backup of your lists.',
+    'Tasks': 'Organize your day with named task lists, notes and priorities. Swipe task rows to scroll and use the grip on the left to drag tasks into order. Search, filter, mark tasks complete, and keep a local backup.',
     'Calendar': 'Keep track of events and appointments in a calendar on your phone.',
-    'Notepad': 'Capture ideas in a full-screen note editor, with a large writing area and Save and Cancel icons beside the title. Keep notes organized in folders.',
+    'Notepad': 'Capture ideas in a full-screen note editor, with a large writing area and Save and Cancel icons beside the title. Organize notes in folders with clearly separated names and rename/delete controls. Tap a text field to type or use its circle-X button to clear it.',
     'Calculator': 'Work through everyday calculations with a dedicated calculator.',
     'Clock': 'Keep time with a clock, alarms, timers and a stopwatch.',
     'Finance': 'Organize your personal finances and keep track of income and expenses.',
@@ -111,7 +111,7 @@ descriptions = {
     'Secretary': 'Turn spoken notes into editable drafts, saved transcripts and summaries.',
     'Chat': 'Exchange messages with paired devices over Bluetooth, or open your phone’s messaging app.',
     'Cinema': 'Discover films with movie information and artwork from TMDB.',
-    'Music': 'Keep a personal music library and mix with two or five decks. In five-deck mode, A–D form a 2×2 grid on the left and deck E fills the right third. Open the full mixer from the top-center button without interrupting playback.',
+    'Music': 'Discover shared audio automatically after granting audio access. Add every song in a folder and its subfolders with the plus button beside the folder. Mix supported audio formats in two or five decks, with landscape DJ screens, individual deck stops and Stop all. In five-deck mode, A–D form a 2×2 grid and E fills the right third.',
     'Videos': 'Organize and watch videos selected from your device in a personal library.',
     'Photos': 'Browse and organize photos selected from your device in a personal library.',
     'Library': 'Keep books and document links together in your personal library.',

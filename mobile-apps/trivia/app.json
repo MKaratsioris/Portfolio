@@ -2,7 +2,7 @@
   "title": "Trivia",
   "category": "Games",
   "module": "triviamate",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "downloads": null,
   "updated": "December 23, 2026",
   "screenshots": [
@@ -13,15 +13,15 @@
   "logo": "/mobile-apps/trivia/logo.png",
   "apk": "/mobile-apps/trivia/trivia.apk",
   "apkBuild": "debug",
-  "apkSha256": "44fc881bbf7d863ceba395c79faea1da4fe672450483e053a8c005df59b25da8",
+  "apkSha256": "b49523b136956d067d27c75fc4b16a94c36e2ec4366eabb19799526dc42ac0f9",
   "applicationId": "com.carpeincedo.mobile.triviamate",
   "apkSignatureVerified": true,
-  "versionCode": "2",
+  "versionCode": "3",
   "apkSourceBuild": "debug",
-  "apkSizeBytes": 581978,
+  "apkSizeBytes": 590010,
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSource": "releases/triviamate/20261223-app-fixes/44fc881bbf7d863ceba395c79faea1da4fe672450483e053a8c005df59b25da8/trivia.apk",
-  "apkSourceSha256": "44fc881bbf7d863ceba395c79faea1da4fe672450483e053a8c005df59b25da8",
+  "apkSource": "releases/triviamate/20261223-input-controls/b49523b136956d067d27c75fc4b16a94c36e2ec4366eabb19799526dc42ac0f9/trivia.apk",
+  "apkSourceSha256": "b49523b136956d067d27c75fc4b16a94c36e2ec4366eabb19799526dc42ac0f9",
   "coverage100Verified": true,
-  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
+  "apkProvenance": "Built from current source for shared editing controls, Notepad folders, Tasks drag handles and Music discovery/DJ updates; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

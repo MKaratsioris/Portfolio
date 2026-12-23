@@ -2,7 +2,7 @@
   "title": "Music Composition",
   "category": "Hobbies",
   "module": "scoremate",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "downloads": null,
   "updated": "December 23, 2026",
   "screenshots": [
@@ -13,15 +13,15 @@
   "logo": "/mobile-apps/music-composition/logo.png",
   "apk": "/mobile-apps/music-composition/music-composition.apk",
   "apkBuild": "debug",
-  "apkSha256": "b7a9079ac5e1a3eba61992b4819c762d5336c5a684584f727dc1b1b88eb11b46",
+  "apkSha256": "90b9f3fedfdfa9448d5eeb667a6d272488162ae34cf1da53d0ff09a0c86af85e",
   "applicationId": "com.carpeincedo.mobile.scoremate",
   "apkSignatureVerified": true,
-  "versionCode": "2",
+  "versionCode": "3",
   "apkSourceBuild": "debug",
-  "apkSizeBytes": 307088,
+  "apkSizeBytes": 315172,
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSource": "releases/scoremate/20261223-app-fixes/b7a9079ac5e1a3eba61992b4819c762d5336c5a684584f727dc1b1b88eb11b46/music-composition.apk",
-  "apkSourceSha256": "b7a9079ac5e1a3eba61992b4819c762d5336c5a684584f727dc1b1b88eb11b46",
+  "apkSource": "releases/scoremate/20261223-input-controls/90b9f3fedfdfa9448d5eeb667a6d272488162ae34cf1da53d0ff09a0c86af85e/music-composition.apk",
+  "apkSourceSha256": "90b9f3fedfdfa9448d5eeb667a6d272488162ae34cf1da53d0ff09a0c86af85e",
   "coverage100Verified": true,
-  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
+  "apkProvenance": "Built from current source for shared editing controls, Notepad folders, Tasks drag handles and Music discovery/DJ updates; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

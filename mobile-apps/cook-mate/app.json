@@ -2,7 +2,7 @@
   "title": "Cook Mate",
   "category": "Hobbies",
   "module": "cookandgather",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "downloads": null,
   "updated": "December 23, 2026",
   "screenshots": [
@@ -13,15 +13,15 @@
   "logo": "/mobile-apps/cook-mate/logo.png",
   "apk": "/mobile-apps/cook-mate/cook-mate.apk",
   "apkBuild": "debug",
-  "apkSha256": "afddc92df582c5bc527f4f6d91031e8d7b88820030dd6ed5e967ddc2063df8f7",
+  "apkSha256": "2fad861b58cf5e57e6e636da749a6c76262c37360054221d1148303be712ad07",
   "applicationId": "com.carpeincedo.mobile.cookandgather",
   "apkSignatureVerified": true,
-  "versionCode": "4",
+  "versionCode": "5",
   "apkSourceBuild": "debug",
-  "apkSizeBytes": 736710,
+  "apkSizeBytes": 744750,
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSource": "releases/cookandgather/20261223-app-fixes/afddc92df582c5bc527f4f6d91031e8d7b88820030dd6ed5e967ddc2063df8f7/cook-mate.apk",
-  "apkSourceSha256": "afddc92df582c5bc527f4f6d91031e8d7b88820030dd6ed5e967ddc2063df8f7",
+  "apkSource": "releases/cookandgather/20261223-input-controls/2fad861b58cf5e57e6e636da749a6c76262c37360054221d1148303be712ad07/cook-mate.apk",
+  "apkSourceSha256": "2fad861b58cf5e57e6e636da749a6c76262c37360054221d1148303be712ad07",
   "coverage100Verified": true,
-  "apkProvenance": "Built from current source for app fixes and removal of collection branding from About; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
+  "apkProvenance": "Built from current source for shared editing controls, Notepad folders, Tasks drag handles and Music discovery/DJ updates; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

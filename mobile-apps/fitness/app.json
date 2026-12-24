@@ -2,9 +2,9 @@
   "title": "Fitness",
   "category": "Hobbies",
   "module": "fitnessmate",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "downloads": null,
-  "updated": "December 23, 2026",
+  "updated": "December 24, 2026",
   "screenshots": [
     "/mobile-apps/fitness/screenshots/01.png",
     "/mobile-apps/fitness/screenshots/02.png",
@@ -13,15 +13,15 @@
   "logo": "/mobile-apps/fitness/logo.png",
   "apk": "/mobile-apps/fitness/fitness.apk",
   "apkBuild": "debug",
-  "apkSha256": "f60a6fd8dde36226978492b3beb7014e3b19936a76192a616cafb0b46528834a",
+  "apkSha256": "093c53843823535adc6fd70e0b83006a054a6bd9d3b6cf5523707eef041b3c02",
   "applicationId": "com.carpeincedo.mobile.fitnessmate",
   "apkSignatureVerified": true,
-  "versionCode": "3",
+  "versionCode": "4",
   "apkSourceBuild": "debug",
-  "apkSizeBytes": 377122,
+  "apkSizeBytes": 375747,
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSource": "releases/fitnessmate/20261223-input-controls/f60a6fd8dde36226978492b3beb7014e3b19936a76192a616cafb0b46528834a/fitness.apk",
-  "apkSourceSha256": "f60a6fd8dde36226978492b3beb7014e3b19936a76192a616cafb0b46528834a",
+  "apkSource": "releases/fitnessmate/20261224-clock-contrast/093c53843823535adc6fd70e0b83006a054a6bd9d3b6cf5523707eef041b3c02/fitness.apk",
+  "apkSourceSha256": "093c53843823535adc6fd70e0b83006a054a6bd9d3b6cf5523707eef041b3c02",
   "coverage100Verified": true,
-  "apkProvenance": "Built from current source for shared editing controls, Notepad folders, Tasks drag handles and Music discovery/DJ updates; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
+  "apkProvenance": "Built from current source for high-contrast input clear controls and Clock navigation, multi-time alarms, ringtones and city offsets; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

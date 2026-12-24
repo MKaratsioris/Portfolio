@@ -2,9 +2,9 @@
   "title": "Flights",
   "category": "Travel",
   "module": "flightsearch",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "downloads": null,
-  "updated": "December 23, 2026",
+  "updated": "December 24, 2026",
   "screenshots": [
     "/mobile-apps/flights/screenshots/01.png",
     "/mobile-apps/flights/screenshots/02.png",
@@ -13,15 +13,15 @@
   "logo": "/mobile-apps/flights/logo.svg",
   "apk": "/mobile-apps/flights/flights.apk",
   "apkBuild": "debug",
-  "apkSha256": "0ccd4f76d5a584951d4939343ff8b36dd4fc68a1e78059c6e5a16d6f0b4f0723",
+  "apkSha256": "636ad4d5d8f8b3557600b537a9609d4917d11a0ad4936182c684665e7843a8f0",
   "applicationId": "com.carpeincedo.mobile.flightsearch",
   "apkSignatureVerified": true,
-  "versionCode": "3",
+  "versionCode": "4",
   "apkSourceBuild": "debug",
-  "apkSizeBytes": 260812,
+  "apkSizeBytes": 259433,
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSource": "releases/flightsearch/20261223-input-controls/0ccd4f76d5a584951d4939343ff8b36dd4fc68a1e78059c6e5a16d6f0b4f0723/flights.apk",
-  "apkSourceSha256": "0ccd4f76d5a584951d4939343ff8b36dd4fc68a1e78059c6e5a16d6f0b4f0723",
+  "apkSource": "releases/flightsearch/20261224-clock-contrast/636ad4d5d8f8b3557600b537a9609d4917d11a0ad4936182c684665e7843a8f0/flights.apk",
+  "apkSourceSha256": "636ad4d5d8f8b3557600b537a9609d4917d11a0ad4936182c684665e7843a8f0",
   "coverage100Verified": true,
-  "apkProvenance": "Built from current source for shared editing controls, Notepad folders, Tasks drag handles and Music discovery/DJ updates; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
+  "apkProvenance": "Built from current source for high-contrast input clear controls and Clock navigation, multi-time alarms, ringtones and city offsets; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

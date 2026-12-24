@@ -2,9 +2,9 @@
   "title": "Choreography",
   "category": "Hobbies",
   "module": "choreo",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "downloads": null,
-  "updated": "December 23, 2026",
+  "updated": "December 24, 2026",
   "screenshots": [
     "/mobile-apps/choreography/screenshots/01.png",
     "/mobile-apps/choreography/screenshots/02.png",
@@ -13,15 +13,15 @@
   "logo": "/mobile-apps/choreography/logo.png",
   "apk": "/mobile-apps/choreography/choreography.apk",
   "apkBuild": "debug",
-  "apkSha256": "df43542ae959574f0a52d0895361ea03a460636393f9c70e302cac32c207d8ac",
+  "apkSha256": "ac12910eeee11526cbc35fbf734a0661a4e6cda473280de5069047373b5ec949",
   "applicationId": "com.carpeincedo.mobile.choreo",
   "apkSignatureVerified": true,
-  "versionCode": "5",
+  "versionCode": "6",
   "apkSourceBuild": "debug",
-  "apkSizeBytes": 1488439,
+  "apkSizeBytes": 1487060,
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSource": "releases/choreo/20261223-input-controls/df43542ae959574f0a52d0895361ea03a460636393f9c70e302cac32c207d8ac/choreography.apk",
-  "apkSourceSha256": "df43542ae959574f0a52d0895361ea03a460636393f9c70e302cac32c207d8ac",
+  "apkSource": "releases/choreo/20261224-clock-contrast/ac12910eeee11526cbc35fbf734a0661a4e6cda473280de5069047373b5ec949/choreography.apk",
+  "apkSourceSha256": "ac12910eeee11526cbc35fbf734a0661a4e6cda473280de5069047373b5ec949",
   "coverage100Verified": true,
-  "apkProvenance": "Built from current source for shared editing controls, Notepad folders, Tasks drag handles and Music discovery/DJ updates; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
+  "apkProvenance": "Built from current source for high-contrast input clear controls and Clock navigation, multi-time alarms, ringtones and city offsets; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

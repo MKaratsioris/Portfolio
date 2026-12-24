@@ -103,7 +103,7 @@ descriptions = {
     'Calendar': 'Keep track of events and appointments in a calendar on your phone.',
     'Notepad': 'Capture ideas in a full-screen note editor, with a large writing area and Save and Cancel icons beside the title. Organize notes in folders with clearly separated names and rename/delete controls. Tap a text field to type or use its circle-X button to clear it.',
     'Calculator': 'Work through everyday calculations with a dedicated calculator.',
-    'Clock': 'Keep time with a clock, alarms, timers and a stopwatch.',
+    'Clock': 'Use Alarms, Stopwatch, Timer, Pomodoro and World Clock in order. Group alarm times in a swipeable row, choose a ringtone, and compare city time differences. Clear inputs with a visible circle-X control.',
     'Finance': 'Organize your personal finances and keep track of income and expenses.',
     'Steganography': 'Explore hiding and retrieving messages within images.',
     'Passwords': 'Keep your passwords together in a local encrypted vault.',

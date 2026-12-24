@@ -2,9 +2,9 @@
   "title": "Trivia",
   "category": "Games",
   "module": "triviamate",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "downloads": null,
-  "updated": "December 23, 2026",
+  "updated": "December 24, 2026",
   "screenshots": [
     "/mobile-apps/trivia/screenshots/01.png",
     "/mobile-apps/trivia/screenshots/02.png",
@@ -13,15 +13,15 @@
   "logo": "/mobile-apps/trivia/logo.png",
   "apk": "/mobile-apps/trivia/trivia.apk",
   "apkBuild": "debug",
-  "apkSha256": "b49523b136956d067d27c75fc4b16a94c36e2ec4366eabb19799526dc42ac0f9",
+  "apkSha256": "bc58d5f75d8fa815c995c0813d367dc0a2c395d985310e51c7b127b8fff09385",
   "applicationId": "com.carpeincedo.mobile.triviamate",
   "apkSignatureVerified": true,
-  "versionCode": "3",
+  "versionCode": "4",
   "apkSourceBuild": "debug",
-  "apkSizeBytes": 590010,
+  "apkSizeBytes": 588631,
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSource": "releases/triviamate/20261223-input-controls/b49523b136956d067d27c75fc4b16a94c36e2ec4366eabb19799526dc42ac0f9/trivia.apk",
-  "apkSourceSha256": "b49523b136956d067d27c75fc4b16a94c36e2ec4366eabb19799526dc42ac0f9",
+  "apkSource": "releases/triviamate/20261224-clock-contrast/bc58d5f75d8fa815c995c0813d367dc0a2c395d985310e51c7b127b8fff09385/trivia.apk",
+  "apkSourceSha256": "bc58d5f75d8fa815c995c0813d367dc0a2c395d985310e51c7b127b8fff09385",
   "coverage100Verified": true,
-  "apkProvenance": "Built from current source for shared editing controls, Notepad folders, Tasks drag handles and Music discovery/DJ updates; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
+  "apkProvenance": "Built from current source for high-contrast input clear controls and Clock navigation, multi-time alarms, ringtones and city offsets; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

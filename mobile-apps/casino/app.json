@@ -2,9 +2,9 @@
   "title": "Casino",
   "category": "Games",
   "module": "casino",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "downloads": null,
-  "updated": "December 23, 2026",
+  "updated": "December 24, 2026",
   "screenshots": [
     "/mobile-apps/casino/screenshots/01.png",
     "/mobile-apps/casino/screenshots/02.png",
@@ -13,15 +13,15 @@
   "logo": "/mobile-apps/casino/logo.svg",
   "apk": "/mobile-apps/casino/casino.apk",
   "apkBuild": "debug",
-  "apkSha256": "6a46cc2176d29ec114f3b7cf418ab25ac394326b57c187282520081c8663c3bc",
+  "apkSha256": "55849d6a19fd3ee50a29b02687acb9665ce5e8ea82d71b368d4c88fd65c1cf8a",
   "applicationId": "com.carpeincedo.mobile.casino",
   "apkSignatureVerified": true,
-  "versionCode": "7",
+  "versionCode": "8",
   "apkSourceBuild": "debug",
-  "apkSizeBytes": 2579833,
+  "apkSizeBytes": 2578458,
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSource": "releases/casino/20261223-input-controls/6a46cc2176d29ec114f3b7cf418ab25ac394326b57c187282520081c8663c3bc/casino.apk",
-  "apkSourceSha256": "6a46cc2176d29ec114f3b7cf418ab25ac394326b57c187282520081c8663c3bc",
+  "apkSource": "releases/casino/20261224-clock-contrast/55849d6a19fd3ee50a29b02687acb9665ce5e8ea82d71b368d4c88fd65c1cf8a/casino.apk",
+  "apkSourceSha256": "55849d6a19fd3ee50a29b02687acb9665ce5e8ea82d71b368d4c88fd65c1cf8a",
   "coverage100Verified": true,
-  "apkProvenance": "Built from current source for shared editing controls, Notepad folders, Tasks drag handles and Music discovery/DJ updates; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
+  "apkProvenance": "Built from current source for high-contrast input clear controls and Clock navigation, multi-time alarms, ringtones and city offsets; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

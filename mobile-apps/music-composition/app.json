@@ -2,9 +2,9 @@
   "title": "Music Composition",
   "category": "Hobbies",
   "module": "scoremate",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "downloads": null,
-  "updated": "December 23, 2026",
+  "updated": "December 24, 2026",
   "screenshots": [
     "/mobile-apps/music-composition/screenshots/01.png",
     "/mobile-apps/music-composition/screenshots/02.png",
@@ -13,15 +13,15 @@
   "logo": "/mobile-apps/music-composition/logo.png",
   "apk": "/mobile-apps/music-composition/music-composition.apk",
   "apkBuild": "debug",
-  "apkSha256": "90b9f3fedfdfa9448d5eeb667a6d272488162ae34cf1da53d0ff09a0c86af85e",
+  "apkSha256": "89bfb6ff1301641f33043f5ce9390ea457f731c248be3bda5e378b3c86d0afc6",
   "applicationId": "com.carpeincedo.mobile.scoremate",
   "apkSignatureVerified": true,
-  "versionCode": "3",
+  "versionCode": "4",
   "apkSourceBuild": "debug",
-  "apkSizeBytes": 315172,
+  "apkSizeBytes": 313793,
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSource": "releases/scoremate/20261223-input-controls/90b9f3fedfdfa9448d5eeb667a6d272488162ae34cf1da53d0ff09a0c86af85e/music-composition.apk",
-  "apkSourceSha256": "90b9f3fedfdfa9448d5eeb667a6d272488162ae34cf1da53d0ff09a0c86af85e",
+  "apkSource": "releases/scoremate/20261224-clock-contrast/89bfb6ff1301641f33043f5ce9390ea457f731c248be3bda5e378b3c86d0afc6/music-composition.apk",
+  "apkSourceSha256": "89bfb6ff1301641f33043f5ce9390ea457f731c248be3bda5e378b3c86d0afc6",
   "coverage100Verified": true,
-  "apkProvenance": "Built from current source for shared editing controls, Notepad folders, Tasks drag handles and Music discovery/DJ updates; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
+  "apkProvenance": "Built from current source for high-contrast input clear controls and Clock navigation, multi-time alarms, ringtones and city offsets; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

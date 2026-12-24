@@ -2,9 +2,9 @@
   "title": "Chat",
   "category": "Tools",
   "module": "chatmate",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "downloads": null,
-  "updated": "December 23, 2026",
+  "updated": "December 24, 2026",
   "screenshots": [
     "/mobile-apps/chat/screenshots/01.png",
     "/mobile-apps/chat/screenshots/02.png",
@@ -13,15 +13,15 @@
   "logo": "/mobile-apps/chat/logo.svg",
   "apk": "/mobile-apps/chat/chat.apk",
   "apkBuild": "debug",
-  "apkSha256": "100f6941a81891a97e0364ceea0fec21c5465399742d21c3abfda4cc99cf17c7",
+  "apkSha256": "b436fa5e3f580d486ba300c15c376728f7e34be25df50da20b7ad9266dfb5f45",
   "applicationId": "com.carpeincedo.mobile.chatmate",
   "apkSignatureVerified": true,
-  "versionCode": "3",
+  "versionCode": "4",
   "apkSourceBuild": "debug",
-  "apkSizeBytes": 271508,
+  "apkSizeBytes": 270129,
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSource": "releases/chatmate/20261223-input-controls/100f6941a81891a97e0364ceea0fec21c5465399742d21c3abfda4cc99cf17c7/chat.apk",
-  "apkSourceSha256": "100f6941a81891a97e0364ceea0fec21c5465399742d21c3abfda4cc99cf17c7",
+  "apkSource": "releases/chatmate/20261224-clock-contrast/b436fa5e3f580d486ba300c15c376728f7e34be25df50da20b7ad9266dfb5f45/chat.apk",
+  "apkSourceSha256": "b436fa5e3f580d486ba300c15c376728f7e34be25df50da20b7ad9266dfb5f45",
   "coverage100Verified": true,
-  "apkProvenance": "Built from current source for shared editing controls, Notepad folders, Tasks drag handles and Music discovery/DJ updates; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
+  "apkProvenance": "Built from current source for high-contrast input clear controls and Clock navigation, multi-time alarms, ringtones and city offsets; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

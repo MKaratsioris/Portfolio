@@ -2,9 +2,9 @@
   "title": "Cook Mate",
   "category": "Hobbies",
   "module": "cookandgather",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "downloads": null,
-  "updated": "December 23, 2026",
+  "updated": "December 24, 2026",
   "screenshots": [
     "/mobile-apps/cook-mate/screenshots/01.png",
     "/mobile-apps/cook-mate/screenshots/02.png",
@@ -13,15 +13,15 @@
   "logo": "/mobile-apps/cook-mate/logo.png",
   "apk": "/mobile-apps/cook-mate/cook-mate.apk",
   "apkBuild": "debug",
-  "apkSha256": "2fad861b58cf5e57e6e636da749a6c76262c37360054221d1148303be712ad07",
+  "apkSha256": "c25af4ebdc37f7de71b7cd2e2b6fe55bc63b81f8bc16d408bd7076f49907561e",
   "applicationId": "com.carpeincedo.mobile.cookandgather",
   "apkSignatureVerified": true,
-  "versionCode": "5",
+  "versionCode": "6",
   "apkSourceBuild": "debug",
-  "apkSizeBytes": 744750,
+  "apkSizeBytes": 743375,
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSource": "releases/cookandgather/20261223-input-controls/2fad861b58cf5e57e6e636da749a6c76262c37360054221d1148303be712ad07/cook-mate.apk",
-  "apkSourceSha256": "2fad861b58cf5e57e6e636da749a6c76262c37360054221d1148303be712ad07",
+  "apkSource": "releases/cookandgather/20261224-clock-contrast/c25af4ebdc37f7de71b7cd2e2b6fe55bc63b81f8bc16d408bd7076f49907561e/cook-mate.apk",
+  "apkSourceSha256": "c25af4ebdc37f7de71b7cd2e2b6fe55bc63b81f8bc16d408bd7076f49907561e",
   "coverage100Verified": true,
-  "apkProvenance": "Built from current source for shared editing controls, Notepad folders, Tasks drag handles and Music discovery/DJ updates; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
+  "apkProvenance": "Built from current source for high-contrast input clear controls and Clock navigation, multi-time alarms, ringtones and city offsets; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

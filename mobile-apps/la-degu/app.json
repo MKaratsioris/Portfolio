@@ -2,7 +2,7 @@
   "title": "La Degu",
   "category": "Tools",
   "module": "la-degu",
-  "version": "1.20.1",
+  "version": "1.20.2",
   "downloads": null,
   "updated": "December 24, 2026",
   "screenshots": [
@@ -11,16 +11,16 @@
     "/mobile-apps/la-degu/screenshots/03.png"
   ],
   "logo": "/mobile-apps/la-degu/logo.png",
-  "apkSizeBytes": 74895814,
-  "apkSha256": "4902a057d4d33d62de790e8b01ea8271534dafca82cb92ed8e47c6fb772d5df5",
+  "apkSizeBytes": 74904006,
+  "apkSha256": "33ddb0349fb88bcab967a836608bf5e7450e4502d69c39379586b1874a264792",
   "applicationId": "com.carpeincedo.mobile.chefroster",
   "apkBuild": "debug",
   "apkSignatureVerified": true,
-  "versionCode": "71",
-  "screenshotSource": "App UI: remembered Personal Schedule member, fixed-height recipe rows with category-colored tags, and month/year Google Calendar sync picker. Recipe screenshot includes development examples.",
+  "versionCode": "72",
+  "screenshotSource": "App UI: equal-height All Schedule rows with aligned icon-only deletion, fixed-height recipe rows with 15-character titles and category color circles, and latest-selection calendar replacement settings. Recipe screenshot includes development examples.",
   "apk": "/mobile-apps/la-degu/la-degu.apk",
   "firstLaunchPassword": true,
-  "updatedAt": "2026-12-24T02:42:01.466137+01:00",
+  "updatedAt": "2026-12-24T03:45:05.663715+01:00",
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
   "featuresPasswordRequired": true,
   "apkManagedBuild": "la-degu-public",
@@ -28,7 +28,7 @@
   "defaultRosterCount": 12,
   "seededRecipeCount": 0,
   "coverage100Verified": true,
-  "apkSource": "C:\\Users\\mkara\\Desktop\\La-Degustation\\releases\\1.19.4\\la-degu.apk",
-  "apkSourceSha256": "e0e239bc94e1e0a63a965372a7269fa1fcfc1bace7a79ac7637f4f7544e384a2",
-  "apkProvenance": "Independent La Degustation input-controls update; protected public build, existing login configuration and signing certificate preserved. Native DEX and input assets match the source build; 100% source-matched app/shared coverage verified."
+  "apkSource": "C:\\Users\\mkara\\Desktop\\La-Degustation\\releases\\1.20.2\\la-degu.apk",
+  "apkSourceSha256": "33ddb0349fb88bcab967a836608bf5e7450e4502d69c39379586b1874a264792",
+  "apkProvenance": "Independent La Degustation high-contrast input-controls update; protected public build, existing login configuration and signing certificate preserved. Native DEX and input assets match the source build; 100% source-matched app/shared coverage verified."
 }

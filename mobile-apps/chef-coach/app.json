@@ -2,9 +2,9 @@
   "title": "Chef Coach",
   "category": "Hobbies",
   "module": "chefcoach",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "downloads": null,
-  "updated": "December 23, 2026",
+  "updated": "December 24, 2026",
   "screenshots": [
     "/mobile-apps/chef-coach/screenshots/01.png",
     "/mobile-apps/chef-coach/screenshots/02.png",
@@ -13,15 +13,15 @@
   "logo": "/mobile-apps/chef-coach/logo.png",
   "apk": "/mobile-apps/chef-coach/chef-coach.apk",
   "apkBuild": "debug",
-  "apkSha256": "31b58bc41ed09f39886cf0a11176983579259831ff5165d933c2a940954c261b",
+  "apkSha256": "0b414bc4a8b39ad4944b5b9c2e61f5386b35da9b4e4e14dbc0e69628f7d34791",
   "applicationId": "com.carpeincedo.mobile.chefcoach",
   "apkSignatureVerified": true,
-  "versionCode": "5",
+  "versionCode": "6",
   "apkSourceBuild": "debug",
-  "apkSizeBytes": 540305,
+  "apkSizeBytes": 538926,
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSource": "releases/chefcoach/20261223-input-controls/31b58bc41ed09f39886cf0a11176983579259831ff5165d933c2a940954c261b/chef-coach.apk",
-  "apkSourceSha256": "31b58bc41ed09f39886cf0a11176983579259831ff5165d933c2a940954c261b",
+  "apkSource": "releases/chefcoach/20261224-clock-contrast/0b414bc4a8b39ad4944b5b9c2e61f5386b35da9b4e4e14dbc0e69628f7d34791/chef-coach.apk",
+  "apkSourceSha256": "0b414bc4a8b39ad4944b5b9c2e61f5386b35da9b4e4e14dbc0e69628f7d34791",
   "coverage100Verified": true,
-  "apkProvenance": "Built from current source for shared editing controls, Notepad folders, Tasks drag handles and Music discovery/DJ updates; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
+  "apkProvenance": "Built from current source for high-contrast input clear controls and Clock navigation, multi-time alarms, ringtones and city offsets; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
 }

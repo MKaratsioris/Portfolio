@@ -2,7 +2,7 @@
   "title": "Secretary",
   "category": "Tools",
   "module": "secretary",
-  "version": "1.1.3",
+  "version": "1.1.4",
   "downloads": null,
   "updated": "December 24, 2026",
   "screenshots": [
@@ -13,15 +13,15 @@
   "logo": "/mobile-apps/secretary/logo.png",
   "apk": "/mobile-apps/secretary/secretary.apk",
   "apkBuild": "debug",
-  "apkSha256": "2d3393efc11226c8ccbd83fcd3c0fc4c1c4177738aa255945f3b2c2815d99b1f",
+  "apkSha256": "de70fdd5f99c5f6212135f2b635555f937a6cb61f2f3efbbfcacc4f6d43a3fad",
   "applicationId": "com.carpeincedo.mobile.secretary",
   "apkSignatureVerified": true,
-  "versionCode": "5",
+  "versionCode": "6",
   "apkSourceBuild": "debug",
-  "apkSizeBytes": 525075,
+  "apkSizeBytes": 567090,
   "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
-  "apkSource": "releases/secretary/20261224-clock-contrast/2d3393efc11226c8ccbd83fcd3c0fc4c1c4177738aa255945f3b2c2815d99b1f/secretary.apk",
-  "apkSourceSha256": "2d3393efc11226c8ccbd83fcd3c0fc4c1c4177738aa255945f3b2c2815d99b1f",
+  "apkSource": "releases/secretary/20261224-search-share/de70fdd5f99c5f6212135f2b635555f937a6cb61f2f3efbbfcacc4f6d43a3fad/secretary.apk",
+  "apkSourceSha256": "de70fdd5f99c5f6212135f2b635555f937a6cb61f2f3efbbfcacc4f6d43a3fad",
   "coverage100Verified": true,
-  "apkProvenance": "Built from current source for high-contrast input clear controls and Clock navigation, multi-time alarms, ringtones and city offsets; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
+  "apkProvenance": "Secretary saved-speech search and Android sharing; app and shared sources verified at 100% coverage. Package, bundled assets and existing signing certificate verified. No personal-device installation."
 }

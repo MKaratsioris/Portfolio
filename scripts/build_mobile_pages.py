@@ -116,7 +116,7 @@ descriptions = {
     'Photos': 'Browse all accessible photos on your device automatically in Gallery. Organize saved photos into folders and view them in a carousel; Android controls media access and deletion consent.',
     'Library': 'Keep books and document links together in folders. Open Files between Folders and Filters to browse and open accessible files across device storage after granting Android file access.',
     'Fitness': 'Organize your fitness activities and workout routines.',
-    'Recipes': 'Browse a La Degustation-style offline cookbook with current kitchen station names and colors, photo and video cards, search, full preparation details and PDF export. Older station assignments remain readable. Create and edit recipes in one editor, with offline AI generation available separately.',
+    'Recipes': 'Browse a La Degustation-style offline cookbook with current kitchen station names and colors, photo and video cards, search, full preparation details and PDF export. Older station assignments remain readable. Create and edit recipes in one editor, with offline AI generation available separately. Private Event adds offline ingredient costing and per-person pricing for 3-, 5- and 7-course menus, with event, overhead and additional-fee cards, shared editing and saving, and complete PDF saving and sharing.',
     'Music Composition': 'Work with musical scores, imported PDF references and markup.',
     'Chef Coach': 'Explore cooking lessons and keep track of your lesson progress.',
     'Cook Mate': 'Plan cooking gatherings and manage invitations and guest responses.',

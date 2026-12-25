@@ -217,9 +217,9 @@
     "coverage100Verified": true
   },
   "recipemate": {
-    "version": "1.2.4",
+    "version": "1.3.0",
     "downloads": null,
-    "updated": "December 24, 2026",
+    "updated": "December 25, 2026",
     "screenshots": [
       "/mobile-apps/recipes/screenshots/01.png",
       "/mobile-apps/recipes/screenshots/02.png",
@@ -228,14 +228,14 @@
     "logo": "/mobile-apps/recipes/logo.png",
     "apk": "/mobile-apps/recipes/recipes.apk",
     "apkBuild": "debug",
-    "apkSha256": "bb9db1fd8efb61070742ec11efec446fd5bf6869465073d273493bfd1d797da6",
+    "apkSha256": "b3640dddce6003f9348355200d1f8b9a10e43a0519778449bc1e5e18a196ffad",
     "applicationId": "com.carpeincedo.mobile.recipesmate",
     "apkSignatureVerified": true,
-    "apkSizeBytes": 459978020,
-    "versionCode": "7",
-    "apkSourceSha256": "bb9db1fd8efb61070742ec11efec446fd5bf6869465073d273493bfd1d797da6",
-    "apkSource": "releases/recipemate/20261224-gallery-calendar-notes/bb9db1fd8efb61070742ec11efec446fd5bf6869465073d273493bfd1d797da6/recipes.apk",
-    "apkProvenance": "Requested Cinema layouts, Recipes station catalogue, automatic Galleries and device Files, Calendar views and exact duplicate cleanup, and Notepad save-to-reader updates. Current native sources, assets, package and existing signing certificate verified; 100% source-matched app/shared coverage verified.",
+    "apkSizeBytes": 461628824,
+    "versionCode": "8",
+    "apkSourceSha256": "b3640dddce6003f9348355200d1f8b9a10e43a0519778449bc1e5e18a196ffad",
+    "apkSource": "releases/recipemate/20261225-private-event/b3640dddce6003f9348355200d1f8b9a10e43a0519778449bc1e5e18a196ffad/recipes.apk",
+    "apkProvenance": "Private Event ingredient costs and 3/5/7-course pricing, shared edit/save/discard and complete PDF saving/sharing. Source-matched 100% Recipes/shared coverage; real multipage PDF rendering, local saving and share-provider access verified on a disposable emulator. No personal-device installation or queue.",
     "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
     "apkSourceBuild": "debug",
     "coverage100Verified": true

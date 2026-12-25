@@ -96,9 +96,9 @@
     "coverage100Verified": true
   },
   "bookmate": {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "downloads": null,
-    "updated": "December 24, 2026",
+    "updated": "December 25, 2026",
     "screenshots": [
       "/mobile-apps/library/screenshots/01.png",
       "/mobile-apps/library/screenshots/02.png",
@@ -107,16 +107,16 @@
     "logo": "/mobile-apps/library/logo.png",
     "apk": "/mobile-apps/library/library.apk",
     "apkBuild": "debug",
-    "apkSha256": "d7a81359fd818bcff616817ad4e87fd4d13c1bfcc263477528cc6d51889d8404",
+    "apkSha256": "1714c6b2c0102490b1698e8b31a3213c9a4a7078c80f43ffcd94e1b0da04947f",
     "applicationId": "com.carpeincedo.mobile.bookmate",
     "apkSignatureVerified": true,
-    "apkSource": "releases/bookmate/20261224-gallery-calendar-notes/d7a81359fd818bcff616817ad4e87fd4d13c1bfcc263477528cc6d51889d8404/library.apk",
-    "apkSourceSha256": "d7a81359fd818bcff616817ad4e87fd4d13c1bfcc263477528cc6d51889d8404",
-    "apkProvenance": "Requested Cinema layouts, Recipes station catalogue, automatic Galleries and device Files, Calendar views and exact duplicate cleanup, and Notepad save-to-reader updates. Current native sources, assets, package and existing signing certificate verified; 100% source-matched app/shared coverage verified.",
-    "versionCode": "5",
+    "apkSource": "releases/bookmate/20261225-flv-pdf/1714c6b2c0102490b1698e8b31a3213c9a4a7078c80f43ffcd94e1b0da04947f/library.apk",
+    "apkSourceSha256": "1714c6b2c0102490b1698e8b31a3213c9a4a7078c80f43ffcd94e1b0da04947f",
+    "apkProvenance": "FLV discovery through explicit read-only folder access, FLV-capable playback, and PDF-only Library browsing. Current native sources, assets, package and existing signing certificate verified; 100% source-matched app/shared coverage verified.",
+    "versionCode": "6",
     "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
     "apkSourceBuild": "debug",
-    "apkSizeBytes": 2054940,
+    "apkSizeBytes": 2053292,
     "coverage100Verified": true
   },
   "musicmate": {
@@ -433,9 +433,9 @@
     "coverage100Verified": true
   },
   "videomate": {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "downloads": null,
-    "updated": "December 24, 2026",
+    "updated": "December 25, 2026",
     "screenshots": [
       "/mobile-apps/videos/screenshots/01.png",
       "/mobile-apps/videos/screenshots/02.png",
@@ -444,16 +444,16 @@
     "logo": "/mobile-apps/videos/logo.png",
     "apk": "/mobile-apps/videos/videos.apk",
     "apkBuild": "debug",
-    "apkSha256": "601a82e317885f965c7fa007c627385618990a6055f34fa9365332d41979f849",
+    "apkSha256": "b317c6f24de51e02680036252d5205dacb3868917111649efdbb527db7e637ba",
     "applicationId": "com.carpeincedo.mobile.videomate",
     "apkSignatureVerified": true,
-    "apkSource": "releases/videomate/20261224-gallery-calendar-notes/601a82e317885f965c7fa007c627385618990a6055f34fa9365332d41979f849/videos.apk",
-    "apkSourceSha256": "601a82e317885f965c7fa007c627385618990a6055f34fa9365332d41979f849",
-    "apkProvenance": "Requested Cinema layouts, Recipes station catalogue, automatic Galleries and device Files, Calendar views and exact duplicate cleanup, and Notepad save-to-reader updates. Current native sources, assets, package and existing signing certificate verified; 100% source-matched app/shared coverage verified.",
-    "versionCode": "5",
+    "apkSource": "releases/videomate/20261225-flv-pdf/b317c6f24de51e02680036252d5205dacb3868917111649efdbb527db7e637ba/videos.apk",
+    "apkSourceSha256": "b317c6f24de51e02680036252d5205dacb3868917111649efdbb527db7e637ba",
+    "apkProvenance": "FLV discovery through explicit read-only folder access, FLV-capable playback, and PDF-only Library browsing. Current native sources, assets, package and existing signing certificate verified; 100% source-matched app/shared coverage verified.",
+    "versionCode": "6",
     "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
     "apkSourceBuild": "debug",
-    "apkSizeBytes": 494011,
+    "apkSizeBytes": 6578028,
     "coverage100Verified": true
   },
   "photomate": {

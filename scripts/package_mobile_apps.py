@@ -37,7 +37,7 @@ for category, apps in catalog.items():
         shutil.copyfile(logo, target / ('logo' + logo.suffix))
         data['logo'] = f'/mobile-apps/{slug}/logo{logo.suffix}'
         screenshots = []
-        for i, url in enumerate(data.get('screenshots', []), 1):
+        for i, url in enumerate(data.get('screenshots', []) if data.get('screenshotsEnabled', True) else [], 1):
             old = ROOT / url.lstrip('/')
             destination = target / 'screenshots' / f'{i:02d}{old.suffix}'
             destination.parent.mkdir(parents=True, exist_ok=True)
@@ -45,7 +45,7 @@ for category, apps in catalog.items():
                 shutil.copyfile(old, destination)
             screenshots.append('/' + destination.relative_to(ROOT).as_posix())
         data['screenshots'] = screenshots
-        captured = sorted(p for p in (target / 'screenshots').glob('[0-9][0-9].*') if p.suffix in ('.png', '.jpg', '.webp'))[:3]
+        captured = sorted(p for p in (target / 'screenshots').glob('[0-9][0-9].*') if p.suffix in ('.png', '.jpg', '.webp'))[:3] if data.get('screenshotsEnabled', True) else []
         if captured:
             data['screenshots'] = ['/' + p.relative_to(ROOT).as_posix() for p in captured]
             screenshots = data['screenshots']

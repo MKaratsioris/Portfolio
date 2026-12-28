@@ -339,7 +339,7 @@
   "calendarmate": {
     "version": "1.1.0",
     "downloads": null,
-    "updated": "December 24, 2026",
+    "updated": "December 28, 2026",
     "screenshots": [
       "/mobile-apps/calendar/screenshots/01.png",
       "/mobile-apps/calendar/screenshots/02.png",
@@ -348,16 +348,16 @@
     "logo": "/mobile-apps/calendar/logo.png",
     "apk": "/mobile-apps/calendar/calendar.apk",
     "apkBuild": "debug",
-    "apkSha256": "184fe07ec0374b68e6b3b4b4e5553f08317457a160152fd85994a015d73caed9",
+    "apkSha256": "8436771530ec6fef8228a59f2d737fa6cc63c03ca966b05d5d80ed1e1378f2f7",
     "applicationId": "com.carpeincedo.mobile.calendarmate",
     "apkSignatureVerified": true,
-    "apkSource": "releases/calendarmate/20261224-gallery-calendar-notes/184fe07ec0374b68e6b3b4b4e5553f08317457a160152fd85994a015d73caed9/calendar.apk",
-    "apkSourceSha256": "184fe07ec0374b68e6b3b4b4e5553f08317457a160152fd85994a015d73caed9",
-    "apkProvenance": "Requested Cinema layouts, Recipes station catalogue, automatic Galleries and device Files, Calendar views and exact duplicate cleanup, and Notepad save-to-reader updates. Current native sources, assets, package and existing signing certificate verified; 100% source-matched app/shared coverage verified.",
+    "apkSource": "releases/calendarmate/20261228-full-month-recurring-delete/8436771530ec6fef8228a59f2d737fa6cc63c03ca966b05d5d80ed1e1378f2f7/calendar.apk",
+    "apkSourceSha256": "8436771530ec6fef8228a59f2d737fa6cc63c03ca966b05d5d80ed1e1378f2f7",
+    "apkProvenance": "Full-month date picker with rotation-aware layout and selected/following/all recurrence deletion. Final native sources, packaged assets, signing certificate and 100% Calendar/appmenu coverage verified. No personal-device installation.",
     "versionCode": "5",
     "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
     "apkSourceBuild": "debug",
-    "apkSizeBytes": 577449,
+    "apkSizeBytes": 687677,
     "coverage100Verified": true
   },
   "financemate": {
@@ -937,25 +937,20 @@
     "apkProvenance": "Built from current source for high-contrast input clear controls and Clock navigation, multi-time alarms, ringtones and city offsets; package, final assets and existing signing certificate verified. 100% source-matched app/shared coverage verified."
   },
   "la-degu": {
-    "version": "1.22.1",
+    "version": "1.22.2",
     "downloads": null,
     "updated": "December 28, 2026",
-    "screenshots": [
-      "/mobile-apps/la-degu/screenshots/01.png",
-      "/mobile-apps/la-degu/screenshots/02.png",
-      "/mobile-apps/la-degu/screenshots/03.png"
-    ],
+    "screenshots": [],
     "logo": "/mobile-apps/la-degu/logo.png",
     "apkSizeBytes": 74899910,
-    "apkSha256": "b114435fb52e92717467e0692fc80df50b0ecd9ece9ae387163971f90f1ee3a1",
+    "apkSha256": "c59f47e2904ce57a6b88e26bcdeb4a04e9324670d0c9c08b7b6a654c513ab5c3",
     "applicationId": "com.carpeincedo.mobile.chefroster",
     "apkBuild": "debug",
     "apkSignatureVerified": true,
-    "versionCode": "79",
-    "screenshotSource": "Add recipe editor with centered title, light-green save tick, red discard icon and no footer buttons. Empty recipe list retained; existing schedule and calendar screenshots preserved.",
+    "versionCode": "80",
     "apk": "/mobile-apps/la-degu/la-degu.apk",
     "firstLaunchPassword": true,
-    "updatedAt": "2026-12-28T21:13:25.117163+01:00",
+    "updatedAt": "2026-12-28T21:33:35.820976+01:00",
     "apkSigningCertificateSha256": "61d387325bb8af8b7d70ce44d56973b6923e68b47d34090b63dc82b1bde3cd16",
     "featuresPasswordRequired": true,
     "apkManagedBuild": "la-degu-public",
@@ -963,12 +958,13 @@
     "defaultRosterCount": 12,
     "seededRecipeCount": 0,
     "coverage100Verified": true,
-    "apkSource": "C:\\Users\\mkara\\Desktop\\La-Degustation\\releases\\1.22.1\\la-degu.apk",
-    "apkSourceSha256": "b114435fb52e92717467e0692fc80df50b0ecd9ece9ae387163971f90f1ee3a1",
-    "apkProvenance": "La Degustation 1.22.1 centers card action dots and gives Add recipe and Edit Recipe matching compact headers: centered title, light-green U+2713 save tick and red trash action, without footer buttons. Ingredient quantity fields opt out of the clear-text X while preserving decimal keyboard behavior. Outside taps cancel edits; new draft trash discards, and saved-recipe deletion confirms and rolls back on storage failure. Native, full browser, shared-input and targeted layout/delete tests pass with 100 percent source-matched app/shared coverage. Retired recipes remain removed, and credentials, permissions, calendar fix, app data and signing identity are preserved.",
+    "apkSource": "C:\\Users\\mkara\\Desktop\\La-Degustation\\releases\\1.22.2\\la-degu.apk",
+    "apkSourceSha256": "c59f47e2904ce57a6b88e26bcdeb4a04e9324670d0c9c08b7b6a654c513ab5c3",
+    "apkProvenance": "La Degustation 1.22.2 restores horizontal recipe menu dots to the right with symmetric vertical alignment and centers category circles. Add recipe and Edit Recipe use matching 24px tick and trash icons. Stations supports single-finger panning in all directions after two-finger zoom, with navigation fixed. Native and full browser regression checks pass with 100 percent source-matched app/shared coverage. Protected logins, existing data and signing identity are preserved. Portfolio screenshots remain disabled.",
     "recipeAccess": "Local recipes",
     "michalisAdministrator": true,
     "workspaceSettingsFixed": true,
-    "importedRecipesRemoved": true
+    "importedRecipesRemoved": true,
+    "screenshotsEnabled": false
   }
 }

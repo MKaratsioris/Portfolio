@@ -100,7 +100,7 @@ metadata = json.loads((ROOT / 'scripts/mobile_app_metadata.json').read_text(enco
 descriptions = {
     'La Degu': 'A minimal workspace for restaurant routines: view personal schedules, access kitchen station checklists, and create and browse personal recipes. Use Settings for Zooming, Downloading offline translation, and Google Calendar syncing.',
     'Tasks': 'Organize your day with named task lists, notes and priorities. Swipe task rows to scroll and use the grip on the left to drag tasks into order. Search, filter, mark tasks complete, and keep a local backup.',
-    'Calendar': 'Plan events with Schedule, Day, Week, Month, Year and Decade views, a Google Calendar-inspired dark interface, navigation menu and always-visible Today control. Connect a writable device or Google calendar to sync local events and remove exact duplicates while preserving different details, recurrence exceptions and linked public holidays.',
+    'Calendar': 'Plan events with Schedule, Day, Week, Month, Year and Decade views. Choose dates from an enlarged full-month popup that shows all six week rows together and adapts to rotation. When deleting a repeating event, choose this occurrence, this and following events, or the whole series; past occurrences are preserved when deleting future events. Local exclusions survive saving and reopening. Connected writable calendars use Android recurrence exceptions and series limits. Public holidays, reminders and duplicate detection remain available.',
     'Notepad': 'Write notes with centered Save and Cancel icons above the title line. Double-tap a note to edit, or long-press its text for normal selection and copying. The note body has no clear-text button. Saving preserves its folder.',
     'Calculator': 'Work through everyday calculations with a dedicated calculator.',
     'Clock': 'Open directly to Alarms. Tap anywhere on an alarm card to edit it; save or cancel using the top-corner controls. Labels are optional. World Clock entries use individual cards. Multiple alarm times, ringtones, Stopwatch, Timer and Pomodoro remain available offline.',
@@ -157,12 +157,13 @@ for category, apps in CATEGORIES.items():
         stats = '<dl class="app-stats">' + ''.join(stat_lines) + '</dl>' if stat_lines else ''
         updated = html.escape(data.get('updated') or 'Not released yet')
         shots = []
-        for i in range(3):
+        for i in range(3 if data.get('screenshotsEnabled', True) else 0):
             available = data.get('screenshots', [])
             if i < len(available):
                 shots.append(f'<figure class="screenshot"><img src="{available[i]}" alt="{name} screenshot {i+1}" loading="lazy" width="360" height="720"></figure>')
             else:
                 shots.append(f'<figure class="screenshot screenshot-placeholder" aria-label="{name} screenshot {i+1} not available"><span>Screenshot {i+1}</span><span>Coming soon</span></figure>')
+        screenshot_section = ('<section class="app-screenshots" aria-label="' + html.escape(name) + ' screenshots">' + ''.join(shots) + '</section>') if data.get('screenshotsEnabled', True) else ''
         url = app_url(category, name)
         download_label = 'Download' if ready else 'Under development'
         download_disabled = '' if ready else ' disabled'
@@ -187,7 +188,7 @@ for category, apps in CATEGORIES.items():
 <section class="detail-hero" aria-labelledby="app-title"><div class="detail-information"><h1 id="app-title">{name}</h1>
 {stats}
 <div class="detail-actions">{download_control}<button class="btn share-button" type="button" data-share>{share_icon}<span>Share</span></button></div><p class="share-feedback" role="status" aria-live="polite"></p></div>{image(module,name)}</section>
-<section class="app-screenshots" aria-label="{name} screenshots">{''.join(shots)}</section>
+{screenshot_section}
 <section class="app-about" aria-labelledby="about-title"><h2 id="about-title">About</h2><p>{about}</p><div class="updated-on"><h3>Updated on</h3><p>{updated}</p></div></section>
 </main>{footer}<script src="/js/index.js"></script><script src="/js/app-details.js"></script><script src="https://kit.fontawesome.com/a595256187.js" crossorigin="anonymous"></script></body></html>'''
         destination = ROOT / url.strip('/')

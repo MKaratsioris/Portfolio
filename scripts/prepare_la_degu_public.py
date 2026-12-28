@@ -103,7 +103,7 @@ with zipfile.ZipFile(io.BytesIO(source_apk_bytes)) as original:
     app, count = re.subn(r"\$\('#header-signout'\)\.hidden=Boolean\(account\);", "$('#header-signout').hidden=false;", app)
     if count != 1:
         raise ValueError('Expected exactly one header access control')
-    app, count = app.replace("$('#header-signout').setAttribute('aria-label',L(account?'Sign out':'Sign in'));", "$('#header-signout').setAttribute('aria-label',LaDeguFirstLaunch.currentRole==='admin'?'Sign out':'Switch account');"), app.count("$('#header-signout').setAttribute('aria-label',L(account?'Sign out':'Sign in'));")
+    app, count = app.replace("$('#header-signout').setAttribute('aria-label',L(account?'Sign out':'Sign in'));", "$('#header-signout').setAttribute('aria-label',['admin','michalis'].includes(LaDeguFirstLaunch.currentRole)?'Sign out':'Switch account');"), app.count("$('#header-signout').setAttribute('aria-label',L(account?'Sign out':'Sign in'));")
     if count != 1:
         raise ValueError('Expected exactly one header access label')
     original_action = "$('#header-signout').onclick=()=>account?signOutAccount():signInAccount();"

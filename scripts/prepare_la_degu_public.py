@@ -41,6 +41,21 @@ if not user_config or hashlib.pbkdf2_hmac('sha256', user_password.encode('utf-8'
     salt = secrets.token_bytes(16)
     user_config = {'salt': salt.hex(), 'iterations': 600000, 'hash': hashlib.pbkdf2_hmac('sha256', user_password.encode('utf-8'), salt, 600000).hex()}
 access_config = {'admin': admin_config, 'user': user_config}
+# Named recipe access uses its own verifier; no plaintext credential is published.
+michalis_file = ROOT / '.secrets/la-degu-passwords.txt'
+if not michalis_file.exists():
+    michalis_file = password_file
+michalis_values = [line.partition('=')[2] for line in michalis_file.read_text(encoding='utf-8-sig').splitlines() if line.partition('=')[0].strip() == 'MICHALIS_LOGIN' and line.partition('=')[2]]
+if len(michalis_values) != 1:
+    raise ValueError('Set exactly one MICHALIS_LOGIN in the existing local password file.')
+michalis_password = michalis_values[0]
+if michalis_password in (password, user_password):
+    raise ValueError('MICHALIS_LOGIN must be distinct from administrator and recipient credentials.')
+michalis_config = previous_config.get('michalis') if previous_config else None
+if not michalis_config or hashlib.pbkdf2_hmac('sha256', michalis_password.encode('utf-8'), bytes.fromhex(michalis_config['salt']), michalis_config['iterations']).hex() != michalis_config['hash']:
+    salt = secrets.token_bytes(16)
+    michalis_config = {'salt': salt.hex(), 'iterations': 600000, 'hash': hashlib.pbkdf2_hmac('sha256', michalis_password.encode('utf-8'), salt, 600000).hex()}
+access_config['michalis'] = michalis_config
 public_sources = source / 'app/src/public/assets'
 bootstrap = (public_sources / 'public-data.js').read_text(encoding='utf-8')
 gate = (public_sources / 'first-launch.js').read_text(encoding='utf-8')
@@ -88,7 +103,7 @@ with zipfile.ZipFile(io.BytesIO(source_apk_bytes)) as original:
     app, count = re.subn(r"\$\('#header-signout'\)\.hidden=Boolean\(account\);", "$('#header-signout').hidden=false;", app)
     if count != 1:
         raise ValueError('Expected exactly one header access control')
-    app, count = app.replace("$('#header-signout').setAttribute('aria-label',L(account?'Sign out':'Sign in'));", "$('#header-signout').setAttribute('aria-label',LaDeguFirstLaunch.currentRole==='admin'?'Sign out':'Administrator login');"), app.count("$('#header-signout').setAttribute('aria-label',L(account?'Sign out':'Sign in'));")
+    app, count = app.replace("$('#header-signout').setAttribute('aria-label',L(account?'Sign out':'Sign in'));", "$('#header-signout').setAttribute('aria-label',LaDeguFirstLaunch.currentRole==='admin'?'Sign out':'Switch account');"), app.count("$('#header-signout').setAttribute('aria-label',L(account?'Sign out':'Sign in'));")
     if count != 1:
         raise ValueError('Expected exactly one header access label')
     original_action = "$('#header-signout').onclick=()=>account?signOutAccount():signInAccount();"
@@ -134,7 +149,7 @@ with zipfile.ZipFile(io.BytesIO(source_apk_bytes)) as original:
     entries.update(replacements)
     if 'assets/practice.js' in original.namelist():
         raise ValueError('The source already uses practice.js; choose a different allowed gate payload URL.')
-    if any(value.encode('utf-8') in data for value in (password, user_password) for data in entries.values()):
+    if any(value.encode('utf-8') in data for value in (password, user_password, michalis_password) for data in entries.values()):
         raise ValueError('The plaintext password matches package content; it must not appear in the APK.')
     with zipfile.ZipFile(out / 'la-degu-unsigned.apk', 'w', compression=zipfile.ZIP_DEFLATED) as target:
         for name, data in entries.items():
